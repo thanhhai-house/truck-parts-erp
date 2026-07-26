@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Đăng Nhập - WMS Phụ Tùng</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="login-container">
+        <div class="login-header">
+            <div class="logo-icon">⚙️</div>
+            <h2>WMS PHỤ TÙNG</h2>
+            <p>Hệ thống quản trị kho trung tâm</p>
+        </div>
+        
+        <form id="login-form">
+            <!-- Hộp thoại báo lỗi -->
+            <div class="error-msg hidden" id="error-msg"></div>
+            
+            <div class="form-group">
+                <label for="username">Tên đăng nhập</label>
+                <input type="text" id="username" placeholder="Nhập tài khoản..." required autocomplete="off">
+            </div>
+            
+            <div class="form-group">
+                <label for="password">Mật khẩu</label>
+                <div class="password-wrapper">
+                    <input type="password" id="password" placeholder="Nhập mật khẩu..." required autocomplete="current-password">
+                    <!-- Nút ẩn/hiện mật khẩu -->
+                    <button type="button" id="toggle-password" class="toggle-password-btn" aria-label="Hiện mật khẩu">
+                        <svg id="eye-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path><circle cx="12" cy="12" r="3"></circle></svg>
+                    </button>
+                </div>
+            </div>
+            
+            <button type="submit" id="btn-login" class="btn-login">
+                <span id="btn-text">ĐĂNG NHẬP</span>
+            </button>
+        </form>
+    </div>
+
+    <!-- Gọi script dưới dạng module để dùng thư viện ngoài -->
+    <script type="module" src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quản Lý Nhân Sự - WMS ADMIN</title>
+    <!-- Nhúng CSS của Menu và Layout chung -->
+    <link rel="stylesheet" href="../chung/menu.css">
+    <!-- Nhúng CSS riêng của trang Nhân sự -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Nơi Menu JS sẽ tự động bơm vào -->
+    <div id="sidebar-container"></div>
+
+    <main class="main-content">
+        <div class="page-header">
+            <div>
+                <h1>👥 Quản Trị Hệ Thống & Phân Quyền</h1>
+                <p class="subtitle">Chỉ tài khoản cấp Quản trị (Admin) mới có thể xem và thao tác tại đây.</p>
+            </div>
+            <button id="btn-open-modal" class="btn-primary">+ Tạo Tài Khoản Mới</button>
+        </div>
+
+        <!-- Bảng danh sách nhân sự -->
+        <div class="table-container">
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th width="20%">Họ tên</th>
+                        <th width="15%">Tài khoản</th>
+                        <th width="20%">Chức danh (Nhóm)</th>
+                        <th width="30%">Chi tiết quyền hạn</th>
+                        <th width="15%" class="text-center">Thao tác</th>
+                    </tr>
+                </thead>
+                <tbody id="user-table-body">
+                    <tr><td colspan="5" class="text-center text-muted">Đang tải dữ liệu từ máy chủ...</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </main>
+
+    <!-- Modal Cấp Tài Khoản Mới -->
+    <div id="user-modal" class="modal hidden">
+        <div class="modal-content">
+            <h2>Tạo Tài Khoản & Cấp Quyền</h2>
+            <form id="add-user-form">
+                
+                <div class="form-group">
+                    <label>Họ và tên nhân viên:</label>
+                    <input type="text" id="input-hoten" required placeholder="VD: Nguyễn Văn A">
+                </div>
+                
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Tên đăng nhập:</label>
+                        <input type="text" id="input-user" required placeholder="Viết liền, không dấu">
+                    </div>
+                    <div class="form-group">
+                        <label>Mật khẩu khởi tạo:</label>
+                        <input type="text" id="input-pass" required placeholder="Nhập mật khẩu">
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label>Chức danh hiển thị (VD: Thủ kho, Kế toán, Quản lý):</label>
+                    <input type="text" id="input-rolename" required placeholder="Nhập chức danh...">
+                </div>
+
+                <!-- Khu vực Admin tích chọn quyền -->
+                <div class="form-group">
+                    <label>Phân quyền truy cập phần mềm:</label>
+                    <div class="checkbox-grid">
+                        <label class="chk-item"><input type="checkbox" class="chk-quyen" value="xem_kho"> Xem Tồn Kho</label>
+                        <label class="chk-item"><input type="checkbox" class="chk-quyen" value="nhap_xuat"> Làm phiếu Nhập/Xuất</label>
+                        <label class="chk-item"><input type="checkbox" class="chk-quyen" value="nhiem_vu"> Quản lý Nhiệm vụ</label>
+                        <label class="chk-item"><input type="checkbox" class="chk-quyen" value="tra_ma"> Tra mã Phụ tùng</label>
+                        <label class="chk-item"><input type="checkbox" class="chk-quyen" value="ghi_chu"> Ghi chú & Bảng tin</label>
+                        <label class="chk-item chk-admin"><input type="checkbox" class="chk-quyen" value="admin"> Toàn quyền ADMIN</label>
+                    </div>
+                </div>
+
+                <div class="modal-actions">
+                    <button type="button" id="btn-cancel" class="btn-secondary">Hủy bỏ</button>
+                    <button type="submit" id="btn-submit" class="btn-primary">Lưu tài khoản</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Nhúng Script -->
+    <script src="../chung/menu.js"></script>
+    <script type="module" src="script.js"></script>
+</body>
+</html>

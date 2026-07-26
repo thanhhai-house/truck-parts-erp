@@ -1,0 +1,37 @@
+<!-- File: chung/menu.html -->
+<aside class="sidebar">
+    <div class="sidebar-logo">
+        <h2>WMS AUTO</h2>
+    </div>
+    
+    <nav class="sidebar-nav">
+        <!-- Nhóm menu chính -->
+        <a href="../home/index.html" class="nav-item">🏠 Dashboard</a>
+        <a href="../nhiem-vu/index.html" class="nav-item">📋 Nhiệm vụ</a>
+        <a href="../san-pham/index.html" class="nav-item">📦 Sản phẩm</a>
+        
+        <!-- Nhóm menu tra cứu & công cụ (Được Highlight màu) -->
+        <a href="../tra-oem/index.html" class="nav-item nav-oem">🌐 Tra mã OEM Quốc tế</a>
+        <a href="../ai-nhap-lieu/index.html" class="nav-item nav-ai">✨ AI Nhập Liệu PDF</a>
+        <a href="../ghi-chu/index.html" class="nav-item nav-note">📝 Ghi chú & Bảng tin</a>
+        
+        <!-- Dropdown Quản lý Kho -->
+        <div class="dropdown">
+            <div class="nav-item dropdown-btn">🏢 Quản lý Kho <span>▼</span></div>
+            <div class="dropdown-content">
+                <a href="../quan-ly-kho/kiem-kho/index.html" class="nav-item">📦 Kiểm kho (Tồn)</a>
+                <a href="../quan-ly-kho/nhap-kho/index.html" class="nav-item">📥 Nhập kho</a>
+                <a href="../quan-ly-kho/xuat-kho/index.html" class="nav-item">📤 Xuất kho</a>
+            </div>
+        </div>
+        
+        <!-- Menu Admin (Bảo mật: Mặc định ẩn đi bằng style="display: none;") -->
+        <a href="../quan-ly-nhan-su/index.html" class="nav-item nav-admin" id="menu-admin" style="display: none;">👥 Quản lý Nhân sự</a>
+    </nav>
+
+    <!-- Khu vực hiển thị thông tin tài khoản & Nút Đăng xuất -->
+    <div class="user-info-box">
+        <p>Xin chào,<br><strong id="menu-user-name">Đang tải...</strong></p>
+        <button class="btn-logout" onclick="logoutWMS()">Đăng Xuất</button>
+    </div>
+</aside>

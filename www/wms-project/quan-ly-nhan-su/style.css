@@ -1,0 +1,53 @@
+/* Header */
+.page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+.page-header h1 { margin: 0 0 5px 0; font-size: 24px; color: #111827; }
+.subtitle { margin: 0; color: #ef4444; font-size: 14px; font-weight: 500; }
+
+/* Buttons */
+.btn-primary { background: #3b82f6; color: white; border: none; padding: 10px 20px; border-radius: 6px; cursor: pointer; font-weight: bold; transition: 0.2s; }
+.btn-primary:hover { background: #2563eb; }
+.btn-secondary { background: #f3f4f6; color: #4b5563; border: 1px solid #d1d5db; padding: 10px 20px; border-radius: 6px; cursor: pointer; font-weight: bold; }
+.btn-secondary:hover { background: #e5e7eb; }
+.btn-delete { background: #fee2e2; color: #ef4444; border: 1px solid #fca5a5; padding: 6px 12px; border-radius: 4px; cursor: pointer; font-size: 13px; font-weight: bold; transition: 0.2s; }
+.btn-delete:hover { background: #ef4444; color: white; }
+
+/* Table */
+.table-container { background: white; border-radius: 8px; border: 1px solid #e5e7eb; box-shadow: 0 1px 3px rgba(0,0,0,0.05); overflow: hidden; }
+.data-table { width: 100%; border-collapse: collapse; text-align: left; }
+.data-table th { background: #f9fafb; padding: 15px; font-weight: 600; color: #4b5563; font-size: 14px; border-bottom: 1px solid #e5e7eb; }
+.data-table td { padding: 15px; border-bottom: 1px solid #f3f4f6; color: #374151; font-size: 14px; vertical-align: middle; }
+.data-table tr:hover { background-color: #f9fafb; }
+.text-center { text-align: center; }
+.text-muted { color: #9ca3af; font-style: italic; }
+
+/* Badges (Nhãn dán) */
+.badge { padding: 4px 8px; border-radius: 6px; font-size: 12px; font-weight: 600; display: inline-block; margin: 2px; }
+.badge-role { background: #e0e7ff; color: #4338ca; }
+.badge-admin { background: #ffe4e6; color: #e11d48; }
+.badge-perm { background: #f3f4f6; color: #4b5563; border: 1px solid #e5e7eb; }
+
+/* Modal & Form */
+.modal { position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.5); display: flex; justify-content: center; align-items: center; z-index: 1000; }
+.modal.hidden { display: none; }
+.modal-content { background: white; padding: 25px; border-radius: 12px; width: 550px; box-shadow: 0 10px 15px rgba(0,0,0,0.1); }
+.modal-content h2 { margin: 0 0 20px 0; border-bottom: 1px solid #f3f4f6; padding-bottom: 15px; font-size: 20px; color: #111827; }
+
+.form-group { margin-bottom: 16px; }
+.form-row { display: flex; gap: 15px; }
+.form-row .form-group { flex: 1; }
+.form-group label { display: block; margin-bottom: 6px; font-weight: 600; font-size: 14px; color: #374151; }
+.form-group input { width: 100%; padding: 10px 12px; border: 1px solid #d1d5db; border-radius: 6px; font-size: 14px; outline: none; box-sizing: border-box; }
+.form-group input:focus { border-color: #3b82f6; }
+
+/* Checkbox Grid phân quyền */
+.checkbox-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; background: #f8fafc; padding: 15px; border-radius: 6px; border: 1px solid #e2e8f0; }
+.chk-item { display: flex; align-items: center; gap: 8px; font-size: 14px; color: #334155; cursor: pointer; }
+.chk-item input { width: 16px; height: 16px; cursor: pointer; }
+.chk-admin { color: #ef4444; font-weight: bold; }
+
+.modal-actions { display: flex; justify-content: flex-end; gap: 12px; margin-top: 25px; }

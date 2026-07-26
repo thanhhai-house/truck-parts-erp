@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Xuất Kho - WMS</title>
+    <!-- Lùi 2 cấp để gọi file CSS chung -->
+    <link rel="stylesheet" href="../../chung/menu.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="sidebar-container"></div>
+    <main class="main-content">
+        <header class="top-header">
+            <div>
+                <h1 class="page-title">📤 Xuất Kho Hàng Hóa</h1>
+                <p class="page-subtitle">Tạo phiếu xuất và tự động trừ số lượng tồn kho</p>
+            </div>
+        </header>
+
+        <div class="xuat-kho-layout">
+            <!-- CỘT TRÁI: FORM XUẤT KHO -->
+            <div class="card form-card">
+                <h3>Tạo Phiếu Xuất</h3>
+                <form id="form-xuat-kho">
+                    <div class="form-group">
+                        <label>Loại sản phẩm (*)</label>
+                        <select id="xk_loai" required>
+                            <option value="loc">Bộ Lọc</option>
+                            <option value="curoa">Dây Curoa</option>
+                            <option value="den">Hệ thống Đèn</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Mã Sản Phẩm (*)</label>
+                        <input type="text" id="xk_ma" list="ma-sp-list" required placeholder="Gõ hoặc chọn mã SP...">
+                        <datalist id="ma-sp-list"></datalist>
+                    </div>
+                    <div class="form-group">
+                        <label>Tên Sản Phẩm</label>
+                        <input type="text" id="xk_ten" readonly style="background: #f3f4f6;">
+                    </div>
+                    <div class="form-group">
+                        <label>Tồn kho hiện tại</label>
+                        <input type="text" id="xk_tonkho" readonly style="background: #eff6ff; color: #1d4ed8; font-weight: bold;">
+                    </div>
+                    <div class="form-grid-2">
+                        <div class="form-group">
+                            <label>Số lượng xuất (*)</label>
+                            <input type="number" id="xk_soluong" required min="1" value="1">
+                        </div>
+                        <div class="form-group">
+                            <label>Đơn giá xuất (VNĐ)</label>
+                            <input type="number" id="xk_dongia" min="0" value="0">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>Ghi chú (Tên khách hàng, lý do...)</label>
+                        <textarea id="xk_ghichu" rows="2" placeholder="Ví dụ: Xuất bán cho gara A..."></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary w-100" id="btn-submit" style="background: #f59e0b;">📤 Xác nhận Xuất Kho</button>
+                </form>
+            </div>
+
+            <!-- CỘT PHẢI: LỊCH SỬ XUẤT KHO -->
+            <div class="card history-card">
+                <h3>Lịch Sử Xuất Gần Đây</h3>
+                <div class="table-container">
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>Ngày giờ</th>
+                                <th>Mã SP</th>
+                                <th>Số lượng</th>
+                                <th>Tổng tiền</th>
+                            </tr>
+                        </thead>
+                        <tbody id="history-table-body">
+                            <tr><td colspan="4" style="text-align:center;">Đang tải...</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Lùi 2 cấp để gọi file JS chung -->
+    <script src="../../chung/menu.js"></script>
+    <script type="module" src="script.js"></script>
+</body>
+</html>

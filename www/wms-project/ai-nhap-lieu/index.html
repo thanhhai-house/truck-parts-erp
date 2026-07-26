@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Bóc Tách Catalog - WMS</title>
+    <link rel="stylesheet" href="../chung/menu.css">
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Khai báo thư viện Google AI chính thức -->
+    <script type="importmap">
+      {
+        "imports": {
+          "@google/generative-ai": "https://esm.run/@google/generative-ai"
+        }
+      }
+    </script>
+</head>
+<body>
+    <div id="sidebar-container"></div>
+    <main class="main-content">
+        <header class="top-header">
+            <div>
+                <h1 class="page-title" style="background: -webkit-linear-gradient(#8b5cf6, #c084fc); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;">
+                    ✨ AI Bóc Tách Catalog Lọc (Bản Pro)
+                </h1>
+                <p class="page-subtitle">Đọc PDF ➔ AI tự tra mã ➔ Tự tạo cột ➔ Lưu Database</p>
+            </div>
+            
+            <div class="api-key-box">
+                <input type="text" id="gemini-api-key" placeholder="Nhập Gemini API Key của bạn vào đây...">
+            </div>
+        </header>
+
+        <div class="ai-layout">
+            <!-- CỘT TRÁI: UPLOAD & PROMPT -->
+            <div class="card upload-card">
+                <h3>1. Tải file Catalog/Báo giá (PDF)</h3>
+                <div class="file-drop-area">
+                    <input type="file" id="pdf-file" accept="application/pdf">
+                    <p id="file-name-display">Kéo thả file hoặc Click để chọn PDF</p>
+                </div>
+
+                <h3>2. Các hãng cần tra mã thay thế</h3>
+                <input type="text" id="filter-brands" class="brand-input" value="donaldson, sakura, fleetguard, wixfilter, baldwin" placeholder="Nhập tên hãng cần tra, cách nhau dấu phẩy...">
+
+                <h3>3. Yêu cầu bóc tách (Prompt)</h3>
+                <textarea id="ai-prompt" rows="5" placeholder="Yêu cầu AI...">Hãy đọc dữ liệu text catalog này và trích xuất các mã lọc tương đương. Trả về mảng JSON.</textarea>
+                
+                <button id="btn-process" class="btn-ai">🧠 Bắt đầu Bóc Tách Text & AI</button>
+                <p id="ai-status" class="ai-status hidden">⏳ Đang xử lý... Vui lòng đợi...</p>
+            </div>
+
+            <!-- CỘT PHẢI: KẾT QUẢ -->
+            <div class="card result-card">
+                <div class="result-header">
+                    <h3>📊 Kết quả bóc tách (Chờ duyệt)</h3>
+                    <button id="btn-save-db" class="btn-primary hidden" style="background: #f59e0b;">💾 Lưu tất cả vào Ma Trận OEM</button>
+                </div>
+                
+                <div class="table-container">
+                    <table class="data-table hidden" id="ai-result-table">
+                        <thead>
+                            <tr id="ai-table-head"></tr>
+                        </thead>
+                        <tbody id="ai-table-body"></tbody>
+                    </table>
+                </div>
+
+                <div id="ai-raw-text" class="raw-text-area">
+                    Trạng thái: Đang chờ tải file PDF...
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Thư viện đọc PDF -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+    <script>
+        pdfjsLib.GlobalWorkerOptions.workerSrc = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
+    </script>
+    
+    <script src="../chung/menu.js"></script>
+    <script type="module" src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard WMS</title>
+    <link rel="stylesheet" href="../chung/menu.css">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div id="sidebar-container"></div>
+
+    <main class="main-content">
+        <header class="top-header">
+            <div>
+                <h1 class="page-title">Dashboard</h1>
+                <p class="page-subtitle">Tổng quan hoạt động kho phụ tùng ô tô hôm nay</p>
+            </div>
+        </header>
+
+        <!-- 5 THẺ TÓM TẮT ĐÃ GẮN ID -->
+        <div class="summary-cards">
+            <div class="sum-card">
+                <div class="sum-info"><span>TỔNG SẢN PHẨM LỌC</span><h2 id="sum-total-products">...</h2><p>Danh mục hiện có</p></div>
+                <div class="icon-box blue">📦</div>
+            </div>
+            <div class="sum-card">
+                <div class="sum-info"><span>TỔNG NHẬP KHO</span><h2 id="sum-total-imports">...</h2><p>Tất cả thời gian</p></div>
+                <div class="icon-box green">📥</div>
+            </div>
+            <div class="sum-card">
+                <div class="sum-info"><span>TỔNG XUẤT KHO</span><h2 id="sum-total-exports">...</h2><p>Tất cả thời gian</p></div>
+                <div class="icon-box orange">📤</div>
+            </div>
+            <div class="sum-card">
+                <div class="sum-info"><span>NHIỆM VỤ</span><h2 id="total-tasks">...</h2><p>Đang thực hiện</p></div>
+                <div class="icon-box gray">📋</div>
+            </div>
+            <div class="sum-card warning-card">
+                <div class="sum-info"><span>HẾT / SẮP HẾT</span><h2 class="text-red" id="sum-total-alerts">...</h2><p>Cần bổ sung</p></div>
+                <div class="icon-box red">⚠️</div>
+            </div>
+        </div>
+
+        <div class="dashboard-layout">
+            <!-- HÀNG 1: Lịch & Nhiệm vụ -->
+            <div class="card cal-card">
+                <div class="card-header">
+                    <h3>Lịch nhiệm vụ</h3>
+                    <div class="legend"><span class="dot red"></span> Quá hạn &nbsp;&nbsp; <span class="dot yellow"></span> Sắp đến hạn</div>
+                </div>
+                <div class="calendar-container">
+                    <div class="calendar-header">
+                        <button id="prev-month" class="btn-cal">◀</button>
+                        <strong id="month-year">...</strong>
+                        <button id="next-month" class="btn-cal">▶</button>
+                    </div>
+                    <div class="calendar-weekdays">
+                        <div>CN</div><div>T2</div><div>T3</div><div>T4</div><div>T5</div><div>T6</div><div>T7</div>
+                    </div>
+                    <div class="calendar-days" id="calendar-days"></div>
+                </div>
+            </div>
+
+            <div class="card task-card">
+                <div class="card-header">
+                    <h3 id="task-date-title">Nhiệm vụ ngày hôm nay</h3>
+                    <p class="subtitle" id="task-count-subtitle">Đang tải dữ liệu...</p>
+                </div>
+                <div class="table-container">
+                    <table class="data-table">
+                        <thead>
+                            <tr><th>Tên nhiệm vụ</th><th>Ngày tạo</th><th>Mức độ</th><th>Trạng thái</th></tr>
+                        </thead>
+                        <tbody id="task-table-body"></tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- HÀNG 2: Cảnh báo & Biểu đồ -->
+            <div class="card alert-card">
+                <div class="card-header">
+                    <h3 class="text-red">⚠️ Sản phẩm hết / sắp hết hàng</h3>
+                    <p class="subtitle">Danh sách cần bổ sung tồn kho</p>
+                </div>
+                <table class="data-table">
+                    <thead><tr><th>OEM</th><th>Tên sản phẩm</th><th>Tồn cuối</th><th>Trạng thái</th></tr></thead>
+                    <!-- BẢNG CẢNH BÁO TỰ ĐỘNG -->
+                    <tbody id="alert-table-body">
+                        <tr><td colspan="4" style="text-align: center; color: gray;">Đang tải dữ liệu...</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- FIX BIỂU ĐỒ: Ép chiều cao cố định (height: 200px) -->
+            <div class="chart-stack">
+                <div class="card chart-card">
+                    <h3>Biến động Nhập hàng (12 tháng)</h3>
+                    <div style="position: relative; height: 180px; width: 100%;">
+                        <canvas id="importChart"></canvas>
+                    </div>
+                </div>
+                <div class="card chart-card">
+                    <h3>Biến động Xuất hàng (12 tháng)</h3>
+                    <div style="position: relative; height: 180px; width: 100%;">
+                        <canvas id="exportChart"></canvas>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <script src="../chung/menu.js"></script>
+    <script type="module" src="script.js"></script>
+</body>
+</html>

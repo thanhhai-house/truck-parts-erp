@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nhiệm Vụ - WMS AUTO</title>
+    <!-- Nhúng CSS dùng chung (Menu Sidebar) -->
+    <link rel="stylesheet" href="../chung/menu.css">
+    <!-- Nhúng CSS riêng của trang Nhiệm vụ -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Thư viện biểu đồ Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+    <!-- KHUNG CHỨA MENU BÊN TRÁI -->
+    <div id="sidebar-container"></div>
+
+    <!-- NỘI DUNG CHÍNH -->
+    <main class="main-content">
+        <div class="page-header">
+            <h1>📋 Quản Lý Nhiệm Vụ</h1>
+            <button id="btn-open-modal" class="btn-primary">+ Thêm nhiệm vụ</button>
+        </div>
+
+        <!-- Khung thống kê -->
+        <div class="stats-container">
+            <div class="stat-card">
+                <h3>Tổng nhiệm vụ</h3>
+                <p id="stat-total" class="stat-num text-blue">0</p>
+            </div>
+            <div class="stat-card">
+                <h3>Đã hoàn thành</h3>
+                <p id="stat-done" class="stat-num text-green">0</p>
+            </div>
+            <div class="stat-card">
+                <h3>Đang làm</h3>
+                <p id="stat-pending" class="stat-num text-orange">0</p>
+            </div>
+            <div class="chart-card">
+                <canvas id="taskChart"></canvas>
+            </div>
+        </div>
+
+        <!-- Bảng danh sách nhiệm vụ -->
+        <div class="table-container">
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th width="30%">Tên nhiệm vụ</th>
+                        <th width="15%">Loại</th>
+                        <th width="15%">Hạn chót</th>
+                        <th width="15%">Ưu tiên</th>
+                        <th width="12%">Trạng thái</th>
+                        <th width="13%">Thao tác</th>
+                    </tr>
+                </thead>
+                <tbody id="task-table-body">
+                    <tr><td colspan="6" class="text-center">Đang tải dữ liệu...</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </main>
+
+    <!-- Modal Thêm Nhiệm Vụ -->
+    <div id="task-modal" class="modal hidden">
+        <div class="modal-content">
+            <h2>Thêm Nhiệm Vụ Mới</h2>
+            <form id="add-task-form">
+                <div class="form-group">
+                    <label>Tên nhiệm vụ:</label>
+                    <input type="text" id="input-name" required placeholder="Nhập tên công việc...">
+                </div>
+                
+                <!-- Ô CHỌN LOẠI NHIỆM VỤ ĐÃ ĐƯỢC THÊM VÀO -->
+                <div class="form-group">
+                    <label>Loại nhiệm vụ:</label>
+                    <select id="input-type">
+                        <option value="Phát sinh">Phát sinh</option>
+                        <option value="Cố định">Cố định</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Hạn hoàn thành (Ngày):</label>
+                    <input type="date" id="input-date" required>
+                </div>
+                
+                <div class="form-group">
+                    <label>Mức ưu tiên:</label>
+                    <select id="input-priority">
+                        <option value="Bình thường">Bình thường</option>
+                        <option value="Cao">Cao</option>
+                        <option value="Thấp">Thấp</option>
+                    </select>
+                </div>
+                
+                <div class="modal-actions">
+                    <button type="button" id="btn-cancel" class="btn-secondary">Hủy</button>
+                    <button type="submit" id="btn-submit" class="btn-primary">Lưu nhiệm vụ</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Nhúng Script -->
+    <script src="../chung/menu.js"></script>
+    <script type="module" src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,162 @@
+/* Container chính của bảng tin */
+.board-container {
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+    border: 1px solid #e5e7eb;
+    min-height: calc(100vh - 40px);
+}
+
+.board-header h2 {
+    color: #111827;
+    margin: 0 0 20px 0;
+    font-size: 22px;
+    border-bottom: 2px solid #f3f4f6;
+    padding-bottom: 15px;
+}
+
+/* ========================================= */
+/* KHU VỰC TẠO MỚI (FORM)                    */
+/* ========================================= */
+.create-section {
+    background: #f8fafc;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #e2e8f0;
+    margin-bottom: 25px;
+}
+
+#titleInput, #contentInput, #typeSelect {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    font-size: 15px;
+    outline: none;
+    box-sizing: border-box;
+    transition: border-color 0.2s;
+}
+
+#titleInput { font-weight: 600; }
+#titleInput:focus, #contentInput:focus { border-color: #3b82f6; }
+
+.action-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+#typeSelect {
+    width: 300px;
+    margin-bottom: 0;
+    cursor: pointer;
+}
+
+.btn-save {
+    padding: 12px 30px;
+    background-color: #3b82f6;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn-save:hover { background-color: #2563eb; }
+.btn-save:disabled { background-color: #9ca3af; cursor: not-allowed; }
+
+/* ========================================= */
+/* BỘ LỌC TABS                               */
+/* ========================================= */
+.tabs {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.tab-btn {
+    padding: 8px 16px;
+    border: 1px solid #d1d5db;
+    background: white;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 14px;
+    color: #4b5563;
+    font-weight: 500;
+    transition: all 0.2s;
+}
+
+.tab-btn:hover { background: #f3f4f6; }
+.tab-btn.active {
+    background: #3b82f6;
+    color: white;
+    border-color: #3b82f6;
+}
+
+/* ========================================= */
+/* DANH SÁCH THẺ (CARDS)                     */
+/* ========================================= */
+.board-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 20px;
+}
+
+#loading {
+    text-align: center;
+    color: #6b7280;
+    font-style: italic;
+    padding: 20px 0;
+}
+
+.hidden { display: none !important; }
+
+/* Thẻ (Card) */
+.card {
+    padding: 18px;
+    border-radius: 8px;
+    border-left: 5px solid #d1d5db;
+    background: #fff;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    border-top: 1px solid #f3f4f6;
+    border-right: 1px solid #f3f4f6;
+    border-bottom: 1px solid #f3f4f6;
+}
+
+.card-note { border-left-color: #10b981; } /* Xanh lá cho ghi chú */
+.card-announcement { border-left-color: #ef4444; background: #fff5f5; } /* Đỏ nhạt cho thông báo */
+
+.card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+    font-size: 13px;
+    color: #6b7280;
+}
+
+.card-badge {
+    padding: 4px 8px;
+    border-radius: 6px;
+    font-weight: 600;
+}
+.badge-note { background: #d1fae5; color: #047857; }
+.badge-announcement { background: #fee2e2; color: #b91c1c; }
+
+.card-title {
+    font-size: 16px;
+    font-weight: 700;
+    color: #111827;
+    margin-bottom: 10px;
+}
+
+.card-content {
+    font-size: 15px;
+    color: #4b5563;
+    white-space: pre-wrap; /* Giữ nguyên định dạng xuống dòng của text */
+    line-height: 1.5;
+}

@@ -1,0 +1,26 @@
+.main-content { background-color: #f7f9fc; padding: 20px 30px; height: 100vh; overflow-y: auto; font-family: -apple-system, sans-serif;}
+.top-header { margin-bottom: 20px; }
+.page-title { margin: 0; font-size: 24px; color: #111827; }
+.page-subtitle { margin: 5px 0 0 0; font-size: 14px; color: #6b7280; }
+.card { background: #fff; border: 1px solid #e5e7eb; border-radius: 12px; padding: 20px; box-shadow: 0 1px 3px rgba(0,0,0,0.02); }
+
+.nhap-kho-layout { display: grid; grid-template-columns: 400px 1fr; gap: 20px; }
+.form-card h3, .history-card h3 { margin-top: 0; border-bottom: 2px solid #f3f4f6; padding-bottom: 10px; margin-bottom: 20px; color: #111827;}
+
+.form-group { margin-bottom: 15px; display: flex; flex-direction: column; gap: 5px; }
+.form-grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.form-group label { font-size: 13px; font-weight: 500; color: #374151; }
+.form-group input, .form-group select, .form-group textarea { padding: 10px; border: 1px solid #d1d5db; border-radius: 8px; font-size: 14px; outline: none; }
+.form-group input:focus, .form-group select:focus { border-color: #3b82f6; }
+
+.btn-primary { background: #22c55e; color: white; border: none; padding: 12px; border-radius: 8px; font-weight: 600; cursor: pointer; transition: 0.2s;}
+.btn-primary:hover { background: #16a34a; }
+.btn-primary:disabled { background: #9ca3af; cursor: not-allowed; }
+.w-100 { width: 100%; margin-top: 10px;}
+
+.table-container { overflow-y: auto; max-height: 500px; }
+.data-table { width: 100%; border-collapse: collapse; text-align: left; font-size: 13px; }
+.data-table th { padding: 12px; border-bottom: 1px solid #e5e7eb; color: #6b7280; background: #f9fafb; position: sticky; top: 0;}
+.data-table td { padding: 12px; border-bottom: 1px solid #f3f4f6; color: #111827; }
+.text-green { color: #166534; font-weight: bold; }
+.row-hover:hover { background-color: #f8fafc; }

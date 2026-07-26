@@ -1,0 +1,154 @@
+/* ========================================= */
+/* BỐ CỤC TOÀN TRANG (LAYOUT CHUẨN)          */
+/* ========================================= */
+body { 
+    margin: 0; 
+    display: flex; 
+    background-color: #f3f4f6; /* Xám nhạt công nghiệp */
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; 
+    height: 100vh; 
+    overflow: hidden; /* Chỉ cuộn phần nội dung bên phải */
+}
+
+/* ========================================= */
+/* SIDEBAR (MENU BÊN TRÁI)                   */
+/* ========================================= */
+.sidebar { 
+    width: 260px; 
+    background: #111827; 
+    color: white; 
+    height: 100vh; 
+    display: flex; 
+    flex-direction: column; 
+    box-shadow: 2px 0 10px rgba(0,0,0,0.1); 
+    z-index: 100; 
+    flex-shrink: 0;
+}
+
+.sidebar-logo { 
+    padding: 25px 20px; 
+    text-align: center; 
+    border-bottom: 1px solid #374151; 
+}
+
+.sidebar-logo h2 { 
+    margin: 0; 
+    color: #3b82f6; 
+    font-size: 24px; 
+    letter-spacing: 1px;
+}
+
+.sidebar-nav { 
+    padding: 20px 15px; 
+    display: flex; 
+    flex-direction: column; 
+    gap: 5px; 
+    overflow-y: auto;
+    flex: 1; /* Đẩy phần user-info xuống đáy */
+}
+
+/* NÚT BẤM MENU */
+.nav-item { 
+    display: flex; 
+    align-items: center; 
+    justify-content: space-between; 
+    padding: 12px 15px; 
+    color: #d1d5db; 
+    text-decoration: none; 
+    border-radius: 8px; 
+    transition: all 0.2s ease; 
+    font-size: 15px; 
+    font-weight: 500; 
+    cursor: pointer; 
+}
+.nav-item:hover, .nav-item.active { 
+    background: #374151; 
+    color: white; 
+}
+
+/* ========================================= */
+/* MENU HIGHLIGHT (ĐỔI MÀU NHẤN MẠNH)        */
+/* ========================================= */
+.nav-cross { color: #60a5fa; font-weight: bold; }
+.nav-oem { color: #f59e0b; font-weight: bold; }
+.nav-ai { color: #c084fc; font-weight: bold; }
+.nav-note { color: #10b981; font-weight: bold; }
+.nav-admin { color: #f43f5e; font-weight: bold; }
+
+/* Ép màu trắng khi đang chọn menu để không bị chìm chữ */
+.nav-item.nav-cross:hover, .nav-item.nav-cross.active,
+.nav-item.nav-oem:hover, .nav-item.nav-oem.active,
+.nav-item.nav-ai:hover, .nav-item.nav-ai.active,
+.nav-item.nav-note:hover, .nav-item.nav-note.active,
+.nav-item.nav-admin:hover, .nav-item.nav-admin.active {
+    color: #ffffff;
+}
+
+/* ========================================= */
+/* MENU DROPDOWN (THẢ XUỐNG CỦA QUẢN LÝ KHO) */
+/* ========================================= */
+.dropdown { display: flex; flex-direction: column; }
+.dropdown-content { 
+    display: none; 
+    flex-direction: column; 
+    background: #1f2937; 
+    margin-top: 5px; 
+    border-radius: 8px; 
+    padding: 5px 0; 
+    animation: slideDown 0.3s ease; 
+}
+
+.dropdown:hover .dropdown-content { display: flex; }
+
+.dropdown-content .nav-item { 
+    padding: 10px 15px 10px 40px; 
+    font-size: 14px; 
+    margin: 0 5px; 
+    color: #9ca3af; 
+}
+.dropdown-content .nav-item:hover, .dropdown-content .nav-item.active { 
+    color: #fff; 
+    background: #374151; 
+}
+
+@keyframes slideDown { 
+    from { opacity: 0; transform: translateY(-5px); } 
+    to { opacity: 1; transform: translateY(0); } 
+}
+
+/* ========================================= */
+/* KHU VỰC THÔNG TIN NHÂN VIÊN & ĐĂNG XUẤT   */
+/* ========================================= */
+.user-info-box {
+    padding: 15px 20px;
+    background: #1f2937;
+    border-top: 1px solid #374151;
+    text-align: center;
+}
+.user-info-box p { margin: 0 0 10px 0; font-size: 14px; color: #d1d5db; }
+.user-info-box strong { color: #fff; display: block; font-size: 15px; margin-top: 3px; }
+.btn-logout {
+    width: 100%;
+    padding: 8px;
+    background: transparent;
+    border: 1px solid #ef4444;
+    color: #ef4444;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.2s;
+}
+.btn-logout:hover {
+    background: #ef4444;
+    color: white;
+}
+
+/* ========================================= */
+/* MAIN CONTENT (KHUNG NỘI DUNG BÊN PHẢI)    */
+/* ========================================= */
+.main-content { 
+    flex: 1; 
+    overflow-y: auto; 
+    padding: 25px 35px; 
+    box-sizing: border-box; 
+}
