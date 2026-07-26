@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quản lý Sản phẩm - WMS</title>
+    <link rel="stylesheet" href="../chung/menu.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="sidebar-container"></div>
+    <main class="main-content">
+        <header class="top-header">
+            <div><h1 class="page-title">Danh mục Sản phẩm</h1></div>
+            <button id="btn-add-product" class="btn-primary">+ Thêm sản phẩm</button>
+        </header>
+        <div class="card product-section">
+            <div class="toolbar">
+                <div class="tabs-container">
+                    <button class="tab-btn active" data-tab="loc">Bộ Lọc</button>
+                    <button class="tab-btn" data-tab="curoa">Dây Curoa</button>
+                    <button class="tab-btn" data-tab="den">Hệ thống Đèn</button>
+                </div>
+                <div class="search-box">
+                    <input type="text" id="search-input" placeholder="🔍 Tìm mã, tên, ghi chú...">
+                </div>
+            </div>
+            <!-- KHUNG LƯỚI SẢN PHẨM DẠNG THẺ -->
+            <div id="product-grid" class="product-grid"></div>
+        </div>
+    </main>
+
+    <!-- MODAL CHI TIẾT SẢN PHẨM -->
+    <div id="detail-modal" class="modal-overlay hidden">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Chi tiết Sản phẩm</h2>
+                <button class="close-btn" onclick="document.getElementById('detail-modal').classList.add('hidden')">&times;</button>
+            </div>
+            <div id="detail-content" class="detail-body"></div>
+            <div class="modal-actions" style="margin-top: 20px;">
+                <button id="btn-edit-product" class="btn-primary" style="background:#f59e0b;">✏️ Sửa</button>
+                <button id="btn-delete-product" class="btn-primary" style="background:#ef4444;">🗑️ Xóa</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL THÊM / SỬA SẢN PHẨM -->
+    <div id="product-modal" class="modal-overlay hidden">
+        <div class="modal-content modal-lg">
+            <div class="modal-header">
+                <h2 id="modal-title">Thêm sản phẩm mới</h2>
+                <button id="btn-close-modal" class="close-btn">&times;</button>
+            </div>
+            <form id="add-product-form">
+                <div id="dynamic-form-fields" class="form-grid"></div>
+                <div class="modal-actions">
+                    <button type="button" id="btn-cancel" class="btn-secondary">Hủy</button>
+                    <button type="submit" class="btn-primary" id="btn-submit">Lưu sản phẩm</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="../chung/menu.js"></script>
+    <script type="module" src="script.js"></script>
+</body>
+</html>

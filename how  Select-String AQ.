@@ -1,0 +1,2625 @@
+[33mcommit 487b32ca3988b743ff41f32d6fbdacec121a28b9[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m)[m
+Author: Thanh Hai <haivothanh0603@gmail.com>
+Date:   Sun Jul 26 16:56:31 2026 +0700
+
+    First commit
+
+ .gitignore                                         |     4 [32m+[m
+ android/.gitignore                                 |   101 [32m+[m
+ android/.idea/.gitignore                           |     3 [32m+[m
+ android/.idea/AndroidProjectSystem.xml             |     6 [32m+[m
+ android/.idea/compiler.xml                         |     6 [32m+[m
+ android/.idea/deploymentTargetSelector.xml         |    23 [32m+[m
+ android/.idea/migrations.xml                       |    10 [32m+[m
+ android/.idea/misc.xml                             |    10 [32m+[m
+ android/.idea/runConfigurations.xml                |    17 [32m+[m
+ android/app/.gitignore                             |     2 [32m+[m
+ android/app/build.gradle                           |    54 [32m+[m
+ android/app/capacitor.build.gradle                 |    19 [32m+[m
+ android/app/proguard-rules.pro                     |    21 [32m+[m
+ .../myapp/ExampleInstrumentedTest.java             |    26 [32m+[m
+ android/app/src/main/AndroidManifest.xml           |    41 [32m+[m
+ .../main/java/com/example/app/MainActivity.java    |     5 [32m+[m
+ .../app/src/main/res/drawable-land-hdpi/splash.png |   Bin [31m0[m -> [32m7705[m bytes
+ .../app/src/main/res/drawable-land-mdpi/splash.png |   Bin [31m0[m -> [32m4040[m bytes
+ .../src/main/res/drawable-land-xhdpi/splash.png    |   Bin [31m0[m -> [32m9251[m bytes
+ .../src/main/res/drawable-land-xxhdpi/splash.png   |   Bin [31m0[m -> [32m13984[m bytes
+ .../src/main/res/drawable-land-xxxhdpi/splash.png  |   Bin [31m0[m -> [32m17683[m bytes
+ .../app/src/main/res/drawable-port-hdpi/splash.png |   Bin [31m0[m -> [32m7934[m bytes
+ .../app/src/main/res/drawable-port-mdpi/splash.png |   Bin [31m0[m -> [32m4096[m bytes
+ .../src/main/res/drawable-port-xhdpi/splash.png    |   Bin [31m0[m -> [32m9875[m bytes
+ .../src/main/res/drawable-port-xxhdpi/splash.png   |   Bin [31m0[m -> [32m13346[m bytes
+ .../src/main/res/drawable-port-xxxhdpi/splash.png  |   Bin [31m0[m -> [32m17489[m bytes
+ .../res/drawable-v24/ic_launcher_foreground.xml    |    34 [32m+[m
+ .../main/res/drawable/ic_launcher_background.xml   |   170 [32m+[m
+ android/app/src/main/res/drawable/splash.png       |   Bin [31m0[m -> [32m4040[m bytes
+ android/app/src/main/res/layout/activity_main.xml  |    12 [32m+[m
+ .../src/main/res/mipmap-anydpi-v26/ic_launcher.xml |     5 [32m+[m
+ .../res/mipmap-anydpi-v26/ic_launcher_round.xml    |     5 [32m+[m
+ .../app/src/main/res/mipmap-hdpi/ic_launcher.png   |   Bin [31m0[m -> [32m2786[m bytes
+ .../res/mipmap-hdpi/ic_launcher_foreground.png     |   Bin [31m0[m -> [32m3450[m bytes
+ .../src/main/res/mipmap-hdpi/ic_launcher_round.png |   Bin [31m0[m -> [32m4341[m bytes
+ .../app/src/main/res/mipmap-mdpi/ic_launcher.png   |   Bin [31m0[m -> [32m1869[m bytes
+ .../res/mipmap-mdpi/ic_launcher_foreground.png     |   Bin [31m0[m -> [32m2110[m bytes
+ .../src/main/res/mipmap-mdpi/ic_launcher_round.png |   Bin [31m0[m -> [32m2725[m bytes
+ .../app/src/main/res/mipmap-xhdpi/ic_launcher.png  |   Bin [31m0[m -> [32m3981[m bytes
+ .../res/mipmap-xhdpi/ic_launcher_foreground.png    |   Bin [31m0[m -> [32m5036[m bytes
+ .../main/res/mipmap-xhdpi/ic_launcher_round.png    |   Bin [31m0[m -> [32m6593[m bytes
+ .../app/src/main/res/mipmap-xxhdpi/ic_launcher.png |   Bin [31m0[m -> [32m6644[m bytes
+ .../res/mipmap-xxhdpi/ic_launcher_foreground.png   |   Bin [31m0[m -> [32m9793[m bytes
+ .../main/res/mipmap-xxhdpi/ic_launcher_round.png   |   Bin [31m0[m -> [32m10455[m bytes
+ .../src/main/res/mipmap-xxxhdpi/ic_launcher.png    |   Bin [31m0[m -> [32m9441[m bytes
+ .../res/mipmap-xxxhdpi/ic_launcher_foreground.png  |   Bin [31m0[m -> [32m15529[m bytes
+ .../main/res/mipmap-xxxhdpi/ic_launcher_round.png  |   Bin [31m0[m -> [32m15916[m bytes
+ .../src/main/res/values/ic_launcher_background.xml |     4 [32m+[m
+ android/app/src/main/res/values/strings.xml        |     7 [32m+[m
+ android/app/src/main/res/values/styles.xml         |    22 [32m+[m
+ android/app/src/main/res/xml/file_paths.xml        |     5 [32m+[m
+ .../com/getcapacitor/myapp/ExampleUnitTest.java    |    18 [32m+[m
+ android/build.gradle                               |    29 [32m+[m
+ android/capacitor.settings.gradle                  |     3 [32m+[m
+ android/gradle.properties                          |    22 [32m+[m
+ android/gradle/wrapper/gradle-wrapper.jar          |   Bin [31m0[m -> [32m43764[m bytes
+ android/gradle/wrapper/gradle-wrapper.properties   |     7 [32m+[m
+ android/gradlew                                    |   251 [32m+[m
+ android/gradlew.bat                                |    94 [32m+[m
+ android/settings.gradle                            |     5 [32m+[m
+ android/variables.gradle                           |    16 [32m+[m
+ capacitor.config.json                              |     6 [32m+[m
+ node_modules/.bin/cap                              |    16 [32m+[m
+ node_modules/.bin/cap.cmd                          |    17 [32m+[m
+ node_modules/.bin/cap.ps1                          |    28 [32m+[m
+ node_modules/.bin/capacitor                        |    16 [32m+[m
+ node_modules/.bin/capacitor.cmd                    |    17 [32m+[m
+ node_modules/.bin/capacitor.ps1                    |    28 [32m+[m
+ node_modules/.bin/is-docker                        |    16 [32m+[m
+ node_modules/.bin/is-docker.cmd                    |    17 [32m+[m
+ node_modules/.bin/is-docker.ps1                    |    28 [32m+[m
+ node_modules/.bin/native-run                       |    16 [32m+[m
+ node_modules/.bin/native-run.cmd                   |    17 [32m+[m
+ node_modules/.bin/native-run.ps1                   |    28 [32m+[m
+ node_modules/.bin/node-which                       |    16 [32m+[m
+ node_modules/.bin/node-which.cmd                   |    17 [32m+[m
+ node_modules/.bin/node-which.ps1                   |    28 [32m+[m
+ node_modules/.bin/rimraf                           |    16 [32m+[m
+ node_modules/.bin/rimraf.cmd                       |    17 [32m+[m
+ node_modules/.bin/rimraf.ps1                       |    28 [32m+[m
+ node_modules/.bin/semver                           |    16 [32m+[m
+ node_modules/.bin/semver.cmd                       |    17 [32m+[m
+ node_modules/.bin/semver.ps1                       |    28 [32m+[m
+ node_modules/.bin/tree-kill                        |    16 [32m+[m
+ node_modules/.bin/tree-kill.cmd                    |    17 [32m+[m
+ node_modules/.bin/tree-kill.ps1                    |    28 [32m+[m
+ node_modules/.package-lock.json                    |  1065 [32m+[m
+ node_modules/@capacitor/android/LICENSE            |    21 [32m+[m
+ .../@capacitor/android/capacitor/build.gradle      |    94 [32m+[m
+ .../0bfc1ea1183c47b2ffa5fc7c0ec10210/results.bin   |     1 [32m+[m
+ .../transformed/classes/classes_dex/classes.dex    |   Bin [31m0[m -> [32m208948[m bytes
+ .../d14857ded7ea9fa40fbe0faeec9a0bf9/results.bin   |     1 [32m+[m
+ .../com/getcapacitor/AndroidProtocolHandler.dex    |   Bin [31m0[m -> [32m4888[m bytes
+ .../com/getcapacitor/App$AppRestoredListener.dex   |   Bin [31m0[m -> [32m908[m bytes
+ .../getcapacitor/App$AppStatusChangeListener.dex   |   Bin [31m0[m -> [32m912[m bytes
+ .../com/getcapacitor/App.dex                       |   Bin [31m0[m -> [32m1744[m bytes
+ .../com/getcapacitor/AppUUID.dex                   |   Bin [31m0[m -> [32m2908[m bytes
+ .../com/getcapacitor/Bridge$1.dex                  |   Bin [31m0[m -> [32m1376[m bytes
+ .../com/getcapacitor/Bridge$Builder.dex            |   Bin [31m0[m -> [32m5872[m bytes
+ .../com/getcapacitor/Bridge.dex                    |   Bin [31m0[m -> [32m40008[m bytes
+ .../com/getcapacitor/BridgeActivity.dex            |   Bin [31m0[m -> [32m5532[m bytes
+ ...ridgeWebChromeClient$ActivityResultListener.dex |   Bin [31m0[m -> [32m1004[m bytes
+ .../BridgeWebChromeClient$PermissionListener.dex   |   Bin [31m0[m -> [32m972[m bytes
+ .../com/getcapacitor/BridgeWebChromeClient.dex     |   Bin [31m0[m -> [32m21508[m bytes
+ .../com/getcapacitor/BridgeWebViewClient.dex       |   Bin [31m0[m -> [32m3508[m bytes
+ .../com/getcapacitor/CapConfig$Builder.dex         |   Bin [31m0[m -> [32m5572[m bytes
+ .../com/getcapacitor/CapConfig.dex                 |   Bin [31m0[m -> [32m12580[m bytes
+ .../com/getcapacitor/CapacitorWebView.dex          |   Bin [31m0[m -> [32m2280[m bytes
+ .../com/getcapacitor/FileUtils$Type.dex            |   Bin [31m0[m -> [32m1816[m bytes
+ .../com/getcapacitor/FileUtils.dex                 |   Bin [31m0[m -> [32m7860[m bytes
+ .../com/getcapacitor/InvalidPluginException.dex    |   Bin [31m0[m -> [32m724[m bytes
+ .../getcapacitor/InvalidPluginMethodException.dex  |   Bin [31m0[m -> [32m932[m bytes
+ .../com/getcapacitor/JSArray.dex                   |   Bin [31m0[m -> [32m1892[m bytes
+ .../com/getcapacitor/JSExport.dex                  |   Bin [31m0[m -> [32m7112[m bytes
+ .../com/getcapacitor/JSExportException.dex         |   Bin [31m0[m -> [32m896[m bytes
+ .../com/getcapacitor/JSInjector.dex                |   Bin [31m0[m -> [32m3328[m bytes
+ .../com/getcapacitor/JSObject.dex                  |   Bin [31m0[m -> [32m4132[m bytes
+ .../com/getcapacitor/JSValue.dex                   |   Bin [31m0[m -> [32m1832[m bytes
+ .../com/getcapacitor/Logger.dex                    |   Bin [31m0[m -> [32m2596[m bytes
+ .../com/getcapacitor/MessageHandler.dex            |   Bin [31m0[m -> [32m7764[m bytes
+ .../com/getcapacitor/NativePlugin.dex              |   Bin [31m0[m -> [32m1148[m bytes
+ .../com/getcapacitor/PermissionState.dex           |   Bin [31m0[m -> [32m2204[m bytes
+ .../com/getcapacitor/Plugin.dex                    |   Bin [31m0[m -> [32m19520[m bytes
+ .../PluginCall$PluginCallDataTypeException.dex     |   Bin [31m0[m -> [32m1176[m bytes
+ .../com/getcapacitor/PluginCall.dex                |   Bin [31m0[m -> [32m7108[m bytes
+ .../com/getcapacitor/PluginConfig.dex              |   Bin [31m0[m -> [32m1984[m bytes
+ .../com/getcapacitor/PluginHandle.dex              |   Bin [31m0[m -> [32m5156[m bytes
+ .../com/getcapacitor/PluginInvocationException.dex |   Bin [31m0[m -> [32m924[m bytes
+ .../com/getcapacitor/PluginLoadException.dex       |   Bin [31m0[m -> [32m904[m bytes
+ .../com/getcapacitor/PluginManager.dex             |   Bin [31m0[m -> [32m3252[m bytes
+ .../com/getcapacitor/PluginMethod.dex              |   Bin [31m0[m -> [32m1056[m bytes
+ .../com/getcapacitor/PluginMethodHandle.dex        |   Bin [31m0[m -> [32m1140[m bytes
+ .../com/getcapacitor/PluginResult.dex              |   Bin [31m0[m -> [32m2992[m bytes
+ .../com/getcapacitor/ProcessedRoute.dex            |   Bin [31m0[m -> [32m1196[m bytes
+ .../com/getcapacitor/RouteProcessor.dex            |   Bin [31m0[m -> [32m660[m bytes
+ .../com/getcapacitor/ServerPath$PathType.dex       |   Bin [31m0[m -> [32m1808[m bytes
+ .../com/getcapacitor/ServerPath.dex                |   Bin [31m0[m -> [32m1064[m bytes
+ .../com/getcapacitor/UriMatcher.dex                |   Bin [31m0[m -> [32m3520[m bytes
+ .../com/getcapacitor/WebViewListener.dex           |   Bin [31m0[m -> [32m1256[m bytes
+ .../com/getcapacitor/WebViewLocalServer$1.dex      |   Bin [31m0[m -> [32m3096[m bytes
+ .../WebViewLocalServer$LazyInputStream.dex         |   Bin [31m0[m -> [32m1944[m bytes
+ .../WebViewLocalServer$LollipopLazyInputStream.dex |   Bin [31m0[m -> [32m1400[m bytes
+ .../WebViewLocalServer$PathHandler.dex             |   Bin [31m0[m -> [32m2564[m bytes
+ .../com/getcapacitor/WebViewLocalServer.dex        |   Bin [31m0[m -> [32m16116[m bytes
+ .../getcapacitor/annotation/ActivityCallback.dex   |   Bin [31m0[m -> [32m884[m bytes
+ .../getcapacitor/annotation/CapacitorPlugin.dex    |   Bin [31m0[m -> [32m1096[m bytes
+ .../com/getcapacitor/annotation/Permission.dex     |   Bin [31m0[m -> [32m1000[m bytes
+ .../getcapacitor/annotation/PermissionCallback.dex |   Bin [31m0[m -> [32m892[m bytes
+ .../cordova/CapacitorCordovaCookieManager.dex      |   Bin [31m0[m -> [32m1712[m bytes
+ .../cordova/MockCordovaInterfaceImpl.dex           |   Bin [31m0[m -> [32m2044[m bytes
+ ...kCordovaWebViewImpl$CapacitorEvalBridgeMode.dex |   Bin [31m0[m -> [32m2660[m bytes
+ .../cordova/MockCordovaWebViewImpl.dex             |   Bin [31m0[m -> [32m8456[m bytes
+ .../getcapacitor/plugin/CapacitorCookieManager.dex |   Bin [31m0[m -> [32m6628[m bytes
+ .../com/getcapacitor/plugin/CapacitorCookies.dex   |   Bin [31m0[m -> [32m5352[m bytes
+ .../com/getcapacitor/plugin/CapacitorHttp$1.dex    |   Bin [31m0[m -> [32m2204[m bytes
+ .../com/getcapacitor/plugin/CapacitorHttp.dex      |   Bin [31m0[m -> [32m4564[m bytes
+ .../com/getcapacitor/plugin/SystemBars$1.dex       |   Bin [31m0[m -> [32m1452[m bytes
+ .../com/getcapacitor/plugin/SystemBars.dex         |   Bin [31m0[m -> [32m14976[m bytes
+ .../com/getcapacitor/plugin/WebView.dex            |   Bin [31m0[m -> [32m2200[m bytes
+ .../com/getcapacitor/plugin/util/AssetUtil.dex     |   Bin [31m0[m -> [32m7692[m bytes
+ .../plugin/util/CapacitorHttpUrlConnection.dex     |   Bin [31m0[m -> [32m9968[m bytes
+ ...HttpRequestHandler$HttpURLConnectionBuilder.dex |   Bin [31m0[m -> [32m4968[m bytes
+ .../util/HttpRequestHandler$ProgressEmitter.dex    |   Bin [31m0[m -> [32m1024[m bytes
+ .../util/HttpRequestHandler$ResponseType.dex       |   Bin [31m0[m -> [32m2416[m bytes
+ .../plugin/util/HttpRequestHandler.dex             |   Bin [31m0[m -> [32m9708[m bytes
+ .../plugin/util/ICapacitorHttpUrlConnection.dex    |   Bin [31m0[m -> [32m952[m bytes
+ .../com/getcapacitor/plugin/util/MimeType.dex      |   Bin [31m0[m -> [32m1928[m bytes
+ .../com/getcapacitor/util/HostMask$Any.dex         |   Bin [31m0[m -> [32m1964[m bytes
+ .../com/getcapacitor/util/HostMask$Nothing.dex     |   Bin [31m0[m -> [32m1044[m bytes
+ .../com/getcapacitor/util/HostMask$Parser.dex      |   Bin [31m0[m -> [32m1440[m bytes
+ .../com/getcapacitor/util/HostMask$Simple.dex      |   Bin [31m0[m -> [32m2096[m bytes
+ .../com/getcapacitor/util/HostMask$Util.dex        |   Bin [31m0[m -> [32m1884[m bytes
+ .../com/getcapacitor/util/HostMask.dex             |   Bin [31m0[m -> [32m988[m bytes
+ .../com/getcapacitor/util/InternalUtils.dex        |   Bin [31m0[m -> [32m1556[m bytes
+ .../com/getcapacitor/util/JSONUtils.dex            |   Bin [31m0[m -> [32m2500[m bytes
+ .../com/getcapacitor/util/PermissionHelper.dex     |   Bin [31m0[m -> [32m2772[m bytes
+ .../com/getcapacitor/util/WebColor.dex             |   Bin [31m0[m -> [32m1476[m bytes
+ .../bundleLibRuntimeToDirDebug/desugar_graph.bin   |   Bin [31m0[m -> [32m4916[m bytes
+ .../processDebugManifest/aapt/AndroidManifest.xml  |     7 [32m+[m
+ .../processDebugManifest/aapt/output-metadata.json |    18 [32m+[m
+ .../debug/syncDebugLibJars/classes.jar             |   Bin [31m0[m -> [32m189986[m bytes
+ .../writeDebugAarMetadata/aar-metadata.properties  |     6 [32m+[m
+ .../javaPreCompileDebug/annotationProcessors.json  |     1 [32m+[m
+ .../annotationProcessors.json                      |     1 [32m+[m
+ .../annotationProcessors.json                      |     1 [32m+[m
+ .../debug/extractDebugAnnotations/typedefs.txt     |     0
+ .../assets/debug/mergeDebugAssets/native-bridge.js |  1039 [32m+[m
+ .../processDebugAndroidTestResources/R.jar         |   Bin [31m0[m -> [32m311285[m bytes
+ .../generateDebugUnitTestStubRFile/R.jar           |   Bin [31m0[m -> [32m205125[m bytes
+ .../debug/bundleLibCompileToJarDebug/classes.jar   |   Bin [31m0[m -> [32m388390[m bytes
+ .../debug/generateDebugRFile/R.jar                 |   Bin [31m0[m -> [32m2863[m bytes
+ .../debug/generateDebugRFile/R.txt                 |     9 [32m+[m
+ .../layout_capacitor_bridge_layout_main.xml.flat   |   Bin [31m0[m -> [32m1004[m bytes
+ .../out/layout_no_webview.xml.flat                 |   Bin [31m0[m -> [32m1000[m bytes
+ .../incremental/debug-mergeJavaRes/merge-state     |   Bin [31m0[m -> [32m478[m bytes
+ .../compile-file-map.properties                    |     3 [32m+[m
+ .../merged.dir/values/values.xml                   |    11 [32m+[m
+ .../debug/packageDebugResources/merger.xml         |     5 [32m+[m
+ .../compile-file-map.properties                    |     1 [32m+[m
+ .../merged.dir/values-af/values-af.xml             |    39 [32m+[m
+ .../merged.dir/values-am/values-am.xml             |    39 [32m+[m
+ .../merged.dir/values-ar/values-ar.xml             |    39 [32m+[m
+ .../merged.dir/values-as/values-as.xml             |    39 [32m+[m
+ .../merged.dir/values-az/values-az.xml             |    39 [32m+[m
+ .../values-b+sr+Latn/values-b+sr+Latn.xml          |    39 [32m+[m
+ .../merged.dir/values-be/values-be.xml             |    39 [32m+[m
+ .../merged.dir/values-bg/values-bg.xml             |    39 [32m+[m
+ .../merged.dir/values-bn/values-bn.xml             |    39 [32m+[m
+ .../merged.dir/values-bs/values-bs.xml             |    39 [32m+[m
+ .../merged.dir/values-ca/values-ca.xml             |    39 [32m+[m
+ .../merged.dir/values-cs/values-cs.xml             |    39 [32m+[m
+ .../merged.dir/values-da/values-da.xml             |    39 [32m+[m
+ .../merged.dir/values-de/values-de.xml             |    39 [32m+[m
+ .../merged.dir/values-el/values-el.xml             |    39 [32m+[m
+ .../merged.dir/values-en-rAU/values-en-rAU.xml     |    39 [32m+[m
+ .../merged.dir/values-en-rCA/values-en-rCA.xml     |    39 [32m+[m
+ .../merged.dir/values-en-rGB/values-en-rGB.xml     |    39 [32m+[m
+ .../merged.dir/values-en-rIN/values-en-rIN.xml     |    39 [32m+[m
+ .../merged.dir/values-en-rXC/values-en-rXC.xml     |    39 [32m+[m
+ .../merged.dir/values-es-rUS/values-es-rUS.xml     |    39 [32m+[m
+ .../merged.dir/values-es/values-es.xml             |    39 [32m+[m
+ .../merged.dir/values-et/values-et.xml             |    39 [32m+[m
+ .../merged.dir/values-eu/values-eu.xml             |    39 [32m+[m
+ .../merged.dir/values-fa/values-fa.xml             |    39 [32m+[m
+ .../merged.dir/values-fi/values-fi.xml             |    39 [32m+[m
+ .../merged.dir/values-fr-rCA/values-fr-rCA.xml     |    39 [32m+[m
+ .../merged.dir/values-fr/values-fr.xml             |    39 [32m+[m
+ .../merged.dir/values-gl/values-gl.xml             |    39 [32m+[m
+ .../merged.dir/values-gu/values-gu.xml             |    39 [32m+[m
+ .../values-h720dp-v13/values-h720dp-v13.xml        |     4 [32m+[m
+ .../merged.dir/values-hdpi-v4/values-hdpi-v4.xml   |     8 [32m+[m
+ .../merged.dir/values-hi/values-hi.xml             |    39 [32m+[m
+ .../merged.dir/values-hr/values-hr.xml             |    39 [32m+[m
+ .../merged.dir/values-hu/values-hu.xml             |    39 [32m+[m
+ .../merged.dir/values-hy/values-hy.xml             |    39 [32m+[m
+ .../merged.dir/values-in/values-in.xml             |    39 [32m+[m
+ .../merged.dir/values-is/values-is.xml             |    39 [32m+[m
+ .../merged.dir/values-it/values-it.xml             |    39 [32m+[m
+ .../merged.dir/values-iw/values-iw.xml             |    39 [32m+[m
+ .../merged.dir/values-ja/values-ja.xml             |    39 [32m+[m
+ .../merged.dir/values-ka/values-ka.xml             |    39 [32m+[m
+ .../merged.dir/values-kk/values-kk.xml             |    39 [32m+[m
+ .../merged.dir/values-km/values-km.xml             |    39 [32m+[m
+ .../merged.dir/values-kn/values-kn.xml             |    39 [32m+[m
+ .../merged.dir/values-ko/values-ko.xml             |    39 [32m+[m
+ .../merged.dir/values-ky/values-ky.xml             |    39 [32m+[m
+ .../merged.dir/values-land/values-land.xml         |     6 [32m+[m
+ .../merged.dir/values-large-v4/values-large-v4.xml |    12 [32m+[m
+ .../values-ldltr-v21/values-ldltr-v21.xml          |     4 [32m+[m
+ .../merged.dir/values-lo/values-lo.xml             |    39 [32m+[m
+ .../merged.dir/values-lt/values-lt.xml             |    39 [32m+[m
+ .../merged.dir/values-lv/values-lv.xml             |    39 [32m+[m
+ .../merged.dir/values-mk/values-mk.xml             |    39 [32m+[m
+ .../merged.dir/values-ml/values-ml.xml             |    39 [32m+[m
+ .../merged.dir/values-mn/values-mn.xml             |    39 [32m+[m
+ .../merged.dir/values-mr/values-mr.xml             |    39 [32m+[m
+ .../merged.dir/values-ms/values-ms.xml             |    39 [32m+[m
+ .../merged.dir/values-my/values-my.xml             |    39 [32m+[m
+ .../merged.dir/values-nb/values-nb.xml             |    39 [32m+[m
+ .../merged.dir/values-ne/values-ne.xml             |    39 [32m+[m
+ .../merged.dir/values-night-v8/values-night-v8.xml |    12 [32m+[m
+ .../merged.dir/values-nl/values-nl.xml             |    39 [32m+[m
+ .../merged.dir/values-or/values-or.xml             |    39 [32m+[m
+ .../merged.dir/values-pa/values-pa.xml             |    39 [32m+[m
+ .../merged.dir/values-pl/values-pl.xml             |    39 [32m+[m
+ .../merged.dir/values-port/values-port.xml         |     4 [32m+[m
+ .../merged.dir/values-pt-rBR/values-pt-rBR.xml     |    39 [32m+[m
+ .../merged.dir/values-pt-rPT/values-pt-rPT.xml     |    39 [32m+[m
+ .../merged.dir/values-pt/values-pt.xml             |    39 [32m+[m
+ .../merged.dir/values-ro/values-ro.xml             |    39 [32m+[m
+ .../merged.dir/values-ru/values-ru.xml             |    39 [32m+[m
+ .../merged.dir/values-si/values-si.xml             |    39 [32m+[m
+ .../merged.dir/values-sk/values-sk.xml             |    39 [32m+[m
+ .../merged.dir/values-sl/values-sl.xml             |    39 [32m+[m
+ .../merged.dir/values-sq/values-sq.xml             |    39 [32m+[m
+ .../merged.dir/values-sr/values-sr.xml             |    39 [32m+[m
+ .../merged.dir/values-sv/values-sv.xml             |    39 [32m+[m
+ .../merged.dir/values-sw/values-sw.xml             |    39 [32m+[m
+ .../values-sw600dp-v13/values-sw600dp-v13.xml      |    11 [32m+[m
+ .../merged.dir/values-ta/values-ta.xml             |    39 [32m+[m
+ .../merged.dir/values-te/values-te.xml             |    39 [32m+[m
+ .../merged.dir/values-th/values-th.xml             |    39 [32m+[m
+ .../merged.dir/values-tl/values-tl.xml             |    39 [32m+[m
+ .../merged.dir/values-tr/values-tr.xml             |    39 [32m+[m
+ .../merged.dir/values-uk/values-uk.xml             |    39 [32m+[m
+ .../merged.dir/values-ur/values-ur.xml             |    39 [32m+[m
+ .../merged.dir/values-uz/values-uz.xml             |    39 [32m+[m
+ .../merged.dir/values-v16/values-v16.xml           |     7 [32m+[m
+ .../merged.dir/values-v17/values-v17.xml           |    62 [32m+[m
+ .../merged.dir/values-v18/values-v18.xml           |    20 [32m+[m
+ .../merged.dir/values-v21/values-v21.xml           |   295 [32m+[m
+ .../merged.dir/values-v22/values-v22.xml           |    15 [32m+[m
+ .../merged.dir/values-v23/values-v23.xml           |    51 [32m+[m
+ .../merged.dir/values-v24/values-v24.xml           |     5 [32m+[m
+ .../merged.dir/values-v25/values-v25.xml           |     9 [32m+[m
+ .../merged.dir/values-v26/values-v26.xml           |    18 [32m+[m
+ .../merged.dir/values-v27/values-v27.xml           |    11 [32m+[m
+ .../merged.dir/values-v28/values-v28.xml           |    31 [32m+[m
+ .../merged.dir/values-v29/values-v29.xml           |    10 [32m+[m
+ .../merged.dir/values-v31/values-v31.xml           |    15 [32m+[m
+ .../merged.dir/values-vi/values-vi.xml             |    39 [32m+[m
+ .../values-watch-v20/values-watch-v20.xml          |    20 [32m+[m
+ .../values-watch-v21/values-watch-v21.xml          |    15 [32m+[m
+ .../values-xlarge-v4/values-xlarge-v4.xml          |     9 [32m+[m
+ .../merged.dir/values-zh-rCN/values-zh-rCN.xml     |    39 [32m+[m
+ .../merged.dir/values-zh-rHK/values-zh-rHK.xml     |    39 [32m+[m
+ .../merged.dir/values-zh-rTW/values-zh-rTW.xml     |    39 [32m+[m
+ .../merged.dir/values-zu/values-zu.xml             |    39 [32m+[m
+ .../merged.dir/values/values.xml                   |  3309 [32m+++[m
+ .../mergeDebugAndroidTestResources/merger.xml      |  4165 [32m+++[m
+ .../incremental/mergeDebugAssets/merger.xml        |     2 [32m+[m
+ .../incremental/mergeDebugJniLibFolders/merger.xml |     2 [32m+[m
+ .../incremental/mergeDebugShaders/merger.xml       |     2 [32m+[m
+ .../com/getcapacitor/AndroidProtocolHandler.class  |   Bin [31m0[m -> [32m5275[m bytes
+ .../com/getcapacitor/App$AppRestoredListener.class |   Bin [31m0[m -> [32m283[m bytes
+ .../getcapacitor/App$AppStatusChangeListener.class |   Bin [31m0[m -> [32m284[m bytes
+ .../classes/com/getcapacitor/App.class             |   Bin [31m0[m -> [32m1734[m bytes
+ .../classes/com/getcapacitor/AppUUID.class         |   Bin [31m0[m -> [32m3223[m bytes
+ .../classes/com/getcapacitor/Bridge$1.class        |   Bin [31m0[m -> [32m903[m bytes
+ .../classes/com/getcapacitor/Bridge$Builder.class  |   Bin [31m0[m -> [32m7283[m bytes
+ .../classes/com/getcapacitor/Bridge.class          |   Bin [31m0[m -> [32m47562[m bytes
+ .../classes/com/getcapacitor/BridgeActivity.class  |   Bin [31m0[m -> [32m6015[m bytes
+ ...dgeWebChromeClient$ActivityResultListener.class |   Bin [31m0[m -> [32m356[m bytes
+ .../BridgeWebChromeClient$PermissionListener.class |   Bin [31m0[m -> [32m328[m bytes
+ .../com/getcapacitor/BridgeWebChromeClient.class   |   Bin [31m0[m -> [32m22787[m bytes
+ .../com/getcapacitor/BridgeWebViewClient.class     |   Bin [31m0[m -> [32m4401[m bytes
+ .../com/getcapacitor/CapConfig$Builder.class       |   Bin [31m0[m -> [32m4387[m bytes
+ .../classes/com/getcapacitor/CapConfig.class       |   Bin [31m0[m -> [32m13257[m bytes
+ .../com/getcapacitor/CapacitorWebView.class        |   Bin [31m0[m -> [32m2186[m bytes
+ .../classes/com/getcapacitor/FileUtils$Type.class  |   Bin [31m0[m -> [32m1281[m bytes
+ .../classes/com/getcapacitor/FileUtils.class       |   Bin [31m0[m -> [32m9440[m bytes
+ .../com/getcapacitor/InvalidPluginException.class  |   Bin [31m0[m -> [32m386[m bytes
+ .../InvalidPluginMethodException.class             |   Bin [31m0[m -> [32m687[m bytes
+ .../classes/com/getcapacitor/JSArray.class         |   Bin [31m0[m -> [32m1675[m bytes
+ .../classes/com/getcapacitor/JSExport.class        |   Bin [31m0[m -> [32m7712[m bytes
+ .../com/getcapacitor/JSExportException.class       |   Bin [31m0[m -> [32m654[m bytes
+ .../classes/com/getcapacitor/JSInjector.class      |   Bin [31m0[m -> [32m3560[m bytes
+ .../classes/com/getcapacitor/JSObject.class        |   Bin [31m0[m -> [32m5690[m bytes
+ .../classes/com/getcapacitor/JSValue.class         |   Bin [31m0[m -> [32m1901[m bytes
+ .../classes/com/getcapacitor/Logger.class          |   Bin [31m0[m -> [32m2865[m bytes
+ .../classes/com/getcapacitor/MessageHandler.class  |   Bin [31m0[m -> [32m8232[m bytes
+ .../classes/com/getcapacitor/NativePlugin.class    |   Bin [31m0[m -> [32m566[m bytes
+ .../classes/com/getcapacitor/PermissionState.class |   Bin [31m0[m -> [32m1827[m bytes
+ .../classes/com/getcapacitor/Plugin.class          |   Bin [31m0[m -> [32m25059[m bytes
+ .../PluginCall$PluginCallDataTypeException.class   |   Bin [31m0[m -> [32m684[m bytes
+ .../classes/com/getcapacitor/PluginCall.class      |   Bin [31m0[m -> [32m10210[m bytes
+ .../classes/com/getcapacitor/PluginConfig.class    |   Bin [31m0[m -> [32m2270[m bytes
+ .../classes/com/getcapacitor/PluginHandle.class    |   Bin [31m0[m -> [32m5926[m bytes
+ .../getcapacitor/PluginInvocationException.class   |   Bin [31m0[m -> [32m678[m bytes
+ .../com/getcapacitor/PluginLoadException.class     |   Bin [31m0[m -> [32m660[m bytes
+ .../classes/com/getcapacitor/PluginManager.class   |   Bin [31m0[m -> [32m3264[m bytes
+ .../classes/com/getcapacitor/PluginMethod.class    |   Bin [31m0[m -> [32m546[m bytes
+ .../com/getcapacitor/PluginMethodHandle.class      |   Bin [31m0[m -> [32m980[m bytes
+ .../classes/com/getcapacitor/PluginResult.class    |   Bin [31m0[m -> [32m3582[m bytes
+ .../classes/com/getcapacitor/ProcessedRoute.class  |   Bin [31m0[m -> [32m966[m bytes
+ .../classes/com/getcapacitor/RouteProcessor.class  |   Bin [31m0[m -> [32m218[m bytes
+ .../com/getcapacitor/ServerPath$PathType.class     |   Bin [31m0[m -> [32m1241[m bytes
+ .../classes/com/getcapacitor/ServerPath.class      |   Bin [31m0[m -> [32m821[m bytes
+ .../classes/com/getcapacitor/UriMatcher.class      |   Bin [31m0[m -> [32m4020[m bytes
+ .../classes/com/getcapacitor/WebViewListener.class |   Bin [31m0[m -> [32m1113[m bytes
+ .../com/getcapacitor/WebViewLocalServer$1.class    |   Bin [31m0[m -> [32m2733[m bytes
+ .../WebViewLocalServer$LazyInputStream.class       |   Bin [31m0[m -> [32m1741[m bytes
+ ...ebViewLocalServer$LollipopLazyInputStream.class |   Bin [31m0[m -> [32m1136[m bytes
+ .../WebViewLocalServer$PathHandler.class           |   Bin [31m0[m -> [32m2593[m bytes
+ .../com/getcapacitor/WebViewLocalServer.class      |   Bin [31m0[m -> [32m18805[m bytes
+ .../getcapacitor/annotation/ActivityCallback.class |   Bin [31m0[m -> [32m413[m bytes
+ .../getcapacitor/annotation/CapacitorPlugin.class  |   Bin [31m0[m -> [32m505[m bytes
+ .../com/getcapacitor/annotation/Permission.class   |   Bin [31m0[m -> [32m431[m bytes
+ .../annotation/PermissionCallback.class            |   Bin [31m0[m -> [32m417[m bytes
+ .../cordova/CapacitorCordovaCookieManager.class    |   Bin [31m0[m -> [32m1494[m bytes
+ .../cordova/MockCordovaInterfaceImpl.class         |   Bin [31m0[m -> [32m1801[m bytes
+ ...ordovaWebViewImpl$CapacitorEvalBridgeMode.class |   Bin [31m0[m -> [32m2260[m bytes
+ .../cordova/MockCordovaWebViewImpl.class           |   Bin [31m0[m -> [32m9905[m bytes
+ .../plugin/CapacitorCookieManager.class            |   Bin [31m0[m -> [32m7675[m bytes
+ .../com/getcapacitor/plugin/CapacitorCookies.class |   Bin [31m0[m -> [32m5967[m bytes
+ .../com/getcapacitor/plugin/CapacitorHttp$1.class  |   Bin [31m0[m -> [32m1952[m bytes
+ .../com/getcapacitor/plugin/CapacitorHttp.class    |   Bin [31m0[m -> [32m4925[m bytes
+ .../com/getcapacitor/plugin/SystemBars$1.class     |   Bin [31m0[m -> [32m1052[m bytes
+ .../com/getcapacitor/plugin/SystemBars.class       |   Bin [31m0[m -> [32m14560[m bytes
+ .../classes/com/getcapacitor/plugin/WebView.class  |   Bin [31m0[m -> [32m2390[m bytes
+ .../com/getcapacitor/plugin/util/AssetUtil.class   |   Bin [31m0[m -> [32m8944[m bytes
+ .../plugin/util/CapacitorHttpUrlConnection.class   |   Bin [31m0[m -> [32m11459[m bytes
+ ...tpRequestHandler$HttpURLConnectionBuilder.class |   Bin [31m0[m -> [32m6014[m bytes
+ .../util/HttpRequestHandler$ProgressEmitter.class  |   Bin [31m0[m -> [32m416[m bytes
+ .../util/HttpRequestHandler$ResponseType.class     |   Bin [31m0[m -> [32m2075[m bytes
+ .../plugin/util/HttpRequestHandler.class           |   Bin [31m0[m -> [32m12191[m bytes
+ .../plugin/util/ICapacitorHttpUrlConnection.class  |   Bin [31m0[m -> [32m354[m bytes
+ .../com/getcapacitor/plugin/util/MimeType.class    |   Bin [31m0[m -> [32m1521[m bytes
+ .../com/getcapacitor/util/HostMask$Any.class       |   Bin [31m0[m -> [32m1685[m bytes
+ .../com/getcapacitor/util/HostMask$Nothing.class   |   Bin [31m0[m -> [32m537[m bytes
+ .../com/getcapacitor/util/HostMask$Parser.class    |   Bin [31m0[m -> [32m1209[m bytes
+ .../com/getcapacitor/util/HostMask$Simple.class    |   Bin [31m0[m -> [32m1818[m bytes
+ .../com/getcapacitor/util/HostMask$Util.class      |   Bin [31m0[m -> [32m1447[m bytes
+ .../classes/com/getcapacitor/util/HostMask.class   |   Bin [31m0[m -> [32m508[m bytes
+ .../com/getcapacitor/util/InternalUtils.class      |   Bin [31m0[m -> [32m1623[m bytes
+ .../classes/com/getcapacitor/util/JSONUtils.class  |   Bin [31m0[m -> [32m3058[m bytes
+ .../com/getcapacitor/util/PermissionHelper.class   |   Bin [31m0[m -> [32m3166[m bytes
+ .../classes/com/getcapacitor/util/WebColor.class   |   Bin [31m0[m -> [32m1095[m bytes
+ .../linked-resources-binary-format.ap_             |   Bin [31m0[m -> [32m478590[m bytes
+ .../output-metadata.json                           |    20 [32m+[m
+ .../debug/parseDebugLocalResources/R-def.txt       |    11 [32m+[m
+ .../manifest-merger-blame-debug-report.txt         |     7 [32m+[m
+ ...ifest-merger-blame-debug-androidTest-report.txt |   179 [32m+[m
+ .../mergeDebugConsumerProguardFiles/proguard.txt   |    28 [32m+[m
+ .../feature-capacitor-android.jar                  |   Bin [31m0[m -> [32m22[m bytes
+ .../debug/processDebugManifest/AndroidManifest.xml |     7 [32m+[m
+ .../values-af_values-af.arsc.flat                  |   Bin [31m0[m -> [32m2640[m bytes
+ .../values-am_values-am.arsc.flat                  |   Bin [31m0[m -> [32m2852[m bytes
+ .../values-ar_values-ar.arsc.flat                  |   Bin [31m0[m -> [32m2824[m bytes
+ .../values-as_values-as.arsc.flat                  |   Bin [31m0[m -> [32m3368[m bytes
+ .../values-az_values-az.arsc.flat                  |   Bin [31m0[m -> [32m2732[m bytes
+ .../values-b+sr+Latn_values-b+sr+Latn.arsc.flat    |   Bin [31m0[m -> [32m2908[m bytes
+ .../values-be_values-be.arsc.flat                  |   Bin [31m0[m -> [32m3008[m bytes
+ .../values-bg_values-bg.arsc.flat                  |   Bin [31m0[m -> [32m3060[m bytes
+ .../values-bn_values-bn.arsc.flat                  |   Bin [31m0[m -> [32m3292[m bytes
+ .../values-bs_values-bs.arsc.flat                  |   Bin [31m0[m -> [32m2708[m bytes
+ .../values-ca_values-ca.arsc.flat                  |   Bin [31m0[m -> [32m2700[m bytes
+ .../values-cs_values-cs.arsc.flat                  |   Bin [31m0[m -> [32m2700[m bytes
+ .../values-da_values-da.arsc.flat                  |   Bin [31m0[m -> [32m2632[m bytes
+ .../values-de_values-de.arsc.flat                  |   Bin [31m0[m -> [32m2708[m bytes
+ .../values-el_values-el.arsc.flat                  |   Bin [31m0[m -> [32m3120[m bytes
+ .../values-en-rAU_values-en-rAU.arsc.flat          |   Bin [31m0[m -> [32m2732[m bytes
+ .../values-en-rCA_values-en-rCA.arsc.flat          |   Bin [31m0[m -> [32m2732[m bytes
+ .../values-en-rGB_values-en-rGB.arsc.flat          |   Bin [31m0[m -> [32m2732[m bytes
+ .../values-en-rIN_values-en-rIN.arsc.flat          |   Bin [31m0[m -> [32m2732[m bytes
+ .../values-en-rXC_values-en-rXC.arsc.flat          |   Bin [31m0[m -> [32m13992[m bytes
+ .../values-es-rUS_values-es-rUS.arsc.flat          |   Bin [31m0[m -> [32m2812[m bytes
+ .../values-es_values-es.arsc.flat                  |   Bin [31m0[m -> [32m2720[m bytes
+ .../values-et_values-et.arsc.flat                  |   Bin [31m0[m -> [32m2712[m bytes
+ .../values-eu_values-eu.arsc.flat                  |   Bin [31m0[m -> [32m2716[m bytes
+ .../values-fa_values-fa.arsc.flat                  |   Bin [31m0[m -> [32m2932[m bytes
+ .../values-fi_values-fi.arsc.flat                  |   Bin [31m0[m -> [32m2664[m bytes
+ .../values-fr-rCA_values-fr-rCA.arsc.flat          |   Bin [31m0[m -> [32m2844[m bytes
+ .../values-fr_values-fr.arsc.flat                  |   Bin [31m0[m -> [32m2720[m bytes
+ .../values-gl_values-gl.arsc.flat                  |   Bin [31m0[m -> [32m2728[m bytes
+ .../values-gu_values-gu.arsc.flat                  |   Bin [31m0[m -> [32m3112[m bytes
+ .../values-h720dp-v13_values-h720dp-v13.arsc.flat  |   Bin [31m0[m -> [32m316[m bytes
+ .../values-hdpi-v4_values-hdpi-v4.arsc.flat        |   Bin [31m0[m -> [32m516[m bytes
+ .../values-hi_values-hi.arsc.flat                  |   Bin [31m0[m -> [32m3184[m bytes
+ .../values-hr_values-hr.arsc.flat                  |   Bin [31m0[m -> [32m2692[m bytes
+ .../values-hu_values-hu.arsc.flat                  |   Bin [31m0[m -> [32m2772[m bytes
+ .../values-hy_values-hy.arsc.flat                  |   Bin [31m0[m -> [32m2948[m bytes
+ .../values-in_values-in.arsc.flat                  |   Bin [31m0[m -> [32m2676[m bytes
+ .../values-is_values-is.arsc.flat                  |   Bin [31m0[m -> [32m2644[m bytes
+ .../values-it_values-it.arsc.flat                  |   Bin [31m0[m -> [32m2680[m bytes
+ .../values-iw_values-iw.arsc.flat                  |   Bin [31m0[m -> [32m2804[m bytes
+ .../values-ja_values-ja.arsc.flat                  |   Bin [31m0[m -> [32m2704[m bytes
+ .../values-ka_values-ka.arsc.flat                  |   Bin [31m0[m -> [32m3216[m bytes
+ .../values-kk_values-kk.arsc.flat                  |   Bin [31m0[m -> [32m2904[m bytes
+ .../values-km_values-km.arsc.flat                  |   Bin [31m0[m -> [32m3200[m bytes
+ .../values-kn_values-kn.arsc.flat                  |   Bin [31m0[m -> [32m3412[m bytes
+ .../values-ko_values-ko.arsc.flat                  |   Bin [31m0[m -> [32m2680[m bytes
+ .../values-ky_values-ky.arsc.flat                  |   Bin [31m0[m -> [32m2964[m bytes
+ .../values-land_values-land.arsc.flat              |   Bin [31m0[m -> [32m432[m bytes
+ .../values-large-v4_values-large-v4.arsc.flat      |   Bin [31m0[m -> [32m924[m bytes
+ .../values-ldltr-v21_values-ldltr-v21.arsc.flat    |   Bin [31m0[m -> [32m372[m bytes
+ .../values-lo_values-lo.arsc.flat                  |   Bin [31m0[m -> [32m3096[m bytes
+ .../values-lt_values-lt.arsc.flat                  |   Bin [31m0[m -> [32m2832[m bytes
+ .../values-lv_values-lv.arsc.flat                  |   Bin [31m0[m -> [32m2928[m bytes
+ .../values-mk_values-mk.arsc.flat                  |   Bin [31m0[m -> [32m2968[m bytes
+ .../values-ml_values-ml.arsc.flat                  |   Bin [31m0[m -> [32m3436[m bytes
+ .../values-mn_values-mn.arsc.flat                  |   Bin [31m0[m -> [32m2968[m bytes
+ .../values-mr_values-mr.arsc.flat                  |   Bin [31m0[m -> [32m3192[m bytes
+ .../values-ms_values-ms.arsc.flat                  |   Bin [31m0[m -> [32m2676[m bytes
+ .../values-my_values-my.arsc.flat                  |   Bin [31m0[m -> [32m3460[m bytes
+ .../values-nb_values-nb.arsc.flat                  |   Bin [31m0[m -> [32m2608[m bytes
+ .../values-ne_values-ne.arsc.flat                  |   Bin [31m0[m -> [32m3360[m bytes
+ .../values-night-v8_values-night-v8.arsc.flat      |   Bin [31m0[m -> [32m1172[m bytes
+ .../values-nl_values-nl.arsc.flat                  |   Bin [31m0[m -> [32m2696[m bytes
+ .../values-or_values-or.arsc.flat                  |   Bin [31m0[m -> [32m3416[m bytes
+ .../values-pa_values-pa.arsc.flat                  |   Bin [31m0[m -> [32m3072[m bytes
+ .../values-pl_values-pl.arsc.flat                  |   Bin [31m0[m -> [32m2720[m bytes
+ .../values-port_values-port.arsc.flat              |   Bin [31m0[m -> [32m288[m bytes
+ .../values-pt-rBR_values-pt-rBR.arsc.flat          |   Bin [31m0[m -> [32m2844[m bytes
+ .../values-pt-rPT_values-pt-rPT.arsc.flat          |   Bin [31m0[m -> [32m2832[m bytes
+ .../values-pt_values-pt.arsc.flat                  |   Bin [31m0[m -> [32m2728[m bytes
+ .../values-ro_values-ro.arsc.flat                  |   Bin [31m0[m -> [32m2724[m bytes
+ .../values-ru_values-ru.arsc.flat                  |   Bin [31m0[m -> [32m2984[m bytes
+ .../values-si_values-si.arsc.flat                  |   Bin [31m0[m -> [32m3248[m bytes
+ .../values-sk_values-sk.arsc.flat                  |   Bin [31m0[m -> [32m2732[m bytes
+ .../values-sl_values-sl.arsc.flat                  |   Bin [31m0[m -> [32m2712[m bytes
+ .../values-sq_values-sq.arsc.flat                  |   Bin [31m0[m -> [32m2696[m bytes
+ .../values-sr_values-sr.arsc.flat                  |   Bin [31m0[m -> [32m2996[m bytes
+ .../values-sv_values-sv.arsc.flat                  |   Bin [31m0[m -> [32m2668[m bytes
+ ...values-sw600dp-v13_values-sw600dp-v13.arsc.flat |   Bin [31m0[m -> [32m804[m bytes
+ .../values-sw_values-sw.arsc.flat                  |   Bin [31m0[m -> [32m2660[m bytes
+ .../values-ta_values-ta.arsc.flat                  |   Bin [31m0[m -> [32m3460[m bytes
+ .../values-te_values-te.arsc.flat                  |   Bin [31m0[m -> [32m3436[m bytes
+ .../values-th_values-th.arsc.flat                  |   Bin [31m0[m -> [32m3008[m bytes
+ .../values-tl_values-tl.arsc.flat                  |   Bin [31m0[m -> [32m2716[m bytes
+ .../values-tr_values-tr.arsc.flat                  |   Bin [31m0[m -> [32m2664[m bytes
+ .../values-uk_values-uk.arsc.flat                  |   Bin [31m0[m -> [32m2992[m bytes
+ .../values-ur_values-ur.arsc.flat                  |   Bin [31m0[m -> [32m2968[m bytes
+ .../values-uz_values-uz.arsc.flat                  |   Bin [31m0[m -> [32m2660[m bytes
+ .../values-v16_values-v16.arsc.flat                |   Bin [31m0[m -> [32m444[m bytes
+ .../values-v17_values-v17.arsc.flat                |   Bin [31m0[m -> [32m3724[m bytes
+ .../values-v18_values-v18.arsc.flat                |   Bin [31m0[m -> [32m1212[m bytes
+ .../values-v21_values-v21.arsc.flat                |   Bin [31m0[m -> [32m21728[m bytes
+ .../values-v22_values-v22.arsc.flat                |   Bin [31m0[m -> [32m964[m bytes
+ .../values-v23_values-v23.arsc.flat                |   Bin [31m0[m -> [32m3484[m bytes
+ .../values-v24_values-v24.arsc.flat                |   Bin [31m0[m -> [32m548[m bytes
+ .../values-v25_values-v25.arsc.flat                |   Bin [31m0[m -> [32m616[m bytes
+ .../values-v26_values-v26.arsc.flat                |   Bin [31m0[m -> [32m1084[m bytes
+ .../values-v27_values-v27.arsc.flat                |   Bin [31m0[m -> [32m796[m bytes
+ .../values-v28_values-v28.arsc.flat                |   Bin [31m0[m -> [32m1840[m bytes
+ .../values-v29_values-v29.arsc.flat                |   Bin [31m0[m -> [32m648[m bytes
+ .../values-v31_values-v31.arsc.flat                |   Bin [31m0[m -> [32m872[m bytes
+ .../values-vi_values-vi.arsc.flat                  |   Bin [31m0[m -> [32m2776[m bytes
+ .../values-watch-v20_values-watch-v20.arsc.flat    |   Bin [31m0[m -> [32m1360[m bytes
+ .../values-watch-v21_values-watch-v21.arsc.flat    |   Bin [31m0[m -> [32m932[m bytes
+ .../values-xlarge-v4_values-xlarge-v4.arsc.flat    |   Bin [31m0[m -> [32m612[m bytes
+ .../values-zh-rCN_values-zh-rCN.arsc.flat          |   Bin [31m0[m -> [32m2744[m bytes
+ .../values-zh-rHK_values-zh-rHK.arsc.flat          |   Bin [31m0[m -> [32m2748[m bytes
+ .../values-zh-rTW_values-zh-rTW.arsc.flat          |   Bin [31m0[m -> [32m2748[m bytes
+ .../values-zu_values-zu.arsc.flat                  |   Bin [31m0[m -> [32m2656[m bytes
+ .../values_values.arsc.flat                        |   Bin [31m0[m -> [32m190856[m bytes
+ .../multi-v2/mergeDebugAndroidTestResources.json   |  4071 [32m+++[m
+ .../out/multi-v2/values-af.json                    |    43 [32m+[m
+ .../out/multi-v2/values-am.json                    |    43 [32m+[m
+ .../out/multi-v2/values-ar.json                    |    43 [32m+[m
+ .../out/multi-v2/values-as.json                    |    43 [32m+[m
+ .../out/multi-v2/values-az.json                    |    43 [32m+[m
+ .../out/multi-v2/values-b+sr+Latn.json             |    43 [32m+[m
+ .../out/multi-v2/values-be.json                    |    43 [32m+[m
+ .../out/multi-v2/values-bg.json                    |    43 [32m+[m
+ .../out/multi-v2/values-bn.json                    |    43 [32m+[m
+ .../out/multi-v2/values-bs.json                    |    43 [32m+[m
+ .../out/multi-v2/values-ca.json                    |    43 [32m+[m
+ .../out/multi-v2/values-cs.json                    |    43 [32m+[m
+ .../out/multi-v2/values-da.json                    |    43 [32m+[m
+ .../out/multi-v2/values-de.json                    |    43 [32m+[m
+ .../out/multi-v2/values-el.json                    |    43 [32m+[m
+ .../out/multi-v2/values-en-rAU.json                |    43 [32m+[m
+ .../out/multi-v2/values-en-rCA.json                |    43 [32m+[m
+ .../out/multi-v2/values-en-rGB.json                |    43 [32m+[m
+ .../out/multi-v2/values-en-rIN.json                |    43 [32m+[m
+ .../out/multi-v2/values-en-rXC.json                |    43 [32m+[m
+ .../out/multi-v2/values-es-rUS.json                |    43 [32m+[m
+ .../out/multi-v2/values-es.json                    |    43 [32m+[m
+ .../out/multi-v2/values-et.json                    |    43 [32m+[m
+ .../out/multi-v2/values-eu.json                    |    43 [32m+[m
+ .../out/multi-v2/values-fa.json                    |    43 [32m+[m
+ .../out/multi-v2/values-fi.json                    |    43 [32m+[m
+ .../out/multi-v2/values-fr-rCA.json                |    43 [32m+[m
+ .../out/multi-v2/values-fr.json                    |    43 [32m+[m
+ .../out/multi-v2/values-gl.json                    |    43 [32m+[m
+ .../out/multi-v2/values-gu.json                    |    43 [32m+[m
+ .../out/multi-v2/values-h720dp-v13.json            |    19 [32m+[m
+ .../out/multi-v2/values-hdpi-v4.json               |    20 [32m+[m
+ .../out/multi-v2/values-hi.json                    |    43 [32m+[m
+ .../out/multi-v2/values-hr.json                    |    43 [32m+[m
+ .../out/multi-v2/values-hu.json                    |    43 [32m+[m
+ .../out/multi-v2/values-hy.json                    |    43 [32m+[m
+ .../out/multi-v2/values-in.json                    |    43 [32m+[m
+ .../out/multi-v2/values-is.json                    |    43 [32m+[m
+ .../out/multi-v2/values-it.json                    |    43 [32m+[m
+ .../out/multi-v2/values-iw.json                    |    43 [32m+[m
+ .../out/multi-v2/values-ja.json                    |    43 [32m+[m
+ .../out/multi-v2/values-ka.json                    |    43 [32m+[m
+ .../out/multi-v2/values-kk.json                    |    43 [32m+[m
+ .../out/multi-v2/values-km.json                    |    43 [32m+[m
+ .../out/multi-v2/values-kn.json                    |    43 [32m+[m
+ .../out/multi-v2/values-ko.json                    |    43 [32m+[m
+ .../out/multi-v2/values-ky.json                    |    43 [32m+[m
+ .../out/multi-v2/values-land.json                  |    19 [32m+[m
+ .../out/multi-v2/values-large-v4.json              |    19 [32m+[m
+ .../out/multi-v2/values-ldltr-v21.json             |    19 [32m+[m
+ .../out/multi-v2/values-lo.json                    |    43 [32m+[m
+ .../out/multi-v2/values-lt.json                    |    43 [32m+[m
+ .../out/multi-v2/values-lv.json                    |    43 [32m+[m
+ .../out/multi-v2/values-mk.json                    |    43 [32m+[m
+ .../out/multi-v2/values-ml.json                    |    43 [32m+[m
+ .../out/multi-v2/values-mn.json                    |    43 [32m+[m
+ .../out/multi-v2/values-mr.json                    |    43 [32m+[m
+ .../out/multi-v2/values-ms.json                    |    43 [32m+[m
+ .../out/multi-v2/values-my.json                    |    43 [32m+[m
+ .../out/multi-v2/values-nb.json                    |    43 [32m+[m
+ .../out/multi-v2/values-ne.json                    |    43 [32m+[m
+ .../out/multi-v2/values-night-v8.json              |    36 [32m+[m
+ .../out/multi-v2/values-nl.json                    |    43 [32m+[m
+ .../out/multi-v2/values-or.json                    |    43 [32m+[m
+ .../out/multi-v2/values-pa.json                    |    43 [32m+[m
+ .../out/multi-v2/values-pl.json                    |    43 [32m+[m
+ .../out/multi-v2/values-port.json                  |    19 [32m+[m
+ .../out/multi-v2/values-pt-rBR.json                |    43 [32m+[m
+ .../out/multi-v2/values-pt-rPT.json                |    43 [32m+[m
+ .../out/multi-v2/values-pt.json                    |    43 [32m+[m
+ .../out/multi-v2/values-ro.json                    |    43 [32m+[m
+ .../out/multi-v2/values-ru.json                    |    43 [32m+[m
+ .../out/multi-v2/values-si.json                    |    43 [32m+[m
+ .../out/multi-v2/values-sk.json                    |    43 [32m+[m
+ .../out/multi-v2/values-sl.json                    |    43 [32m+[m
+ .../out/multi-v2/values-sq.json                    |    43 [32m+[m
+ .../out/multi-v2/values-sr.json                    |    43 [32m+[m
+ .../out/multi-v2/values-sv.json                    |    43 [32m+[m
+ .../out/multi-v2/values-sw.json                    |    43 [32m+[m
+ .../out/multi-v2/values-sw600dp-v13.json           |    19 [32m+[m
+ .../out/multi-v2/values-ta.json                    |    43 [32m+[m
+ .../out/multi-v2/values-te.json                    |    43 [32m+[m
+ .../out/multi-v2/values-th.json                    |    43 [32m+[m
+ .../out/multi-v2/values-tl.json                    |    43 [32m+[m
+ .../out/multi-v2/values-tr.json                    |    43 [32m+[m
+ .../out/multi-v2/values-uk.json                    |    43 [32m+[m
+ .../out/multi-v2/values-ur.json                    |    43 [32m+[m
+ .../out/multi-v2/values-uz.json                    |    43 [32m+[m
+ .../out/multi-v2/values-v16.json                   |    20 [32m+[m
+ .../out/multi-v2/values-v17.json                   |    20 [32m+[m
+ .../out/multi-v2/values-v18.json                   |    38 [32m+[m
+ .../out/multi-v2/values-v21.json                   |    66 [32m+[m
+ .../out/multi-v2/values-v22.json                   |    20 [32m+[m
+ .../out/multi-v2/values-v23.json                   |    20 [32m+[m
+ .../out/multi-v2/values-v24.json                   |    19 [32m+[m
+ .../out/multi-v2/values-v25.json                   |    20 [32m+[m
+ .../out/multi-v2/values-v26.json                   |    20 [32m+[m
+ .../out/multi-v2/values-v27.json                   |    20 [32m+[m
+ .../out/multi-v2/values-v28.json                   |    39 [32m+[m
+ .../out/multi-v2/values-v29.json                   |    20 [32m+[m
+ .../out/multi-v2/values-v31.json                   |    20 [32m+[m
+ .../out/multi-v2/values-vi.json                    |    43 [32m+[m
+ .../out/multi-v2/values-watch-v20.json             |    38 [32m+[m
+ .../out/multi-v2/values-watch-v21.json             |    20 [32m+[m
+ .../out/multi-v2/values-xlarge-v4.json             |    19 [32m+[m
+ .../out/multi-v2/values-zh-rCN.json                |    43 [32m+[m
+ .../out/multi-v2/values-zh-rHK.json                |    43 [32m+[m
+ .../out/multi-v2/values-zh-rTW.json                |    43 [32m+[m
+ .../out/multi-v2/values-zu.json                    |    43 [32m+[m
+ .../out/multi-v2/values.json                       |   263 [32m+[m
+ .../debug/extractDeepLinksDebug/navigation.json    |     1 [32m+[m
+ .../nestedResourcesValidationReport.txt            |     1 [32m+[m
+ .../nestedResourcesValidationReport.txt            |     1 [32m+[m
+ .../AndroidManifest.xml                            |    97 [32m+[m
+ .../output-metadata.json                           |    18 [32m+[m
+ .../layout/capacitor_bridge_layout_main.xml        |    15 [32m+[m
+ .../packageDebugResources/layout/no_webview.xml    |    14 [32m+[m
+ .../debug/packageDebugResources/values/values.xml  |    11 [32m+[m
+ .../com/getcapacitor/AndroidProtocolHandler.class  |   Bin [31m0[m -> [32m5275[m bytes
+ .../com/getcapacitor/App$AppRestoredListener.class |   Bin [31m0[m -> [32m283[m bytes
+ .../getcapacitor/App$AppStatusChangeListener.class |   Bin [31m0[m -> [32m284[m bytes
+ .../com/getcapacitor/App.class                     |   Bin [31m0[m -> [32m1734[m bytes
+ .../com/getcapacitor/AppUUID.class                 |   Bin [31m0[m -> [32m3223[m bytes
+ .../com/getcapacitor/Bridge$1.class                |   Bin [31m0[m -> [32m903[m bytes
+ .../com/getcapacitor/Bridge$Builder.class          |   Bin [31m0[m -> [32m7283[m bytes
+ .../com/getcapacitor/Bridge.class                  |   Bin [31m0[m -> [32m47562[m bytes
+ .../com/getcapacitor/BridgeActivity.class          |   Bin [31m0[m -> [32m6015[m bytes
+ ...dgeWebChromeClient$ActivityResultListener.class |   Bin [31m0[m -> [32m356[m bytes
+ .../BridgeWebChromeClient$PermissionListener.class |   Bin [31m0[m -> [32m328[m bytes
+ .../com/getcapacitor/BridgeWebChromeClient.class   |   Bin [31m0[m -> [32m22787[m bytes
+ .../com/getcapacitor/BridgeWebViewClient.class     |   Bin [31m0[m -> [32m4401[m bytes
+ .../com/getcapacitor/CapConfig$Builder.class       |   Bin [31m0[m -> [32m4387[m bytes
+ .../com/getcapacitor/CapConfig.class               |   Bin [31m0[m -> [32m13257[m bytes
+ .../com/getcapacitor/CapacitorWebView.class        |   Bin [31m0[m -> [32m2186[m bytes
+ .../com/getcapacitor/FileUtils$Type.class          |   Bin [31m0[m -> [32m1281[m bytes
+ .../com/getcapacitor/FileUtils.class               |   Bin [31m0[m -> [32m9440[m bytes
+ .../com/getcapacitor/InvalidPluginException.class  |   Bin [31m0[m -> [32m386[m bytes
+ .../InvalidPluginMethodException.class             |   Bin [31m0[m -> [32m687[m bytes
+ .../com/getcapacitor/JSArray.class                 |   Bin [31m0[m -> [32m1675[m bytes
+ .../com/getcapacitor/JSExport.class                |   Bin [31m0[m -> [32m7712[m bytes
+ .../com/getcapacitor/JSExportException.class       |   Bin [31m0[m -> [32m654[m bytes
+ .../com/getcapacitor/JSInjector.class              |   Bin [31m0[m -> [32m3560[m bytes
+ .../com/getcapacitor/JSObject.class                |   Bin [31m0[m -> [32m5690[m bytes
+ .../com/getcapacitor/JSValue.class                 |   Bin [31m0[m -> [32m1901[m bytes
+ .../com/getcapacitor/Logger.class                  |   Bin [31m0[m -> [32m2865[m bytes
+ .../com/getcapacitor/MessageHandler.class          |   Bin [31m0[m -> [32m8232[m bytes
+ .../com/getcapacitor/NativePlugin.class            |   Bin [31m0[m -> [32m566[m bytes
+ .../com/getcapacitor/PermissionState.class         |   Bin [31m0[m -> [32m1827[m bytes
+ .../com/getcapacitor/Plugin.class                  |   Bin [31m0[m -> [32m25059[m bytes
+ .../PluginCall$PluginCallDataTypeException.class   |   Bin [31m0[m -> [32m684[m bytes
+ .../com/getcapacitor/PluginCall.class              |   Bin [31m0[m -> [32m10210[m bytes
+ .../com/getcapacitor/PluginConfig.class            |   Bin [31m0[m -> [32m2270[m bytes
+ .../com/getcapacitor/PluginHandle.class            |   Bin [31m0[m -> [32m5926[m bytes
+ .../getcapacitor/PluginInvocationException.class   |   Bin [31m0[m -> [32m678[m bytes
+ .../com/getcapacitor/PluginLoadException.class     |   Bin [31m0[m -> [32m660[m bytes
+ .../com/getcapacitor/PluginManager.class           |   Bin [31m0[m -> [32m3264[m bytes
+ .../com/getcapacitor/PluginMethod.class            |   Bin [31m0[m -> [32m546[m bytes
+ .../com/getcapacitor/PluginMethodHandle.class      |   Bin [31m0[m -> [32m980[m bytes
+ .../com/getcapacitor/PluginResult.class            |   Bin [31m0[m -> [32m3582[m bytes
+ .../com/getcapacitor/ProcessedRoute.class          |   Bin [31m0[m -> [32m966[m bytes
+ .../com/getcapacitor/RouteProcessor.class          |   Bin [31m0[m -> [32m218[m bytes
+ .../com/getcapacitor/ServerPath$PathType.class     |   Bin [31m0[m -> [32m1241[m bytes
+ .../com/getcapacitor/ServerPath.class              |   Bin [31m0[m -> [32m821[m bytes
+ .../com/getcapacitor/UriMatcher.class              |   Bin [31m0[m -> [32m4020[m bytes
+ .../com/getcapacitor/WebViewListener.class         |   Bin [31m0[m -> [32m1113[m bytes
+ .../com/getcapacitor/WebViewLocalServer$1.class    |   Bin [31m0[m -> [32m2733[m bytes
+ .../WebViewLocalServer$LazyInputStream.class       |   Bin [31m0[m -> [32m1741[m bytes
+ ...ebViewLocalServer$LollipopLazyInputStream.class |   Bin [31m0[m -> [32m1136[m bytes
+ .../WebViewLocalServer$PathHandler.class           |   Bin [31m0[m -> [32m2593[m bytes
+ .../com/getcapacitor/WebViewLocalServer.class      |   Bin [31m0[m -> [32m18805[m bytes
+ .../getcapacitor/annotation/ActivityCallback.class |   Bin [31m0[m -> [32m413[m bytes
+ .../getcapacitor/annotation/CapacitorPlugin.class  |   Bin [31m0[m -> [32m505[m bytes
+ .../com/getcapacitor/annotation/Permission.class   |   Bin [31m0[m -> [32m431[m bytes
+ .../annotation/PermissionCallback.class            |   Bin [31m0[m -> [32m417[m bytes
+ .../cordova/CapacitorCordovaCookieManager.class    |   Bin [31m0[m -> [32m1494[m bytes
+ .../cordova/MockCordovaInterfaceImpl.class         |   Bin [31m0[m -> [32m1801[m bytes
+ ...ordovaWebViewImpl$CapacitorEvalBridgeMode.class |   Bin [31m0[m -> [32m2260[m bytes
+ .../cordova/MockCordovaWebViewImpl.class           |   Bin [31m0[m -> [32m9905[m bytes
+ .../plugin/CapacitorCookieManager.class            |   Bin [31m0[m -> [32m7675[m bytes
+ .../com/getcapacitor/plugin/CapacitorCookies.class |   Bin [31m0[m -> [32m5967[m bytes
+ .../com/getcapacitor/plugin/CapacitorHttp$1.class  |   Bin [31m0[m -> [32m1952[m bytes
+ .../com/getcapacitor/plugin/CapacitorHttp.class    |   Bin [31m0[m -> [32m4925[m bytes
+ .../com/getcapacitor/plugin/SystemBars$1.class     |   Bin [31m0[m -> [32m1052[m bytes
+ .../com/getcapacitor/plugin/SystemBars.class       |   Bin [31m0[m -> [32m14560[m bytes
+ .../com/getcapacitor/plugin/WebView.class          |   Bin [31m0[m -> [32m2390[m bytes
+ .../com/getcapacitor/plugin/util/AssetUtil.class   |   Bin [31m0[m -> [32m8944[m bytes
+ .../plugin/util/CapacitorHttpUrlConnection.class   |   Bin [31m0[m -> [32m11459[m bytes
+ ...tpRequestHandler$HttpURLConnectionBuilder.class |   Bin [31m0[m -> [32m6014[m bytes
+ .../util/HttpRequestHandler$ProgressEmitter.class  |   Bin [31m0[m -> [32m416[m bytes
+ .../util/HttpRequestHandler$ResponseType.class     |   Bin [31m0[m -> [32m2075[m bytes
+ .../plugin/util/HttpRequestHandler.class           |   Bin [31m0[m -> [32m12191[m bytes
+ .../plugin/util/ICapacitorHttpUrlConnection.class  |   Bin [31m0[m -> [32m354[m bytes
+ .../com/getcapacitor/plugin/util/MimeType.class    |   Bin [31m0[m -> [32m1521[m bytes
+ .../com/getcapacitor/util/HostMask$Any.class       |   Bin [31m0[m -> [32m1685[m bytes
+ .../com/getcapacitor/util/HostMask$Nothing.class   |   Bin [31m0[m -> [32m537[m bytes
+ .../com/getcapacitor/util/HostMask$Parser.class    |   Bin [31m0[m -> [32m1209[m bytes
+ .../com/getcapacitor/util/HostMask$Simple.class    |   Bin [31m0[m -> [32m1818[m bytes
+ .../com/getcapacitor/util/HostMask$Util.class      |   Bin [31m0[m -> [32m1447[m bytes
+ .../com/getcapacitor/util/HostMask.class           |   Bin [31m0[m -> [32m508[m bytes
+ .../com/getcapacitor/util/InternalUtils.class      |   Bin [31m0[m -> [32m1623[m bytes
+ .../com/getcapacitor/util/JSONUtils.class          |   Bin [31m0[m -> [32m3058[m bytes
+ .../com/getcapacitor/util/PermissionHelper.class   |   Bin [31m0[m -> [32m3166[m bytes
+ .../com/getcapacitor/util/WebColor.class           |   Bin [31m0[m -> [32m1095[m bytes
+ .../debug/bundleLibRuntimeToJarDebug/classes.jar   |   Bin [31m0[m -> [32m385549[m bytes
+ .../processDebugAndroidTestResources/R.txt         |  1830 [32m++[m
+ .../mapDebugAndroidTestSourceSetPaths/file-map.txt |    31 [32m+[m
+ .../processDebugAndroidTestResources/stableIds.txt |  1375 [32m+[m
+ .../debug/generateDebugRFile/package-aware-r.txt   |    10 [32m+[m
+ .../package-aware-r.txt                            |  1376 [32m+[m
+ .../build/outputs/aar/capacitor-android-debug.aar  |   Bin [31m0[m -> [32m193381[m bytes
+ .../outputs/logs/manifest-merger-debug-report.txt  |    16 [32m+[m
+ .../previous-compilation-data.bin                  |   Bin [31m0[m -> [32m90346[m bytes
+ .../@capacitor/android/capacitor/lint-baseline.xml |   136 [32m+[m
+ node_modules/@capacitor/android/capacitor/lint.xml |     9 [32m+[m
+ .../android/capacitor/proguard-rules.pro           |    28 [32m+[m
+ .../android/capacitor/src/main/AndroidManifest.xml |     3 [32m+[m
+ .../capacitor/src/main/assets/native-bridge.js     |  1039 [32m+[m
+ .../com/getcapacitor/AndroidProtocolHandler.java   |    94 [32m+[m
+ .../src/main/java/com/getcapacitor/App.java        |    61 [32m+[m
+ .../src/main/java/com/getcapacitor/AppUUID.java    |    65 [32m+[m
+ .../src/main/java/com/getcapacitor/Bridge.java     |  1627 [32m++[m
+ .../main/java/com/getcapacitor/BridgeActivity.java |   218 [32m+[m
+ .../com/getcapacitor/BridgeWebChromeClient.java    |   468 [32m+[m
+ .../java/com/getcapacitor/BridgeWebViewClient.java |   117 [32m+[m
+ .../src/main/java/com/getcapacitor/CapConfig.java  |   709 [32m+[m
+ .../java/com/getcapacitor/CapacitorWebView.java    |    57 [32m+[m
+ .../src/main/java/com/getcapacitor/FileUtils.java  |   303 [32m+[m
+ .../com/getcapacitor/InvalidPluginException.java   |     8 [32m+[m
+ .../getcapacitor/InvalidPluginMethodException.java |    16 [32m+[m
+ .../src/main/java/com/getcapacitor/JSArray.java    |    51 [32m+[m
+ .../src/main/java/com/getcapacitor/JSExport.java   |   208 [32m+[m
+ .../java/com/getcapacitor/JSExportException.java   |    16 [32m+[m
+ .../src/main/java/com/getcapacitor/JSInjector.java |   127 [32m+[m
+ .../src/main/java/com/getcapacitor/JSObject.java   |   164 [32m+[m
+ .../src/main/java/com/getcapacitor/JSValue.java    |    65 [32m+[m
+ .../src/main/java/com/getcapacitor/Logger.java     |   103 [32m+[m
+ .../main/java/com/getcapacitor/MessageHandler.java |   157 [32m+[m
+ .../main/java/com/getcapacitor/NativePlugin.java   |    37 [32m+[m
+ .../java/com/getcapacitor/PermissionState.java     |    31 [32m+[m
+ .../src/main/java/com/getcapacitor/Plugin.java     |  1050 [32m+[m
+ .../src/main/java/com/getcapacitor/PluginCall.java |   394 [32m+[m
+ .../main/java/com/getcapacitor/PluginConfig.java   |   127 [32m+[m
+ .../main/java/com/getcapacitor/PluginHandle.java   |   160 [32m+[m
+ .../getcapacitor/PluginInvocationException.java    |    16 [32m+[m
+ .../java/com/getcapacitor/PluginLoadException.java |    19 [32m+[m
+ .../main/java/com/getcapacitor/PluginManager.java  |    56 [32m+[m
+ .../main/java/com/getcapacitor/PluginMethod.java   |    15 [32m+[m
+ .../java/com/getcapacitor/PluginMethodHandle.java  |    33 [32m+[m
+ .../main/java/com/getcapacitor/PluginResult.java   |    84 [32m+[m
+ .../main/java/com/getcapacitor/ProcessedRoute.java |    37 [32m+[m
+ .../main/java/com/getcapacitor/RouteProcessor.java |     8 [32m+[m
+ .../src/main/java/com/getcapacitor/ServerPath.java |    25 [32m+[m
+ .../src/main/java/com/getcapacitor/UriMatcher.java |   184 [32m+[m
+ .../java/com/getcapacitor/WebViewListener.java     |    67 [32m+[m
+ .../java/com/getcapacitor/WebViewLocalServer.java  |   773 [32m+[m
+ .../getcapacitor/annotation/ActivityCallback.java  |    10 [32m+[m
+ .../getcapacitor/annotation/CapacitorPlugin.java   |    35 [32m+[m
+ .../com/getcapacitor/annotation/Permission.java    |    22 [32m+[m
+ .../annotation/PermissionCallback.java             |    10 [32m+[m
+ .../cordova/CapacitorCordovaCookieManager.java     |    42 [32m+[m
+ .../cordova/MockCordovaInterfaceImpl.java          |    39 [32m+[m
+ .../cordova/MockCordovaWebViewImpl.java            |   280 [32m+[m
+ .../plugin/CapacitorCookieManager.java             |   239 [32m+[m
+ .../com/getcapacitor/plugin/CapacitorCookies.java  |   119 [32m+[m
+ .../com/getcapacitor/plugin/CapacitorHttp.java     |   119 [32m+[m
+ .../java/com/getcapacitor/plugin/SystemBars.java   |   365 [32m+[m
+ .../main/java/com/getcapacitor/plugin/WebView.java |    48 [32m+[m
+ .../com/getcapacitor/plugin/util/AssetUtil.java    |   358 [32m+[m
+ .../plugin/util/CapacitorHttpUrlConnection.java    |   515 [32m+[m
+ .../plugin/util/HttpRequestHandler.java            |   465 [32m+[m
+ .../plugin/util/ICapacitorHttpUrlConnection.java   |    15 [32m+[m
+ .../com/getcapacitor/plugin/util/MimeType.java     |    17 [32m+[m
+ .../main/java/com/getcapacitor/util/HostMask.java  |   123 [32m+[m
+ .../java/com/getcapacitor/util/InternalUtils.java  |    27 [32m+[m
+ .../main/java/com/getcapacitor/util/JSONUtils.java |   186 [32m+[m
+ .../com/getcapacitor/util/PermissionHelper.java    |   114 [32m+[m
+ .../main/java/com/getcapacitor/util/WebColor.java  |    28 [32m+[m
+ .../res/layout/capacitor_bridge_layout_main.xml    |    15 [32m+[m
+ .../capacitor/src/main/res/layout/no_webview.xml   |    14 [32m+[m
+ .../capacitor/src/main/res/values/colors.xml       |     6 [32m+[m
+ .../capacitor/src/main/res/values/strings.xml      |     3 [32m+[m
+ .../capacitor/src/main/res/values/styles.xml       |     6 [32m+[m
+ node_modules/@capacitor/android/package.json       |    31 [32m+[m
+ node_modules/@capacitor/cli/LICENSE                |    21 [32m+[m
+ node_modules/@capacitor/cli/README.md              |    84 [32m+[m
+ .../@capacitor/cli/assets/android-template.tar.gz  |   Bin [31m0[m -> [32m217373[m bytes
+ .../capacitor-cordova-android-plugins.tar.gz       |   Bin [31m0[m -> [32m930[m bytes
+ .../assets/capacitor-cordova-ios-plugins.tar.gz    |   Bin [31m0[m -> [32m405[m bytes
+ .../@capacitor/cli/assets/ios-pods-template.tar.gz |   Bin [31m0[m -> [32m155303[m bytes
+ .../@capacitor/cli/assets/ios-spm-template.tar.gz  |   Bin [31m0[m -> [32m155144[m bytes
+ node_modules/@capacitor/cli/bin/capacitor          |    18 [32m+[m
+ node_modules/@capacitor/cli/dist/android/add.js    |    52 [32m+[m
+ node_modules/@capacitor/cli/dist/android/build.js  |   104 [32m+[m
+ node_modules/@capacitor/cli/dist/android/common.js |    94 [32m+[m
+ node_modules/@capacitor/cli/dist/android/doctor.js |   160 [32m+[m
+ node_modules/@capacitor/cli/dist/android/open.js   |    28 [32m+[m
+ node_modules/@capacitor/cli/dist/android/run.js    |    42 [32m+[m
+ node_modules/@capacitor/cli/dist/android/update.js |   317 [32m+[m
+ node_modules/@capacitor/cli/dist/colors.js         |    26 [32m+[m
+ node_modules/@capacitor/cli/dist/common.js         |   437 [32m+[m
+ node_modules/@capacitor/cli/dist/config.js         |   415 [32m+[m
+ node_modules/@capacitor/cli/dist/cordova.js        |   801 [32m+[m
+ node_modules/@capacitor/cli/dist/declarations.d.ts |   757 [32m+[m
+ node_modules/@capacitor/cli/dist/declarations.js   |     2 [32m+[m
+ node_modules/@capacitor/cli/dist/definitions.js    |    13 [32m+[m
+ node_modules/@capacitor/cli/dist/errors.js         |    27 [32m+[m
+ .../@capacitor/cli/dist/framework-configs.js       |   109 [32m+[m
+ node_modules/@capacitor/cli/dist/index.js          |   265 [32m+[m
+ node_modules/@capacitor/cli/dist/ios/add.js        |    13 [32m+[m
+ node_modules/@capacitor/cli/dist/ios/build.js      |    94 [32m+[m
+ node_modules/@capacitor/cli/dist/ios/common.js     |   125 [32m+[m
+ node_modules/@capacitor/cli/dist/ios/doctor.js     |    45 [32m+[m
+ node_modules/@capacitor/cli/dist/ios/open.js       |    16 [32m+[m
+ node_modules/@capacitor/cli/dist/ios/run.js        |    50 [32m+[m
+ node_modules/@capacitor/cli/dist/ios/update.js     |   624 [32m+[m
+ node_modules/@capacitor/cli/dist/ipc.js            |    61 [32m+[m
+ node_modules/@capacitor/cli/dist/log.js            |    39 [32m+[m
+ node_modules/@capacitor/cli/dist/plugin.js         |   182 [32m+[m
+ node_modules/@capacitor/cli/dist/sysconfig.js      |    35 [32m+[m
+ node_modules/@capacitor/cli/dist/tasks/add.js      |   115 [32m+[m
+ node_modules/@capacitor/cli/dist/tasks/build.js    |    63 [32m+[m
+ node_modules/@capacitor/cli/dist/tasks/config.js   |    28 [32m+[m
+ node_modules/@capacitor/cli/dist/tasks/copy.js     |   210 [32m+[m
+ node_modules/@capacitor/cli/dist/tasks/create.js   |    10 [32m+[m
+ node_modules/@capacitor/cli/dist/tasks/doctor.js   |    68 [32m+[m
+ node_modules/@capacitor/cli/dist/tasks/init.js     |   138 [32m+[m
+ node_modules/@capacitor/cli/dist/tasks/list.js     |    50 [32m+[m
+ .../@capacitor/cli/dist/tasks/migrate-spm.js       |    24 [32m+[m
+ node_modules/@capacitor/cli/dist/tasks/migrate.js  |   519 [32m+[m
+ .../@capacitor/cli/dist/tasks/new-plugin.js        |    10 [32m+[m
+ node_modules/@capacitor/cli/dist/tasks/open.js     |    62 [32m+[m
+ node_modules/@capacitor/cli/dist/tasks/run.js      |   123 [32m+[m
+ node_modules/@capacitor/cli/dist/tasks/serve.js    |    11 [32m+[m
+ .../@capacitor/cli/dist/tasks/sourcemaps.js        |    39 [32m+[m
+ node_modules/@capacitor/cli/dist/tasks/sync.js     |    55 [32m+[m
+ .../@capacitor/cli/dist/tasks/telemetry.js         |    41 [32m+[m
+ node_modules/@capacitor/cli/dist/tasks/update.js   |    99 [32m+[m
+ node_modules/@capacitor/cli/dist/telemetry.js      |   140 [32m+[m
+ node_modules/@capacitor/cli/dist/util/cli.js       |    25 [32m+[m
+ node_modules/@capacitor/cli/dist/util/emoji.js     |    13 [32m+[m
+ node_modules/@capacitor/cli/dist/util/fn.js        |    13 [32m+[m
+ node_modules/@capacitor/cli/dist/util/fs.js        |    43 [32m+[m
+ node_modules/@capacitor/cli/dist/util/iosplugin.js |    66 [32m+[m
+ node_modules/@capacitor/cli/dist/util/js.js        |    21 [32m+[m
+ .../@capacitor/cli/dist/util/livereload.js         |   149 [32m+[m
+ .../@capacitor/cli/dist/util/monorepotools.js      |   109 [32m+[m
+ .../@capacitor/cli/dist/util/native-run.js         |    63 [32m+[m
+ node_modules/@capacitor/cli/dist/util/node.js      |    54 [32m+[m
+ node_modules/@capacitor/cli/dist/util/promise.js   |    35 [32m+[m
+ node_modules/@capacitor/cli/dist/util/spm.js       |   271 [32m+[m
+ .../@capacitor/cli/dist/util/subprocess.js         |    37 [32m+[m
+ node_modules/@capacitor/cli/dist/util/template.js  |    10 [32m+[m
+ node_modules/@capacitor/cli/dist/util/term.js      |    30 [32m+[m
+ node_modules/@capacitor/cli/dist/util/uuid.js      |    11 [32m+[m
+ node_modules/@capacitor/cli/dist/util/xml.js       |    55 [32m+[m
+ node_modules/@capacitor/cli/package.json           |    88 [32m+[m
+ node_modules/@capacitor/core/LICENSE               |    21 [32m+[m
+ node_modules/@capacitor/core/README.md             |     3 [32m+[m
+ node_modules/@capacitor/core/cookies.md            |   250 [32m+[m
+ node_modules/@capacitor/core/cordova.js            |  1559 [32m+[m
+ node_modules/@capacitor/core/dist/capacitor.js     |     3 [32m+[m
+ node_modules/@capacitor/core/dist/capacitor.js.map |     1 [32m+[m
+ node_modules/@capacitor/core/dist/index.cjs.js     |   658 [32m+[m
+ node_modules/@capacitor/core/dist/index.cjs.js.map |     1 [32m+[m
+ node_modules/@capacitor/core/dist/index.js         |   646 [32m+[m
+ node_modules/@capacitor/core/dist/index.js.map     |     1 [32m+[m
+ node_modules/@capacitor/core/http.md               |   683 [32m+[m
+ node_modules/@capacitor/core/package.json          |    62 [32m+[m
+ node_modules/@capacitor/core/system-bars.md        |   260 [32m+[m
+ .../@capacitor/core/types/core-plugins.d.ts        |   372 [32m+[m
+ .../core/types/definitions-internal.d.ts           |   171 [32m+[m
+ .../@capacitor/core/types/definitions.d.ts         |    76 [32m+[m
+ node_modules/@capacitor/core/types/global.d.ts     |     2 [32m+[m
+ node_modules/@capacitor/core/types/index.d.ts      |     6 [32m+[m
+ node_modules/@capacitor/core/types/runtime.d.ts    |     9 [32m+[m
+ node_modules/@capacitor/core/types/util.d.ts       |    28 [32m+[m
+ node_modules/@capacitor/core/types/web-plugin.d.ts |    34 [32m+[m
+ node_modules/@ionic/cli-framework-output/LICENSE   |    21 [32m+[m
+ node_modules/@ionic/cli-framework-output/README.md |     1 [32m+[m
+ .../@ionic/cli-framework-output/dist/colors.d.ts   |    33 [32m+[m
+ .../@ionic/cli-framework-output/dist/colors.js     |    18 [32m+[m
+ .../@ionic/cli-framework-output/dist/index.d.ts    |    24 [32m+[m
+ .../@ionic/cli-framework-output/dist/index.js      |    29 [32m+[m
+ .../@ionic/cli-framework-output/dist/logger.d.ts   |   105 [32m+[m
+ .../@ionic/cli-framework-output/dist/logger.js     |   203 [32m+[m
+ .../@ionic/cli-framework-output/dist/output.d.ts   |    41 [32m+[m
+ .../@ionic/cli-framework-output/dist/output.js     |    86 [32m+[m
+ .../@ionic/cli-framework-output/dist/tasks.d.ts    |    79 [32m+[m
+ .../@ionic/cli-framework-output/dist/tasks.js      |   141 [32m+[m
+ .../@ionic/cli-framework-output/dist/utils.d.ts    |     4 [32m+[m
+ .../@ionic/cli-framework-output/dist/utils.js      |    39 [32m+[m
+ .../@ionic/cli-framework-output/package.json       |    50 [32m+[m
+ node_modules/@ionic/utils-array/CHANGELOG.md       |   185 [32m+[m
+ node_modules/@ionic/utils-array/LICENSE            |    21 [32m+[m
+ node_modules/@ionic/utils-array/README.md          |     1 [32m+[m
+ node_modules/@ionic/utils-array/dist/index.d.ts    |    39 [32m+[m
+ node_modules/@ionic/utils-array/dist/index.js      |    97 [32m+[m
+ node_modules/@ionic/utils-array/package.json       |    49 [32m+[m
+ node_modules/@ionic/utils-fs/CHANGELOG.md          |   318 [32m+[m
+ node_modules/@ionic/utils-fs/LICENSE               |    21 [32m+[m
+ node_modules/@ionic/utils-fs/README.md             |     1 [32m+[m
+ node_modules/@ionic/utils-fs/dist/index.d.ts       |   148 [32m+[m
+ node_modules/@ionic/utils-fs/dist/index.js         |   286 [32m+[m
+ node_modules/@ionic/utils-fs/dist/safe.d.ts        |     4 [32m+[m
+ node_modules/@ionic/utils-fs/dist/safe.js          |    22 [32m+[m
+ .../utils-fs/node_modules/fs-extra/CHANGELOG.md    |   902 [32m+[m
+ .../@ionic/utils-fs/node_modules/fs-extra/LICENSE  |    15 [32m+[m
+ .../utils-fs/node_modules/fs-extra/README.md       |   264 [32m+[m
+ .../fs-extra/lib/copy-sync/copy-sync.js            |   166 [32m+[m
+ .../node_modules/fs-extra/lib/copy-sync/index.js   |     5 [32m+[m
+ .../node_modules/fs-extra/lib/copy/copy.js         |   232 [32m+[m
+ .../node_modules/fs-extra/lib/copy/index.js        |     6 [32m+[m
+ .../node_modules/fs-extra/lib/empty/index.js       |    48 [32m+[m
+ .../node_modules/fs-extra/lib/ensure/file.js       |    69 [32m+[m
+ .../node_modules/fs-extra/lib/ensure/index.js      |    23 [32m+[m
+ .../node_modules/fs-extra/lib/ensure/link.js       |    61 [32m+[m
+ .../fs-extra/lib/ensure/symlink-paths.js           |    99 [32m+[m
+ .../fs-extra/lib/ensure/symlink-type.js            |    31 [32m+[m
+ .../node_modules/fs-extra/lib/ensure/symlink.js    |    63 [32m+[m
+ .../utils-fs/node_modules/fs-extra/lib/fs/index.js |   130 [32m+[m
+ .../utils-fs/node_modules/fs-extra/lib/index.js    |    27 [32m+[m
+ .../node_modules/fs-extra/lib/json/index.js        |    16 [32m+[m
+ .../node_modules/fs-extra/lib/json/jsonfile.js     |    11 [32m+[m
+ .../fs-extra/lib/json/output-json-sync.js          |    12 [32m+[m
+ .../node_modules/fs-extra/lib/json/output-json.js  |    12 [32m+[m
+ .../node_modules/fs-extra/lib/mkdirs/index.js      |    14 [32m+[m
+ .../node_modules/fs-extra/lib/mkdirs/make-dir.js   |   141 [32m+[m
+ .../node_modules/fs-extra/lib/move-sync/index.js   |     5 [32m+[m
+ .../fs-extra/lib/move-sync/move-sync.js            |    47 [32m+[m
+ .../node_modules/fs-extra/lib/move/index.js        |     6 [32m+[m
+ .../node_modules/fs-extra/lib/move/move.js         |    65 [32m+[m
+ .../node_modules/fs-extra/lib/output/index.js      |    40 [32m+[m
+ .../node_modules/fs-extra/lib/path-exists/index.js |    12 [32m+[m
+ .../node_modules/fs-extra/lib/remove/index.js      |     9 [32m+[m
+ .../node_modules/fs-extra/lib/remove/rimraf.js     |   302 [32m+[m
+ .../node_modules/fs-extra/lib/util/stat.js         |   139 [32m+[m
+ .../node_modules/fs-extra/lib/util/utimes.js       |    26 [32m+[m
+ .../utils-fs/node_modules/fs-extra/package.json    |    70 [32m+[m
+ node_modules/@ionic/utils-fs/package.json          |    51 [32m+[m
+ node_modules/@ionic/utils-object/CHANGELOG.md      |   170 [32m+[m
+ node_modules/@ionic/utils-object/LICENSE           |    21 [32m+[m
+ node_modules/@ionic/utils-object/README.md         |     1 [32m+[m
+ node_modules/@ionic/utils-object/dist/index.d.ts   |    10 [32m+[m
+ node_modules/@ionic/utils-object/dist/index.js     |    49 [32m+[m
+ node_modules/@ionic/utils-object/package.json      |    49 [32m+[m
+ node_modules/@ionic/utils-process/LICENSE          |    21 [32m+[m
+ node_modules/@ionic/utils-process/README.md        |     1 [32m+[m
+ node_modules/@ionic/utils-process/dist/index.d.ts  |    63 [32m+[m
+ node_modules/@ionic/utils-process/dist/index.js    |   159 [32m+[m
+ node_modules/@ionic/utils-process/package.json     |    53 [32m+[m
+ node_modules/@ionic/utils-stream/LICENSE           |    21 [32m+[m
+ node_modules/@ionic/utils-stream/README.md         |     1 [32m+[m
+ node_modules/@ionic/utils-stream/dist/index.d.ts   |    39 [32m+[m
+ node_modules/@ionic/utils-stream/dist/index.js     |   108 [32m+[m
+ node_modules/@ionic/utils-stream/package.json      |    49 [32m+[m
+ node_modules/@ionic/utils-subprocess/LICENSE       |    21 [32m+[m
+ node_modules/@ionic/utils-subprocess/README.md     |     1 [32m+[m
+ .../@ionic/utils-subprocess/dist/index.d.ts        |    98 [32m+[m
+ node_modules/@ionic/utils-subprocess/dist/index.js |   228 [32m+[m
+ node_modules/@ionic/utils-subprocess/package.json  |    55 [32m+[m
+ node_modules/@ionic/utils-terminal/LICENSE         |    21 [32m+[m
+ node_modules/@ionic/utils-terminal/README.md       |     1 [32m+[m
+ node_modules/@ionic/utils-terminal/dist/ansi.d.ts  |    19 [32m+[m
+ node_modules/@ionic/utils-terminal/dist/ansi.js    |    33 [32m+[m
+ .../@ionic/utils-terminal/dist/cursor.d.ts         |     9 [32m+[m
+ node_modules/@ionic/utils-terminal/dist/cursor.js  |    38 [32m+[m
+ .../@ionic/utils-terminal/dist/format.d.ts         |    35 [32m+[m
+ node_modules/@ionic/utils-terminal/dist/format.js  |   123 [32m+[m
+ node_modules/@ionic/utils-terminal/dist/index.d.ts |     4 [32m+[m
+ node_modules/@ionic/utils-terminal/dist/index.js   |     7 [32m+[m
+ node_modules/@ionic/utils-terminal/dist/info.d.ts  |    26 [32m+[m
+ node_modules/@ionic/utils-terminal/dist/info.js    |    40 [32m+[m
+ node_modules/@ionic/utils-terminal/package.json    |    57 [32m+[m
+ node_modules/@isaacs/fs-minipass/LICENSE           |    15 [32m+[m
+ node_modules/@isaacs/fs-minipass/README.md         |    71 [32m+[m
+ .../@isaacs/fs-minipass/dist/commonjs/index.d.ts   |   118 [32m+[m
+ .../fs-minipass/dist/commonjs/index.d.ts.map       |     1 [32m+[m
+ .../@isaacs/fs-minipass/dist/commonjs/index.js     |   430 [32m+[m
+ .../@isaacs/fs-minipass/dist/commonjs/index.js.map |     1 [32m+[m
+ .../@isaacs/fs-minipass/dist/commonjs/package.json |     3 [32m+[m
+ .../@isaacs/fs-minipass/dist/esm/index.d.ts        |   118 [32m+[m
+ .../@isaacs/fs-minipass/dist/esm/index.d.ts.map    |     1 [32m+[m
+ node_modules/@isaacs/fs-minipass/dist/esm/index.js |   420 [32m+[m
+ .../@isaacs/fs-minipass/dist/esm/index.js.map      |     1 [32m+[m
+ .../@isaacs/fs-minipass/dist/esm/package.json      |     3 [32m+[m
+ node_modules/@isaacs/fs-minipass/package.json      |    72 [32m+[m
+ node_modules/@types/fs-extra/LICENSE               |    21 [32m+[m
+ node_modules/@types/fs-extra/README.md             |    15 [32m+[m
+ node_modules/@types/fs-extra/index.d.ts            |   465 [32m+[m
+ node_modules/@types/fs-extra/package.json          |    62 [32m+[m
+ node_modules/@types/node/LICENSE                   |    21 [32m+[m
+ node_modules/@types/node/README.md                 |    15 [32m+[m
+ node_modules/@types/node/assert.d.ts               |  1077 [32m+[m
+ node_modules/@types/node/assert/strict.d.ts        |    68 [32m+[m
+ node_modules/@types/node/async_hooks.d.ts          |   711 [32m+[m
+ node_modules/@types/node/buffer.buffer.d.ts        |   466 [32m+[m
+ node_modules/@types/node/buffer.d.ts               |  1799 [32m++[m
+ node_modules/@types/node/child_process.d.ts        |  1362 [32m+[m
+ node_modules/@types/node/cluster.d.ts              |   432 [32m+[m
+ node_modules/@types/node/console.d.ts              |    93 [32m+[m
+ node_modules/@types/node/constants.d.ts            |    14 [32m+[m
+ node_modules/@types/node/crypto.d.ts               |  3954 [32m+++[m
+ node_modules/@types/node/dgram.d.ts                |   537 [32m+[m
+ node_modules/@types/node/diagnostics_channel.d.ts  |   794 [32m+[m
+ node_modules/@types/node/dns.d.ts                  |   876 [32m+[m
+ node_modules/@types/node/dns/promises.d.ts         |   497 [32m+[m
+ node_modules/@types/node/domain.d.ts               |   150 [32m+[m
+ node_modules/@types/node/events.d.ts               |  1008 [32m+[m
+ node_modules/@types/node/ffi.d.ts                  |   486 [32m+[m
+ node_modules/@types/node/fs.d.ts                   |  4786 [32m++++[m
+ node_modules/@types/node/fs/promises.d.ts          |  1481 [32m+[m
+ node_modules/@types/node/globals.d.ts              |   150 [32m+[m
+ node_modules/@types/node/globals.typedarray.d.ts   |   101 [32m+[m
+ node_modules/@types/node/http.d.ts                 |  2172 [32m++[m
+ node_modules/@types/node/http2.d.ts                |  2489 [32m++[m
+ node_modules/@types/node/https.d.ts                |   400 [32m+[m
+ node_modules/@types/node/index.d.ts                |   115 [32m+[m
+ node_modules/@types/node/inspector.d.ts            |   264 [32m+[m
+ node_modules/@types/node/inspector.generated.d.ts  |  4406 [32m+++[m
+ node_modules/@types/node/inspector/promises.d.ts   |    35 [32m+[m
+ node_modules/@types/node/module.d.ts               |   726 [32m+[m
+ node_modules/@types/node/net.d.ts                  |   970 [32m+[m
+ node_modules/@types/node/os.d.ts                   |   498 [32m+[m
+ node_modules/@types/node/package.json              |   155 [32m+[m
+ node_modules/@types/node/path.d.ts                 |   178 [32m+[m
+ node_modules/@types/node/path/posix.d.ts           |     8 [32m+[m
+ node_modules/@types/node/path/win32.d.ts           |     8 [32m+[m
+ node_modules/@types/node/perf_hooks.d.ts           |   604 [32m+[m
+ node_modules/@types/node/process.d.ts              |  2217 [32m++[m
+ node_modules/@types/node/punycode.d.ts             |    89 [32m+[m
+ node_modules/@types/node/querystring.d.ts          |   139 [32m+[m
+ node_modules/@types/node/quic.d.ts                 |   978 [32m+[m
+ node_modules/@types/node/readline.d.ts             |   508 [32m+[m
+ node_modules/@types/node/readline/promises.d.ts    |   158 [32m+[m
+ node_modules/@types/node/repl.d.ts                 |   420 [32m+[m
+ node_modules/@types/node/sea.d.ts                  |    47 [32m+[m
+ node_modules/@types/node/sqlite.d.ts               |  1123 [32m+[m
+ node_modules/@types/node/stream.d.ts               |  1806 [32m++[m
+ node_modules/@types/node/stream/consumers.d.ts     |   114 [32m+[m
+ node_modules/@types/node/stream/iter.d.ts          |   451 [32m+[m
+ node_modules/@types/node/stream/promises.d.ts      |   211 [32m+[m
+ node_modules/@types/node/stream/web.d.ts           |   300 [32m+[m
+ node_modules/@types/node/string_decoder.d.ts       |    27 [32m+[m
+ node_modules/@types/node/test.d.ts                 |  2389 [32m++[m
+ node_modules/@types/node/test/reporters.d.ts       |    59 [32m+[m
+ node_modules/@types/node/timers.d.ts               |   149 [32m+[m
+ node_modules/@types/node/timers/promises.d.ts      |    93 [32m+[m
+ node_modules/@types/node/tls.d.ts                  |  1193 [32m+[m
+ node_modules/@types/node/trace_events.d.ts         |   103 [32m+[m
+ node_modules/@types/node/ts5.6/buffer.buffer.d.ts  |   462 [32m+[m
+ .../node/ts5.6/compatibility/float16array.d.ts     |    71 [32m+[m
+ .../@types/node/ts5.6/globals.typedarray.d.ts      |    36 [32m+[m
+ node_modules/@types/node/ts5.6/index.d.ts          |   117 [32m+[m
+ .../node/ts5.7/compatibility/float16array.d.ts     |    72 [32m+[m
+ node_modules/@types/node/ts5.7/index.d.ts          |   117 [32m+[m
+ node_modules/@types/node/tty.d.ts                  |   225 [32m+[m
+ node_modules/@types/node/url.d.ts                  |   556 [32m+[m
+ node_modules/@types/node/util.d.ts                 |  1677 [32m++[m
+ node_modules/@types/node/util/types.d.ts           |   558 [32m+[m
+ node_modules/@types/node/v8.d.ts                   |  1062 [32m+[m
+ node_modules/@types/node/vm.d.ts                   |  1136 [32m+[m
+ node_modules/@types/node/wasi.d.ts                 |   131 [32m+[m
+ .../@types/node/web-globals/abortcontroller.d.ts   |    59 [32m+[m
+ node_modules/@types/node/web-globals/blob.d.ts     |    23 [32m+[m
+ node_modules/@types/node/web-globals/console.d.ts  |     9 [32m+[m
+ node_modules/@types/node/web-globals/crypto.d.ts   |    39 [32m+[m
+ .../@types/node/web-globals/domexception.d.ts      |    83 [32m+[m
+ node_modules/@types/node/web-globals/encoding.d.ts |    11 [32m+[m
+ node_modules/@types/node/web-globals/events.d.ts   |   106 [32m+[m
+ node_modules/@types/node/web-globals/fetch.d.ts    |    69 [32m+[m
+ .../@types/node/web-globals/importmeta.d.ts        |    13 [32m+[m
+ .../@types/node/web-globals/messaging.d.ts         |    23 [32m+[m
+ .../@types/node/web-globals/navigator.d.ts         |    25 [32m+[m
+ .../@types/node/web-globals/performance.d.ts       |    45 [32m+[m
+ node_modules/@types/node/web-globals/storage.d.ts  |    24 [32m+[m
+ node_modules/@types/node/web-globals/streams.d.ts  |   115 [32m+[m
+ node_modules/@types/node/web-globals/timers.d.ts   |    44 [32m+[m
+ node_modules/@types/node/web-globals/url.d.ts      |    24 [32m+[m
+ node_modules/@types/node/worker_threads.d.ts       |   669 [32m+[m
+ node_modules/@types/node/zlib.d.ts                 |   589 [32m+[m
+ node_modules/@types/node/zlib/iter.d.ts            |   131 [32m+[m
+ node_modules/@types/slice-ansi/LICENSE             |    21 [32m+[m
+ node_modules/@types/slice-ansi/README.md           |    16 [32m+[m
+ node_modules/@types/slice-ansi/index.d.ts          |    15 [32m+[m
+ node_modules/@types/slice-ansi/package.json        |    29 [32m+[m
+ node_modules/@xmldom/xmldom/CHANGELOG.md           |  1055 [32m+[m
+ node_modules/@xmldom/xmldom/LICENSE                |     8 [32m+[m
+ node_modules/@xmldom/xmldom/SECURITY.md            |    50 [32m+[m
+ node_modules/@xmldom/xmldom/index.d.ts             |  1789 [32m++[m
+ node_modules/@xmldom/xmldom/lib/.eslintrc.yml      |     3 [32m+[m
+ node_modules/@xmldom/xmldom/lib/conventions.js     |   429 [32m+[m
+ node_modules/@xmldom/xmldom/lib/dom-parser.js      |   586 [32m+[m
+ node_modules/@xmldom/xmldom/lib/dom.js             |  3554 [32m+++[m
+ node_modules/@xmldom/xmldom/lib/entities.js        |  2171 [32m++[m
+ node_modules/@xmldom/xmldom/lib/errors.js          |   202 [32m+[m
+ node_modules/@xmldom/xmldom/lib/grammar.js         |   547 [32m+[m
+ node_modules/@xmldom/xmldom/lib/index.js           |    41 [32m+[m
+ node_modules/@xmldom/xmldom/lib/sax.js             |   929 [32m+[m
+ node_modules/@xmldom/xmldom/package.json           |    77 [32m+[m
+ node_modules/@xmldom/xmldom/readme.md              |   364 [32m+[m
+ node_modules/ansi-regex/index.d.ts                 |    37 [32m+[m
+ node_modules/ansi-regex/index.js                   |    10 [32m+[m
+ node_modules/ansi-regex/license                    |     9 [32m+[m
+ node_modules/ansi-regex/package.json               |    55 [32m+[m
+ node_modules/ansi-regex/readme.md                  |    78 [32m+[m
+ node_modules/ansi-styles/index.d.ts                |   345 [32m+[m
+ node_modules/ansi-styles/index.js                  |   163 [32m+[m
+ node_modules/ansi-styles/license                   |     9 [32m+[m
+ node_modules/ansi-styles/package.json              |    56 [32m+[m
+ node_modules/ansi-styles/readme.md                 |   152 [32m+[m
+ node_modules/astral-regex/index.d.ts               |    28 [32m+[m
+ node_modules/astral-regex/index.js                 |     6 [32m+[m
+ node_modules/astral-regex/license                  |     9 [32m+[m
+ node_modules/astral-regex/package.json             |    33 [32m+[m
+ node_modules/astral-regex/readme.md                |    46 [32m+[m
+ node_modules/at-least-node/LICENSE                 |     6 [32m+[m
+ node_modules/at-least-node/README.md               |    25 [32m+[m
+ node_modules/at-least-node/index.js                |     5 [32m+[m
+ node_modules/at-least-node/package.json            |    32 [32m+[m
+ node_modules/balanced-match/LICENSE.md             |    23 [32m+[m
+ node_modules/balanced-match/README.md              |    57 [32m+[m
+ .../balanced-match/dist/commonjs/index.d.ts        |     9 [32m+[m
+ .../balanced-match/dist/commonjs/index.d.ts.map    |     1 [32m+[m
+ node_modules/balanced-match/dist/commonjs/index.js |    59 [32m+[m
+ .../balanced-match/dist/commonjs/index.js.map      |     1 [32m+[m
+ .../balanced-match/dist/commonjs/package.json      |     3 [32m+[m
+ node_modules/balanced-match/dist/esm/index.d.ts    |     9 [32m+[m
+ .../balanced-match/dist/esm/index.d.ts.map         |     1 [32m+[m
+ node_modules/balanced-match/dist/esm/index.js      |    54 [32m+[m
+ node_modules/balanced-match/dist/esm/index.js.map  |     1 [32m+[m
+ node_modules/balanced-match/dist/esm/package.json  |     3 [32m+[m
+ node_modules/balanced-match/package.json           |    68 [32m+[m
+ node_modules/base64-js/LICENSE                     |    21 [32m+[m
+ node_modules/base64-js/README.md                   |    34 [32m+[m
+ node_modules/base64-js/base64js.min.js             |     1 [32m+[m
+ node_modules/base64-js/index.d.ts                  |     3 [32m+[m
+ node_modules/base64-js/index.js                    |   150 [32m+[m
+ node_modules/base64-js/package.json                |    47 [32m+[m
+ node_modules/big-integer/BigInteger.d.ts           |  2393 [32m++[m
+ node_modules/big-integer/BigInteger.js             |  1453 [32m+[m
+ node_modules/big-integer/BigInteger.min.js         |     1 [32m+[m
+ node_modules/big-integer/LICENSE                   |    24 [32m+[m
+ node_modules/big-integer/README.md                 |   589 [32m+[m
+ node_modules/big-integer/bower.json                |    29 [32m+[m
+ node_modules/big-integer/package.json              |    48 [32m+[m
+ node_modules/big-integer/tsconfig.json             |    24 [32m+[m
+ node_modules/bplist-parser/.editorconfig           |    12 [32m+[m
+ node_modules/bplist-parser/.eslintignore           |     1 [32m+[m
+ node_modules/bplist-parser/.eslintrc.js            |   296 [32m+[m
+ node_modules/bplist-parser/README.md               |    48 [32m+[m
+ node_modules/bplist-parser/bplistParser.d.ts       |     8 [32m+[m
+ node_modules/bplist-parser/bplistParser.js         |   373 [32m+[m
+ node_modules/bplist-parser/package.json            |    35 [32m+[m
+ node_modules/brace-expansion/LICENSE               |    23 [32m+[m
+ node_modules/brace-expansion/README.md             |   106 [32m+[m
+ .../brace-expansion/dist/commonjs/index.d.ts       |     8 [32m+[m
+ .../brace-expansion/dist/commonjs/index.d.ts.map   |     1 [32m+[m
+ .../brace-expansion/dist/commonjs/index.js         |   263 [32m+[m
+ .../brace-expansion/dist/commonjs/index.js.map     |     1 [32m+[m
+ .../brace-expansion/dist/commonjs/package.json     |     3 [32m+[m
+ node_modules/brace-expansion/dist/esm/index.d.ts   |     8 [32m+[m
+ .../brace-expansion/dist/esm/index.d.ts.map        |     1 [32m+[m
+ node_modules/brace-expansion/dist/esm/index.js     |   259 [32m+[m
+ node_modules/brace-expansion/dist/esm/index.js.map |     1 [32m+[m
+ node_modules/brace-expansion/dist/esm/package.json |     3 [32m+[m
+ node_modules/brace-expansion/package.json          |    64 [32m+[m
+ node_modules/buffer-crc32/LICENSE                  |    19 [32m+[m
+ node_modules/buffer-crc32/README.md                |    47 [32m+[m
+ node_modules/buffer-crc32/index.js                 |   111 [32m+[m
+ node_modules/buffer-crc32/package.json             |    39 [32m+[m
+ node_modules/chownr/LICENSE.md                     |    63 [32m+[m
+ node_modules/chownr/README.md                      |     3 [32m+[m
+ node_modules/chownr/dist/commonjs/index.d.ts       |     3 [32m+[m
+ node_modules/chownr/dist/commonjs/index.d.ts.map   |     1 [32m+[m
+ node_modules/chownr/dist/commonjs/index.js         |    93 [32m+[m
+ node_modules/chownr/dist/commonjs/index.js.map     |     1 [32m+[m
+ node_modules/chownr/dist/commonjs/package.json     |     3 [32m+[m
+ node_modules/chownr/dist/esm/index.d.ts            |     3 [32m+[m
+ node_modules/chownr/dist/esm/index.d.ts.map        |     1 [32m+[m
+ node_modules/chownr/dist/esm/index.js              |    85 [32m+[m
+ node_modules/chownr/dist/esm/index.js.map          |     1 [32m+[m
+ node_modules/chownr/dist/esm/package.json          |     3 [32m+[m
+ node_modules/chownr/package.json                   |    69 [32m+[m
+ node_modules/color-convert/CHANGELOG.md            |    54 [32m+[m
+ node_modules/color-convert/LICENSE                 |    21 [32m+[m
+ node_modules/color-convert/README.md               |    68 [32m+[m
+ node_modules/color-convert/conversions.js          |   839 [32m+[m
+ node_modules/color-convert/index.js                |    81 [32m+[m
+ node_modules/color-convert/package.json            |    48 [32m+[m
+ node_modules/color-convert/route.js                |    97 [32m+[m
+ node_modules/color-name/LICENSE                    |     8 [32m+[m
+ node_modules/color-name/README.md                  |    11 [32m+[m
+ node_modules/color-name/index.js                   |   152 [32m+[m
+ node_modules/color-name/package.json               |    28 [32m+[m
+ node_modules/commander/LICENSE                     |    22 [32m+[m
+ node_modules/commander/Readme.md                   |  1157 [32m+[m
+ node_modules/commander/esm.mjs                     |    16 [32m+[m
+ node_modules/commander/index.js                    |    24 [32m+[m
+ node_modules/commander/lib/argument.js             |   149 [32m+[m
+ node_modules/commander/lib/command.js              |  2509 [32m++[m
+ node_modules/commander/lib/error.js                |    39 [32m+[m
+ node_modules/commander/lib/help.js                 |   520 [32m+[m
+ node_modules/commander/lib/option.js               |   330 [32m+[m
+ node_modules/commander/lib/suggestSimilar.js       |   101 [32m+[m
+ node_modules/commander/package-support.json        |    16 [32m+[m
+ node_modules/commander/package.json                |    84 [32m+[m
+ node_modules/commander/typings/esm.d.mts           |     3 [32m+[m
+ node_modules/commander/typings/index.d.ts          |   969 [32m+[m
+ node_modules/cross-spawn/LICENSE                   |    21 [32m+[m
+ node_modules/cross-spawn/README.md                 |    89 [32m+[m
+ node_modules/cross-spawn/index.js                  |    39 [32m+[m
+ node_modules/cross-spawn/lib/enoent.js             |    59 [32m+[m
+ node_modules/cross-spawn/lib/parse.js              |    91 [32m+[m
+ node_modules/cross-spawn/lib/util/escape.js        |    47 [32m+[m
+ node_modules/cross-spawn/lib/util/readShebang.js   |    23 [32m+[m
+ .../cross-spawn/lib/util/resolveCommand.js         |    52 [32m+[m
+ node_modules/cross-spawn/package.json              |    73 [32m+[m
+ node_modules/debug/LICENSE                         |    20 [32m+[m
+ node_modules/debug/README.md                       |   481 [32m+[m
+ node_modules/debug/package.json                    |    64 [32m+[m
+ node_modules/debug/src/browser.js                  |   272 [32m+[m
+ node_modules/debug/src/common.js                   |   292 [32m+[m
+ node_modules/debug/src/index.js                    |    10 [32m+[m
+ node_modules/debug/src/node.js                     |   263 [32m+[m
+ node_modules/define-lazy-prop/index.d.ts           |    33 [32m+[m
+ node_modules/define-lazy-prop/index.js             |    19 [32m+[m
+ node_modules/define-lazy-prop/license              |     9 [32m+[m
+ node_modules/define-lazy-prop/package.json         |    48 [32m+[m
+ node_modules/define-lazy-prop/readme.md            |    64 [32m+[m
+ node_modules/elementtree/.npmignore                |     1 [32m+[m
+ node_modules/elementtree/.travis.yml               |    14 [32m+[m
+ node_modules/elementtree/CHANGES.md                |    39 [32m+[m
+ node_modules/elementtree/LICENSE.txt               |   203 [32m+[m
+ node_modules/elementtree/Makefile                  |    21 [32m+[m
+ node_modules/elementtree/NOTICE                    |     5 [32m+[m
+ node_modules/elementtree/README.md                 |   141 [32m+[m
+ node_modules/elementtree/lib/constants.js          |    20 [32m+[m
+ node_modules/elementtree/lib/elementpath.js        |   343 [32m+[m
+ node_modules/elementtree/lib/elementtree.js        |   611 [32m+[m
+ node_modules/elementtree/lib/errors.js             |    31 [32m+[m
+ node_modules/elementtree/lib/parser.js             |    33 [32m+[m
+ node_modules/elementtree/lib/parsers/index.js      |     1 [32m+[m
+ node_modules/elementtree/lib/parsers/sax.js        |    56 [32m+[m
+ node_modules/elementtree/lib/sprintf.js            |    86 [32m+[m
+ node_modules/elementtree/lib/treebuilder.js        |    60 [32m+[m
+ node_modules/elementtree/lib/utils.js              |    72 [32m+[m
+ node_modules/elementtree/package.json              |    39 [32m+[m
+ node_modules/elementtree/tests/data/bom-xml.xml    |    17 [32m+[m
+ node_modules/elementtree/tests/data/xml1.xml       |    17 [32m+[m
+ node_modules/elementtree/tests/data/xml2.xml       |    14 [32m+[m
+ node_modules/elementtree/tests/test-simple.js      |   348 [32m+[m
+ node_modules/emoji-regex/LICENSE-MIT.txt           |    20 [32m+[m
+ node_modules/emoji-regex/README.md                 |    73 [32m+[m
+ node_modules/emoji-regex/es2015/index.js           |     6 [32m+[m
+ node_modules/emoji-regex/es2015/text.js            |     6 [32m+[m
+ node_modules/emoji-regex/index.d.ts                |    23 [32m+[m
+ node_modules/emoji-regex/index.js                  |     6 [32m+[m
+ node_modules/emoji-regex/package.json              |    50 [32m+[m
+ node_modules/emoji-regex/text.js                   |     6 [32m+[m
+ node_modules/env-paths/index.d.ts                  |   101 [32m+[m
+ node_modules/env-paths/index.js                    |    74 [32m+[m
+ node_modules/env-paths/license                     |     9 [32m+[m
+ node_modules/env-paths/package.json                |    45 [32m+[m
+ node_modules/env-paths/readme.md                   |   115 [32m+[m
+ node_modules/fd-slicer/.npmignore                  |     2 [32m+[m
+ node_modules/fd-slicer/.travis.yml                 |     7 [32m+[m
+ node_modules/fd-slicer/CHANGELOG.md                |    49 [32m+[m
+ node_modules/fd-slicer/LICENSE                     |    21 [32m+[m
+ node_modules/fd-slicer/README.md                   |   199 [32m+[m
+ node_modules/fd-slicer/index.js                    |   296 [32m+[m
+ node_modules/fd-slicer/package.json                |    36 [32m+[m
+ node_modules/fd-slicer/test/test.js                |   350 [32m+[m
+ node_modules/fs-extra/LICENSE                      |    15 [32m+[m
+ node_modules/fs-extra/README.md                    |   294 [32m+[m
+ node_modules/fs-extra/lib/copy/copy-sync.js        |   176 [32m+[m
+ node_modules/fs-extra/lib/copy/copy.js             |   180 [32m+[m
+ node_modules/fs-extra/lib/copy/index.js            |     7 [32m+[m
+ node_modules/fs-extra/lib/empty/index.js           |    39 [32m+[m
+ node_modules/fs-extra/lib/ensure/file.js           |    66 [32m+[m
+ node_modules/fs-extra/lib/ensure/index.js          |    23 [32m+[m
+ node_modules/fs-extra/lib/ensure/link.js           |    64 [32m+[m
+ node_modules/fs-extra/lib/ensure/symlink-paths.js  |   101 [32m+[m
+ node_modules/fs-extra/lib/ensure/symlink-type.js   |    34 [32m+[m
+ node_modules/fs-extra/lib/ensure/symlink.js        |   108 [32m+[m
+ node_modules/fs-extra/lib/esm.mjs                  |    68 [32m+[m
+ node_modules/fs-extra/lib/fs/index.js              |   146 [32m+[m
+ node_modules/fs-extra/lib/index.js                 |    16 [32m+[m
+ node_modules/fs-extra/lib/json/index.js            |    16 [32m+[m
+ node_modules/fs-extra/lib/json/jsonfile.js         |    11 [32m+[m
+ node_modules/fs-extra/lib/json/output-json-sync.js |    12 [32m+[m
+ node_modules/fs-extra/lib/json/output-json.js      |    12 [32m+[m
+ node_modules/fs-extra/lib/mkdirs/index.js          |    14 [32m+[m
+ node_modules/fs-extra/lib/mkdirs/make-dir.js       |    27 [32m+[m
+ node_modules/fs-extra/lib/mkdirs/utils.js          |    21 [32m+[m
+ node_modules/fs-extra/lib/move/index.js            |     7 [32m+[m
+ node_modules/fs-extra/lib/move/move-sync.js        |    55 [32m+[m
+ node_modules/fs-extra/lib/move/move.js             |    59 [32m+[m
+ node_modules/fs-extra/lib/output-file/index.js     |    31 [32m+[m
+ node_modules/fs-extra/lib/path-exists/index.js     |    12 [32m+[m
+ node_modules/fs-extra/lib/remove/index.js          |    17 [32m+[m
+ node_modules/fs-extra/lib/util/async.js            |    29 [32m+[m
+ node_modules/fs-extra/lib/util/stat.js             |   165 [32m+[m
+ node_modules/fs-extra/lib/util/utimes.js           |    53 [32m+[m
+ node_modules/fs-extra/package.json                 |    71 [32m+[m
+ node_modules/glob/LICENSE.md                       |    63 [32m+[m
+ node_modules/glob/README.md                        |  1203 [32m+[m
+ node_modules/glob/dist/commonjs/glob.d.ts          |   396 [32m+[m
+ node_modules/glob/dist/commonjs/glob.d.ts.map      |     1 [32m+[m
+ node_modules/glob/dist/commonjs/glob.js            |   248 [32m+[m
+ node_modules/glob/dist/commonjs/glob.js.map        |     1 [32m+[m
+ node_modules/glob/dist/commonjs/has-magic.d.ts     |    14 [32m+[m
+ node_modules/glob/dist/commonjs/has-magic.d.ts.map |     1 [32m+[m
+ node_modules/glob/dist/commonjs/has-magic.js       |    27 [32m+[m
+ node_modules/glob/dist/commonjs/has-magic.js.map   |     1 [32m+[m
+ node_modules/glob/dist/commonjs/ignore.d.ts        |    24 [32m+[m
+ node_modules/glob/dist/commonjs/ignore.d.ts.map    |     1 [32m+[m
+ node_modules/glob/dist/commonjs/ignore.js          |   119 [32m+[m
+ node_modules/glob/dist/commonjs/ignore.js.map      |     1 [32m+[m
+ node_modules/glob/dist/commonjs/index.d.ts         |    97 [32m+[m
+ node_modules/glob/dist/commonjs/index.d.ts.map     |     1 [32m+[m
+ node_modules/glob/dist/commonjs/index.js           |    68 [32m+[m
+ node_modules/glob/dist/commonjs/index.js.map       |     1 [32m+[m
+ node_modules/glob/dist/commonjs/index.min.js       |     4 [32m+[m
+ node_modules/glob/dist/commonjs/index.min.js.map   |     7 [32m+[m
+ node_modules/glob/dist/commonjs/package.json       |     3 [32m+[m
+ node_modules/glob/dist/commonjs/pattern.d.ts       |    79 [32m+[m
+ node_modules/glob/dist/commonjs/pattern.d.ts.map   |     1 [32m+[m
+ node_modules/glob/dist/commonjs/pattern.js         |   223 [32m+[m
+ node_modules/glob/dist/commonjs/pattern.js.map     |     1 [32m+[m
+ node_modules/glob/dist/commonjs/processor.d.ts     |    59 [32m+[m
+ node_modules/glob/dist/commonjs/processor.d.ts.map |     1 [32m+[m
+ node_modules/glob/dist/commonjs/processor.js       |   301 [32m+[m
+ node_modules/glob/dist/commonjs/processor.js.map   |     1 [32m+[m
+ node_modules/glob/dist/commonjs/walker.d.ts        |    97 [32m+[m
+ node_modules/glob/dist/commonjs/walker.d.ts.map    |     1 [32m+[m
+ node_modules/glob/dist/commonjs/walker.js          |   387 [32m+[m
+ node_modules/glob/dist/commonjs/walker.js.map      |     1 [32m+[m
+ node_modules/glob/dist/esm/glob.d.ts               |   396 [32m+[m
+ node_modules/glob/dist/esm/glob.d.ts.map           |     1 [32m+[m
+ node_modules/glob/dist/esm/glob.js                 |   244 [32m+[m
+ node_modules/glob/dist/esm/glob.js.map             |     1 [32m+[m
+ node_modules/glob/dist/esm/has-magic.d.ts          |    14 [32m+[m
+ node_modules/glob/dist/esm/has-magic.d.ts.map      |     1 [32m+[m
+ node_modules/glob/dist/esm/has-magic.js            |    23 [32m+[m
+ node_modules/glob/dist/esm/has-magic.js.map        |     1 [32m+[m
+ node_modules/glob/dist/esm/ignore.d.ts             |    24 [32m+[m
+ node_modules/glob/dist/esm/ignore.d.ts.map         |     1 [32m+[m
+ node_modules/glob/dist/esm/ignore.js               |   115 [32m+[m
+ node_modules/glob/dist/esm/ignore.js.map           |     1 [32m+[m
+ node_modules/glob/dist/esm/index.d.ts              |    97 [32m+[m
+ node_modules/glob/dist/esm/index.d.ts.map          |     1 [32m+[m
+ node_modules/glob/dist/esm/index.js                |    55 [32m+[m
+ node_modules/glob/dist/esm/index.js.map            |     1 [32m+[m
+ node_modules/glob/dist/esm/index.min.js            |     4 [32m+[m
+ node_modules/glob/dist/esm/index.min.js.map        |     7 [32m+[m
+ node_modules/glob/dist/esm/package.json            |     3 [32m+[m
+ node_modules/glob/dist/esm/pattern.d.ts            |    79 [32m+[m
+ node_modules/glob/dist/esm/pattern.d.ts.map        |     1 [32m+[m
+ node_modules/glob/dist/esm/pattern.js              |   219 [32m+[m
+ node_modules/glob/dist/esm/pattern.js.map          |     1 [32m+[m
+ node_modules/glob/dist/esm/processor.d.ts          |    59 [32m+[m
+ node_modules/glob/dist/esm/processor.d.ts.map      |     1 [32m+[m
+ node_modules/glob/dist/esm/processor.js            |   294 [32m+[m
+ node_modules/glob/dist/esm/processor.js.map        |     1 [32m+[m
+ node_modules/glob/dist/esm/walker.d.ts             |    97 [32m+[m
+ node_modules/glob/dist/esm/walker.d.ts.map         |     1 [32m+[m
+ node_modules/glob/dist/esm/walker.js               |   381 [32m+[m
+ node_modules/glob/dist/esm/walker.js.map           |     1 [32m+[m
+ node_modules/glob/package.json                     |    98 [32m+[m
+ node_modules/graceful-fs/LICENSE                   |    15 [32m+[m
+ node_modules/graceful-fs/README.md                 |   143 [32m+[m
+ node_modules/graceful-fs/clone.js                  |    23 [32m+[m
+ node_modules/graceful-fs/graceful-fs.js            |   448 [32m+[m
+ node_modules/graceful-fs/legacy-streams.js         |   118 [32m+[m
+ node_modules/graceful-fs/package.json              |    53 [32m+[m
+ node_modules/graceful-fs/polyfills.js              |   355 [32m+[m
+ node_modules/inherits/LICENSE                      |    16 [32m+[m
+ node_modules/inherits/README.md                    |    42 [32m+[m
+ node_modules/inherits/inherits.js                  |     9 [32m+[m
+ node_modules/inherits/inherits_browser.js          |    27 [32m+[m
+ node_modules/inherits/package.json                 |    29 [32m+[m
+ node_modules/ini/LICENSE                           |    15 [32m+[m
+ node_modules/ini/README.md                         |   180 [32m+[m
+ node_modules/ini/lib/ini.js                        |   280 [32m+[m
+ node_modules/ini/package.json                      |    45 [32m+[m
+ node_modules/is-docker/cli.js                      |     5 [32m+[m
+ node_modules/is-docker/index.d.ts                  |    15 [32m+[m
+ node_modules/is-docker/index.js                    |    29 [32m+[m
+ node_modules/is-docker/license                     |     9 [32m+[m
+ node_modules/is-docker/package.json                |    42 [32m+[m
+ node_modules/is-docker/readme.md                   |    27 [32m+[m
+ node_modules/is-fullwidth-code-point/index.d.ts    |    17 [32m+[m
+ node_modules/is-fullwidth-code-point/index.js      |    50 [32m+[m
+ node_modules/is-fullwidth-code-point/license       |     9 [32m+[m
+ node_modules/is-fullwidth-code-point/package.json  |    42 [32m+[m
+ node_modules/is-fullwidth-code-point/readme.md     |    39 [32m+[m
+ node_modules/is-wsl/index.d.ts                     |    15 [32m+[m
+ node_modules/is-wsl/index.js                       |    31 [32m+[m
+ node_modules/is-wsl/license                        |     9 [32m+[m
+ node_modules/is-wsl/package.json                   |    45 [32m+[m
+ node_modules/is-wsl/readme.md                      |    36 [32m+[m
+ node_modules/isexe/.npmignore                      |     2 [32m+[m
+ node_modules/isexe/LICENSE                         |    15 [32m+[m
+ node_modules/isexe/README.md                       |    51 [32m+[m
+ node_modules/isexe/index.js                        |    57 [32m+[m
+ node_modules/isexe/mode.js                         |    41 [32m+[m
+ node_modules/isexe/package.json                    |    31 [32m+[m
+ node_modules/isexe/test/basic.js                   |   221 [32m+[m
+ node_modules/isexe/windows.js                      |    42 [32m+[m
+ node_modules/jsonfile/LICENSE                      |    15 [32m+[m
+ node_modules/jsonfile/README.md                    |   230 [32m+[m
+ node_modules/jsonfile/index.js                     |    88 [32m+[m
+ node_modules/jsonfile/package.json                 |    40 [32m+[m
+ node_modules/jsonfile/utils.js                     |    18 [32m+[m
+ node_modules/kleur/colors.d.ts                     |    38 [32m+[m
+ node_modules/kleur/colors.js                       |    53 [32m+[m
+ node_modules/kleur/colors.mjs                      |    53 [32m+[m
+ node_modules/kleur/index.d.ts                      |    45 [32m+[m
+ node_modules/kleur/index.js                        |   110 [32m+[m
+ node_modules/kleur/index.mjs                       |   110 [32m+[m
+ node_modules/kleur/license                         |    21 [32m+[m
+ node_modules/kleur/package.json                    |    51 [32m+[m
+ node_modules/kleur/readme.md                       |   232 [32m+[m
+ node_modules/lru-cache/LICENSE.md                  |    55 [32m+[m
+ node_modules/lru-cache/README.md                   |   469 [32m+[m
+ .../browser/diagnostics-channel-browser.d.ts.map   |     1 [32m+[m
+ .../browser/diagnostics-channel-browser.js.map     |     1 [32m+[m
+ .../dist/commonjs/browser/diagnostics-channel.d.ts |     5 [32m+[m
+ .../dist/commonjs/browser/diagnostics-channel.js   |     7 [32m+[m
+ .../lru-cache/dist/commonjs/browser/index.d.ts     |  1400 [32m+[m
+ .../lru-cache/dist/commonjs/browser/index.d.ts.map |     1 [32m+[m
+ .../lru-cache/dist/commonjs/browser/index.js       |  1733 [32m++[m
+ .../lru-cache/dist/commonjs/browser/index.js.map   |     1 [32m+[m
+ .../lru-cache/dist/commonjs/browser/index.min.js   |     2 [32m+[m
+ .../dist/commonjs/browser/index.min.js.map         |     7 [32m+[m
+ .../lru-cache/dist/commonjs/browser/perf.d.ts      |    12 [32m+[m
+ .../lru-cache/dist/commonjs/browser/perf.d.ts.map  |     1 [32m+[m
+ .../lru-cache/dist/commonjs/browser/perf.js        |    10 [32m+[m
+ .../lru-cache/dist/commonjs/browser/perf.js.map    |     1 [32m+[m
+ .../dist/commonjs/diagnostics-channel-cjs.cjs.map  |     1 [32m+[m
+ .../commonjs/diagnostics-channel-cjs.d.cts.map     |     1 [32m+[m
+ .../dist/commonjs/diagnostics-channel.d.ts         |     5 [32m+[m
+ .../lru-cache/dist/commonjs/diagnostics-channel.js |     7 [32m+[m
+ node_modules/lru-cache/dist/commonjs/index.d.ts    |  1400 [32m+[m
+ .../lru-cache/dist/commonjs/index.d.ts.map         |     1 [32m+[m
+ node_modules/lru-cache/dist/commonjs/index.js      |  1733 [32m++[m
+ node_modules/lru-cache/dist/commonjs/index.js.map  |     1 [32m+[m
+ node_modules/lru-cache/dist/commonjs/index.min.js  |     2 [32m+[m
+ .../lru-cache/dist/commonjs/index.min.js.map       |     7 [32m+[m
+ .../node/diagnostics-channel-node.d.ts.map         |     1 [32m+[m
+ .../commonjs/node/diagnostics-channel-node.js.map  |     1 [32m+[m
+ .../dist/commonjs/node/diagnostics-channel.d.ts    |     5 [32m+[m
+ .../dist/commonjs/node/diagnostics-channel.js      |     9 [32m+[m
+ .../lru-cache/dist/commonjs/node/index.d.ts        |  1400 [32m+[m
+ .../lru-cache/dist/commonjs/node/index.d.ts.map    |     1 [32m+[m
+ node_modules/lru-cache/dist/commonjs/node/index.js |  1733 [32m++[m
+ .../lru-cache/dist/commonjs/node/index.js.map      |     1 [32m+[m
+ .../lru-cache/dist/commonjs/node/index.min.js      |     2 [32m+[m
+ .../lru-cache/dist/commonjs/node/index.min.js.map  |     7 [32m+[m
+ .../lru-cache/dist/commonjs/node/perf.d.ts         |    12 [32m+[m
+ .../lru-cache/dist/commonjs/node/perf.d.ts.map     |     1 [32m+[m
+ node_modules/lru-cache/dist/commonjs/node/perf.js  |    10 [32m+[m
+ .../lru-cache/dist/commonjs/node/perf.js.map       |     1 [32m+[m
+ node_modules/lru-cache/dist/commonjs/package.json  |     3 [32m+[m
+ node_modules/lru-cache/dist/commonjs/perf.d.ts     |    12 [32m+[m
+ node_modules/lru-cache/dist/commonjs/perf.d.ts.map |     1 [32m+[m
+ node_modules/lru-cache/dist/commonjs/perf.js       |    10 [32m+[m
+ node_modules/lru-cache/dist/commonjs/perf.js.map   |     1 [32m+[m
+ .../browser/diagnostics-channel-browser.d.ts.map   |     1 [32m+[m
+ .../esm/browser/diagnostics-channel-browser.js.map |     1 [32m+[m
+ .../dist/esm/browser/diagnostics-channel.d.ts      |     5 [32m+[m
+ .../dist/esm/browser/diagnostics-channel.js        |     4 [32m+[m
+ node_modules/lru-cache/dist/esm/browser/index.d.ts |  1400 [32m+[m
+ .../lru-cache/dist/esm/browser/index.d.ts.map      |     1 [32m+[m
+ node_modules/lru-cache/dist/esm/browser/index.js   |  1729 [32m++[m
+ .../lru-cache/dist/esm/browser/index.js.map        |     1 [32m+[m
+ .../lru-cache/dist/esm/browser/index.min.js        |     2 [32m+[m
+ .../lru-cache/dist/esm/browser/index.min.js.map    |     7 [32m+[m
+ node_modules/lru-cache/dist/esm/browser/perf.d.ts  |    12 [32m+[m
+ .../lru-cache/dist/esm/browser/perf.d.ts.map       |     1 [32m+[m
+ node_modules/lru-cache/dist/esm/browser/perf.js    |     7 [32m+[m
+ .../lru-cache/dist/esm/browser/perf.js.map         |     1 [32m+[m
+ .../dist/esm/diagnostics-channel-esm.d.mts.map     |     1 [32m+[m
+ .../dist/esm/diagnostics-channel-esm.mjs.map       |     1 [32m+[m
+ .../lru-cache/dist/esm/diagnostics-channel.d.ts    |     5 [32m+[m
+ .../lru-cache/dist/esm/diagnostics-channel.js      |    19 [32m+[m
+ node_modules/lru-cache/dist/esm/index.d.ts         |  1400 [32m+[m
+ node_modules/lru-cache/dist/esm/index.d.ts.map     |     1 [32m+[m
+ node_modules/lru-cache/dist/esm/index.js           |  1729 [32m++[m
+ node_modules/lru-cache/dist/esm/index.js.map       |     1 [32m+[m
+ node_modules/lru-cache/dist/esm/index.min.js       |     2 [32m+[m
+ node_modules/lru-cache/dist/esm/index.min.js.map   |     7 [32m+[m
+ .../esm/node/diagnostics-channel-node.d.ts.map     |     1 [32m+[m
+ .../dist/esm/node/diagnostics-channel-node.js.map  |     1 [32m+[m
+ .../dist/esm/node/diagnostics-channel.d.ts         |     5 [32m+[m
+ .../lru-cache/dist/esm/node/diagnostics-channel.js |     6 [32m+[m
+ node_modules/lru-cache/dist/esm/node/index.d.ts    |  1400 [32m+[m
+ .../lru-cache/dist/esm/node/index.d.ts.map         |     1 [32m+[m
+ node_modules/lru-cache/dist/esm/node/index.js      |  1729 [32m++[m
+ node_modules/lru-cache/dist/esm/node/index.js.map  |     1 [32m+[m
+ node_modules/lru-cache/dist/esm/node/index.min.js  |     2 [32m+[m
+ .../lru-cache/dist/esm/node/index.min.js.map       |     7 [32m+[m
+ node_modules/lru-cache/dist/esm/node/perf.d.ts     |    12 [32m+[m
+ node_modules/lru-cache/dist/esm/node/perf.d.ts.map |     1 [32m+[m
+ node_modules/lru-cache/dist/esm/node/perf.js       |     7 [32m+[m
+ node_modules/lru-cache/dist/esm/node/perf.js.map   |     1 [32m+[m
+ node_modules/lru-cache/dist/esm/package.json       |     3 [32m+[m
+ node_modules/lru-cache/dist/esm/perf.d.ts          |    12 [32m+[m
+ node_modules/lru-cache/dist/esm/perf.d.ts.map      |     1 [32m+[m
+ node_modules/lru-cache/dist/esm/perf.js            |     7 [32m+[m
+ node_modules/lru-cache/dist/esm/perf.js.map        |     1 [32m+[m
+ node_modules/lru-cache/package.json                |   154 [32m+[m
+ node_modules/minimatch/LICENSE.md                  |    55 [32m+[m
+ node_modules/minimatch/README.md                   |   528 [32m+[m
+ .../dist/commonjs/assert-valid-pattern.d.ts        |     2 [32m+[m
+ .../dist/commonjs/assert-valid-pattern.d.ts.map    |     1 [32m+[m
+ .../dist/commonjs/assert-valid-pattern.js          |    14 [32m+[m
+ .../dist/commonjs/assert-valid-pattern.js.map      |     1 [32m+[m
+ node_modules/minimatch/dist/commonjs/ast.d.ts      |    22 [32m+[m
+ node_modules/minimatch/dist/commonjs/ast.d.ts.map  |     1 [32m+[m
+ node_modules/minimatch/dist/commonjs/ast.js        |   845 [32m+[m
+ node_modules/minimatch/dist/commonjs/ast.js.map    |     1 [32m+[m
+ .../minimatch/dist/commonjs/brace-expressions.d.ts |     8 [32m+[m
+ .../dist/commonjs/brace-expressions.d.ts.map       |     1 [32m+[m
+ .../minimatch/dist/commonjs/brace-expressions.js   |   150 [32m+[m
+ .../dist/commonjs/brace-expressions.js.map         |     1 [32m+[m
+ node_modules/minimatch/dist/commonjs/escape.d.ts   |    15 [32m+[m
+ .../minimatch/dist/commonjs/escape.d.ts.map        |     1 [32m+[m
+ node_modules/minimatch/dist/commonjs/escape.js     |    30 [32m+[m
+ node_modules/minimatch/dist/commonjs/escape.js.map |     1 [32m+[m
+ node_modules/minimatch/dist/commonjs/index.d.ts    |   174 [32m+[m
+ .../minimatch/dist/commonjs/index.d.ts.map         |     1 [32m+[m
+ node_modules/minimatch/dist/commonjs/index.js      |  1127 [32m+[m
+ node_modules/minimatch/dist/commonjs/index.js.map  |     1 [32m+[m
+ node_modules/minimatch/dist/commonjs/package.json  |     3 [32m+[m
+ node_modules/minimatch/dist/commonjs/unescape.d.ts |    22 [32m+[m
+ .../minimatch/dist/commonjs/unescape.d.ts.map      |     1 [32m+[m
+ node_modules/minimatch/dist/commonjs/unescape.js   |    38 [32m+[m
+ .../minimatch/dist/commonjs/unescape.js.map        |     1 [32m+[m
+ .../minimatch/dist/esm/assert-valid-pattern.d.ts   |     2 [32m+[m
+ .../dist/esm/assert-valid-pattern.d.ts.map         |     1 [32m+[m
+ .../minimatch/dist/esm/assert-valid-pattern.js     |    10 [32m+[m
+ .../minimatch/dist/esm/assert-valid-pattern.js.map |     1 [32m+[m
+ node_modules/minimatch/dist/esm/ast.d.ts           |    22 [32m+[m
+ node_modules/minimatch/dist/esm/ast.d.ts.map       |     1 [32m+[m
+ node_modules/minimatch/dist/esm/ast.js             |   841 [32m+[m
+ node_modules/minimatch/dist/esm/ast.js.map         |     1 [32m+[m
+ .../minimatch/dist/esm/brace-expressions.d.ts      |     8 [32m+[m
+ .../minimatch/dist/esm/brace-expressions.d.ts.map  |     1 [32m+[m
+ .../minimatch/dist/esm/brace-expressions.js        |   146 [32m+[m
+ .../minimatch/dist/esm/brace-expressions.js.map    |     1 [32m+[m
+ node_modules/minimatch/dist/esm/escape.d.ts        |    15 [32m+[m
+ node_modules/minimatch/dist/esm/escape.d.ts.map    |     1 [32m+[m
+ node_modules/minimatch/dist/esm/escape.js          |    26 [32m+[m
+ node_modules/minimatch/dist/esm/escape.js.map      |     1 [32m+[m
+ node_modules/minimatch/dist/esm/index.d.ts         |   174 [32m+[m
+ node_modules/minimatch/dist/esm/index.d.ts.map     |     1 [32m+[m
+ node_modules/minimatch/dist/esm/index.js           |  1114 [32m+[m
+ node_modules/minimatch/dist/esm/index.js.map       |     1 [32m+[m
+ node_modules/minimatch/dist/esm/package.json       |     3 [32m+[m
+ node_modules/minimatch/dist/esm/unescape.d.ts      |    22 [32m+[m
+ node_modules/minimatch/dist/esm/unescape.d.ts.map  |     1 [32m+[m
+ node_modules/minimatch/dist/esm/unescape.js        |    34 [32m+[m
+ node_modules/minimatch/dist/esm/unescape.js.map    |     1 [32m+[m
+ node_modules/minimatch/package.json                |    73 [32m+[m
+ node_modules/minipass/LICENSE.md                   |    55 [32m+[m
+ node_modules/minipass/README.md                    |   825 [32m+[m
+ node_modules/minipass/dist/commonjs/index.d.ts     |   545 [32m+[m
+ node_modules/minipass/dist/commonjs/index.d.ts.map |     1 [32m+[m
+ node_modules/minipass/dist/commonjs/index.js       |  1038 [32m+[m
+ node_modules/minipass/dist/commonjs/index.js.map   |     1 [32m+[m
+ node_modules/minipass/dist/commonjs/package.json   |     3 [32m+[m
+ node_modules/minipass/dist/esm/index.d.ts          |   545 [32m+[m
+ node_modules/minipass/dist/esm/index.d.ts.map      |     1 [32m+[m
+ node_modules/minipass/dist/esm/index.js            |  1020 [32m+[m
+ node_modules/minipass/dist/esm/index.js.map        |     1 [32m+[m
+ node_modules/minipass/dist/esm/package.json        |     3 [32m+[m
+ node_modules/minipass/package.json                 |    77 [32m+[m
+ node_modules/minizlib/LICENSE                      |    26 [32m+[m
+ node_modules/minizlib/README.md                    |    64 [32m+[m
+ node_modules/minizlib/dist/commonjs/constants.d.ts |     2 [32m+[m
+ .../minizlib/dist/commonjs/constants.d.ts.map      |     1 [32m+[m
+ node_modules/minizlib/dist/commonjs/constants.js   |   123 [32m+[m
+ .../minizlib/dist/commonjs/constants.js.map        |     1 [32m+[m
+ node_modules/minizlib/dist/commonjs/index.d.ts     |    99 [32m+[m
+ node_modules/minizlib/dist/commonjs/index.d.ts.map |     1 [32m+[m
+ node_modules/minizlib/dist/commonjs/index.js       |   416 [32m+[m
+ node_modules/minizlib/dist/commonjs/index.js.map   |     1 [32m+[m
+ node_modules/minizlib/dist/commonjs/package.json   |     3 [32m+[m
+ node_modules/minizlib/dist/esm/constants.d.ts      |     2 [32m+[m
+ node_modules/minizlib/dist/esm/constants.d.ts.map  |     1 [32m+[m
+ node_modules/minizlib/dist/esm/constants.js        |   117 [32m+[m
+ node_modules/minizlib/dist/esm/constants.js.map    |     1 [32m+[m
+ node_modules/minizlib/dist/esm/index.d.ts          |    99 [32m+[m
+ node_modules/minizlib/dist/esm/index.d.ts.map      |     1 [32m+[m
+ node_modules/minizlib/dist/esm/index.js            |   363 [32m+[m
+ node_modules/minizlib/dist/esm/index.js.map        |     1 [32m+[m
+ node_modules/minizlib/dist/esm/package.json        |     3 [32m+[m
+ node_modules/minizlib/package.json                 |    80 [32m+[m
+ node_modules/ms/index.js                           |   162 [32m+[m
+ node_modules/ms/license.md                         |    21 [32m+[m
+ node_modules/ms/package.json                       |    38 [32m+[m
+ node_modules/ms/readme.md                          |    59 [32m+[m
+ node_modules/native-run/LICENSE                    |    21 [32m+[m
+ node_modules/native-run/README.md                  |    39 [32m+[m
+ .../native-run/assets/android/skins/LICENSE        |    10 [32m+[m
+ .../native-run/assets/android/skins/README.md      |     4 [32m+[m
+ .../assets/android/skins/nexus_5x/land_back.webp   |   Bin [31m0[m -> [32m29412[m bytes
+ .../assets/android/skins/nexus_5x/land_fore.webp   |   Bin [31m0[m -> [32m14594[m bytes
+ .../assets/android/skins/nexus_5x/land_shadow.webp |   Bin [31m0[m -> [32m14286[m bytes
+ .../assets/android/skins/nexus_5x/layout           |    59 [32m+[m
+ .../assets/android/skins/nexus_5x/port_back.webp   |   Bin [31m0[m -> [32m32676[m bytes
+ .../assets/android/skins/nexus_5x/port_fore.webp   |   Bin [31m0[m -> [32m10654[m bytes
+ .../assets/android/skins/nexus_5x/port_shadow.webp |   Bin [31m0[m -> [32m27440[m bytes
+ .../assets/android/skins/pixel/land_back.webp      |   Bin [31m0[m -> [32m58256[m bytes
+ .../assets/android/skins/pixel/land_fore.webp      |   Bin [31m0[m -> [32m25022[m bytes
+ .../assets/android/skins/pixel/land_shadow.webp    |   Bin [31m0[m -> [32m24696[m bytes
+ .../native-run/assets/android/skins/pixel/layout   |    59 [32m+[m
+ .../assets/android/skins/pixel/port_back.webp      |   Bin [31m0[m -> [32m74552[m bytes
+ .../assets/android/skins/pixel/port_fore.webp      |   Bin [31m0[m -> [32m23232[m bytes
+ .../assets/android/skins/pixel/port_shadow.webp    |   Bin [31m0[m -> [32m40708[m bytes
+ .../assets/android/skins/pixel_2/land_back.webp    |   Bin [31m0[m -> [32m202854[m bytes
+ .../assets/android/skins/pixel_2/land_fore.webp    |   Bin [31m0[m -> [32m176[m bytes
+ .../assets/android/skins/pixel_2/land_shadow.webp  |   Bin [31m0[m -> [32m17820[m bytes
+ .../native-run/assets/android/skins/pixel_2/layout |    59 [32m+[m
+ .../assets/android/skins/pixel_2/port_back.webp    |   Bin [31m0[m -> [32m206916[m bytes
+ .../assets/android/skins/pixel_2/port_fore.webp    |   Bin [31m0[m -> [32m188[m bytes
+ .../assets/android/skins/pixel_2/port_shadow.webp  |   Bin [31m0[m -> [32m27142[m bytes
+ .../native-run/assets/android/skins/pixel_3/layout |    38 [32m+[m
+ .../assets/android/skins/pixel_3/port_back.webp    |   Bin [31m0[m -> [32m1142086[m bytes
+ .../android/skins/pixel_3/round_corners.webp       |   Bin [31m0[m -> [32m1822[m bytes
+ node_modules/native-run/bin/native-run             |    11 [32m+[m
+ node_modules/native-run/dist/android/help.js       |    38 [32m+[m
+ node_modules/native-run/dist/android/index.js      |    21 [32m+[m
+ node_modules/native-run/dist/android/list.js       |    37 [32m+[m
+ node_modules/native-run/dist/android/run.js        |   103 [32m+[m
+ node_modules/native-run/dist/android/sdk-info.js   |    46 [32m+[m
+ node_modules/native-run/dist/android/utils/adb.js  |   318 [32m+[m
+ node_modules/native-run/dist/android/utils/apk.js  |    36 [32m+[m
+ node_modules/native-run/dist/android/utils/avd.js  |    69 [32m+[m
+ .../dist/android/utils/binary-xml-parser.js        |   593 [32m+[m
+ .../native-run/dist/android/utils/emulator.js      |   204 [32m+[m
+ node_modules/native-run/dist/android/utils/list.js |    32 [32m+[m
+ node_modules/native-run/dist/android/utils/run.js  |   132 [32m+[m
+ .../native-run/dist/android/utils/sdk/api.js       |    47 [32m+[m
+ .../native-run/dist/android/utils/sdk/index.js     |   169 [32m+[m
+ .../native-run/dist/android/utils/sdk/xml.js       |    58 [32m+[m
+ node_modules/native-run/dist/constants.js          |     5 [32m+[m
+ node_modules/native-run/dist/errors.js             |    81 [32m+[m
+ node_modules/native-run/dist/help.js               |    18 [32m+[m
+ node_modules/native-run/dist/index.js              |    49 [32m+[m
+ node_modules/native-run/dist/ios/help.js           |    35 [32m+[m
+ node_modules/native-run/dist/ios/index.js          |    17 [32m+[m
+ node_modules/native-run/dist/ios/lib/client/afc.js |   164 [32m+[m
+ .../native-run/dist/ios/lib/client/client.js       |    17 [32m+[m
+ .../native-run/dist/ios/lib/client/debugserver.js  |    66 [32m+[m
+ .../native-run/dist/ios/lib/client/index.js        |    10 [32m+[m
+ .../dist/ios/lib/client/installation_proxy.js      |    72 [32m+[m
+ .../native-run/dist/ios/lib/client/lockdownd.js    |   111 [32m+[m
+ .../dist/ios/lib/client/mobile_image_mounter.js    |    61 [32m+[m
+ .../native-run/dist/ios/lib/client/usbmuxd.js      |   103 [32m+[m
+ node_modules/native-run/dist/ios/lib/index.js      |     6 [32m+[m
+ node_modules/native-run/dist/ios/lib/lib-errors.js |    10 [32m+[m
+ node_modules/native-run/dist/ios/lib/manager.js    |   139 [32m+[m
+ .../native-run/dist/ios/lib/protocol/afc.js        |   373 [32m+[m
+ .../native-run/dist/ios/lib/protocol/gdb.js        |   112 [32m+[m
+ .../native-run/dist/ios/lib/protocol/index.js      |     8 [32m+[m
+ .../native-run/dist/ios/lib/protocol/lockdown.js   |    57 [32m+[m
+ .../native-run/dist/ios/lib/protocol/protocol.js   |   111 [32m+[m
+ .../native-run/dist/ios/lib/protocol/usbmux.js     |    57 [32m+[m
+ node_modules/native-run/dist/ios/list.js           |    55 [32m+[m
+ node_modules/native-run/dist/ios/run.js            |   116 [32m+[m
+ node_modules/native-run/dist/ios/utils/app.js      |    60 [32m+[m
+ node_modules/native-run/dist/ios/utils/device.js   |   141 [32m+[m
+ .../native-run/dist/ios/utils/simulator.js         |    90 [32m+[m
+ node_modules/native-run/dist/ios/utils/xcode.js    |    54 [32m+[m
+ node_modules/native-run/dist/list.js               |    35 [32m+[m
+ node_modules/native-run/dist/utils/cli.js          |    21 [32m+[m
+ node_modules/native-run/dist/utils/fn.js           |    16 [32m+[m
+ node_modules/native-run/dist/utils/fs.js           |    12 [32m+[m
+ node_modules/native-run/dist/utils/ini.js          |    30 [32m+[m
+ node_modules/native-run/dist/utils/json.js         |     7 [32m+[m
+ node_modules/native-run/dist/utils/list.js         |    69 [32m+[m
+ node_modules/native-run/dist/utils/log.js          |    11 [32m+[m
+ node_modules/native-run/dist/utils/object.js       |    15 [32m+[m
+ node_modules/native-run/dist/utils/process.js      |    34 [32m+[m
+ node_modules/native-run/dist/utils/unzip.js        |    22 [32m+[m
+ node_modules/native-run/package.json               |   106 [32m+[m
+ node_modules/open/index.d.ts                       |   153 [32m+[m
+ node_modules/open/index.js                         |   334 [32m+[m
+ node_modules/open/license                          |     9 [32m+[m
+ node_modules/open/package.json                     |    61 [32m+[m
+ node_modules/open/readme.md                        |   171 [32m+[m
+ node_modules/open/xdg-open                         |  1066 [32m+[m
+ node_modules/package-json-from-dist/LICENSE.md     |    63 [32m+[m
+ node_modules/package-json-from-dist/README.md      |   110 [32m+[m
+ .../dist/commonjs/index.d.ts                       |    89 [32m+[m
+ .../dist/commonjs/index.d.ts.map                   |     1 [32m+[m
+ .../package-json-from-dist/dist/commonjs/index.js  |   134 [32m+[m
+ .../dist/commonjs/index.js.map                     |     1 [32m+[m
+ .../dist/commonjs/package.json                     |     3 [32m+[m
+ .../package-json-from-dist/dist/esm/index.d.ts     |    89 [32m+[m
+ .../package-json-from-dist/dist/esm/index.d.ts.map |     1 [32m+[m
+ .../package-json-from-dist/dist/esm/index.js       |   129 [32m+[m
+ .../package-json-from-dist/dist/esm/index.js.map   |     1 [32m+[m
+ .../package-json-from-dist/dist/esm/package.json   |     3 [32m+[m
+ node_modules/package-json-from-dist/package.json   |    68 [32m+[m
+ node_modules/path-key/index.d.ts                   |    40 [32m+[m
+ node_modules/path-key/index.js                     |    16 [32m+[m
+ node_modules/path-key/license                      |     9 [32m+[m
+ node_modules/path-key/package.json                 |    39 [32m+[m
+ node_modules/path-key/readme.md                    |    61 [32m+[m
+ node_modules/path-scurry/LICENSE.md                |    55 [32m+[m
+ node_modules/path-scurry/README.md                 |   636 [32m+[m
+ node_modules/path-scurry/dist/commonjs/index.d.ts  |  1115 [32m+[m
+ .../path-scurry/dist/commonjs/index.d.ts.map       |     1 [32m+[m
+ node_modules/path-scurry/dist/commonjs/index.js    |  2018 [32m++[m
+ .../path-scurry/dist/commonjs/index.js.map         |     1 [32m+[m
+ .../path-scurry/dist/commonjs/package.json         |     3 [32m+[m
+ node_modules/path-scurry/dist/esm/index.d.ts       |  1115 [32m+[m
+ node_modules/path-scurry/dist/esm/index.d.ts.map   |     1 [32m+[m
+ node_modules/path-scurry/dist/esm/index.js         |  1983 [32m++[m
+ node_modules/path-scurry/dist/esm/index.js.map     |     1 [32m+[m
+ node_modules/path-scurry/dist/esm/package.json     |     3 [32m+[m
+ node_modules/path-scurry/package.json              |    72 [32m+[m
+ node_modules/pend/LICENSE                          |    23 [32m+[m
+ node_modules/pend/README.md                        |    41 [32m+[m
+ node_modules/pend/index.js                         |    55 [32m+[m
+ node_modules/pend/package.json                     |    18 [32m+[m
+ node_modules/pend/test.js                          |   137 [32m+[m
+ node_modules/plist/.github/workflows/ci.yml        |    24 [32m+[m
+ node_modules/plist/.jshintrc                       |     4 [32m+[m
+ node_modules/plist/History.md                      |   201 [32m+[m
+ node_modules/plist/LICENSE                         |    24 [32m+[m
+ node_modules/plist/Makefile                        |    75 [32m+[m
+ node_modules/plist/README.md                       |   146 [32m+[m
+ node_modules/plist/dist/plist-build.js             |  5348 [32m++++[m
+ node_modules/plist/dist/plist-parse.js             | 10709 [32m+++++++[m
+ node_modules/plist/dist/plist.js                   | 15918 [32m+++++++++++[m
+ node_modules/plist/examples/browser/index.html     |    14 [32m+[m
+ node_modules/plist/index.js                        |    13 [32m+[m
+ node_modules/plist/lib/build.js                    |   143 [32m+[m
+ node_modules/plist/lib/parse.js                    |   208 [32m+[m
+ node_modules/plist/package.json                    |    43 [32m+[m
+ node_modules/prompts/dist/dateparts/datepart.js    |    39 [32m+[m
+ node_modules/prompts/dist/dateparts/day.js         |    35 [32m+[m
+ node_modules/prompts/dist/dateparts/hours.js       |    30 [32m+[m
+ node_modules/prompts/dist/dateparts/index.js       |    13 [32m+[m
+ node_modules/prompts/dist/dateparts/meridiem.js    |    25 [32m+[m
+ .../prompts/dist/dateparts/milliseconds.js         |    28 [32m+[m
+ node_modules/prompts/dist/dateparts/minutes.js     |    29 [32m+[m
+ node_modules/prompts/dist/dateparts/month.js       |    31 [32m+[m
+ node_modules/prompts/dist/dateparts/seconds.js     |    29 [32m+[m
+ node_modules/prompts/dist/dateparts/year.js        |    29 [32m+[m
+ node_modules/prompts/dist/elements/autocomplete.js |   285 [32m+[m
+ .../dist/elements/autocompleteMultiselect.js       |   201 [32m+[m
+ node_modules/prompts/dist/elements/confirm.js      |    93 [32m+[m
+ node_modules/prompts/dist/elements/date.js         |   250 [32m+[m
+ node_modules/prompts/dist/elements/index.js        |    13 [32m+[m
+ node_modules/prompts/dist/elements/multiselect.js  |   289 [32m+[m
+ node_modules/prompts/dist/elements/number.js       |   250 [32m+[m
+ node_modules/prompts/dist/elements/prompt.js       |    82 [32m+[m
+ node_modules/prompts/dist/elements/select.js       |   190 [32m+[m
+ node_modules/prompts/dist/elements/text.js         |   245 [32m+[m
+ node_modules/prompts/dist/elements/toggle.js       |   124 [32m+[m
+ node_modules/prompts/dist/index.js                 |   154 [32m+[m
+ node_modules/prompts/dist/prompts.js               |   222 [32m+[m
+ node_modules/prompts/dist/util/action.js           |    38 [32m+[m
+ node_modules/prompts/dist/util/clear.js            |    42 [32m+[m
+ node_modules/prompts/dist/util/entriesToDisplay.js |    21 [32m+[m
+ node_modules/prompts/dist/util/figures.js          |    32 [32m+[m
+ node_modules/prompts/dist/util/index.js            |    12 [32m+[m
+ node_modules/prompts/dist/util/lines.js            |    14 [32m+[m
+ node_modules/prompts/dist/util/strip.js            |     7 [32m+[m
+ node_modules/prompts/dist/util/style.js            |    51 [32m+[m
+ node_modules/prompts/dist/util/wrap.js             |    16 [32m+[m
+ node_modules/prompts/index.js                      |    14 [32m+[m
+ node_modules/prompts/lib/dateparts/datepart.js     |    35 [32m+[m
+ node_modules/prompts/lib/dateparts/day.js          |    42 [32m+[m
+ node_modules/prompts/lib/dateparts/hours.js        |    30 [32m+[m
+ node_modules/prompts/lib/dateparts/index.js        |    13 [32m+[m
+ node_modules/prompts/lib/dateparts/meridiem.js     |    24 [32m+[m
+ node_modules/prompts/lib/dateparts/milliseconds.js |    28 [32m+[m
+ node_modules/prompts/lib/dateparts/minutes.js      |    28 [32m+[m
+ node_modules/prompts/lib/dateparts/month.js        |    33 [32m+[m
+ node_modules/prompts/lib/dateparts/seconds.js      |    28 [32m+[m
+ node_modules/prompts/lib/dateparts/year.js         |    28 [32m+[m
+ node_modules/prompts/lib/elements/autocomplete.js  |   264 [32m+[m
+ .../lib/elements/autocompleteMultiselect.js        |   194 [32m+[m
+ node_modules/prompts/lib/elements/confirm.js       |    89 [32m+[m
+ node_modules/prompts/lib/elements/date.js          |   209 [32m+[m
+ node_modules/prompts/lib/elements/index.js         |    13 [32m+[m
+ node_modules/prompts/lib/elements/multiselect.js   |   271 [32m+[m
+ node_modules/prompts/lib/elements/number.js        |   213 [32m+[m
+ node_modules/prompts/lib/elements/prompt.js        |    68 [32m+[m
+ node_modules/prompts/lib/elements/select.js        |   175 [32m+[m
+ node_modules/prompts/lib/elements/text.js          |   208 [32m+[m
+ node_modules/prompts/lib/elements/toggle.js        |   118 [32m+[m
+ node_modules/prompts/lib/index.js                  |    98 [32m+[m
+ node_modules/prompts/lib/prompts.js                |   206 [32m+[m
+ node_modules/prompts/lib/util/action.js            |    39 [32m+[m
+ node_modules/prompts/lib/util/clear.js             |    22 [32m+[m
+ node_modules/prompts/lib/util/entriesToDisplay.js  |    21 [32m+[m
+ node_modules/prompts/lib/util/figures.js           |    33 [32m+[m
+ node_modules/prompts/lib/util/index.js             |    12 [32m+[m
+ node_modules/prompts/lib/util/lines.js             |    15 [32m+[m
+ node_modules/prompts/lib/util/strip.js             |    11 [32m+[m
+ node_modules/prompts/lib/util/style.js             |    40 [32m+[m
+ node_modules/prompts/lib/util/wrap.js              |    27 [32m+[m
+ node_modules/prompts/license                       |    21 [32m+[m
+ node_modules/prompts/node_modules/kleur/index.js   |   104 [32m+[m
+ node_modules/prompts/node_modules/kleur/kleur.d.ts |    45 [32m+[m
+ node_modules/prompts/node_modules/kleur/license    |    21 [32m+[m
+ .../prompts/node_modules/kleur/package.json        |    35 [32m+[m
+ node_modules/prompts/node_modules/kleur/readme.md  |   172 [32m+[m
+ node_modules/prompts/package.json                  |    53 [32m+[m
+ node_modules/prompts/readme.md                     |   882 [32m+[m
+ node_modules/readable-stream/CONTRIBUTING.md       |    38 [32m+[m
+ node_modules/readable-stream/GOVERNANCE.md         |   136 [32m+[m
+ node_modules/readable-stream/LICENSE               |    47 [32m+[m
+ node_modules/readable-stream/README.md             |   106 [32m+[m
+ node_modules/readable-stream/errors-browser.js     |   127 [32m+[m
+ node_modules/readable-stream/errors.js             |   116 [32m+[m
+ .../readable-stream/experimentalWarning.js         |    17 [32m+[m
+ node_modules/readable-stream/lib/_stream_duplex.js |   126 [32m+[m
+ .../readable-stream/lib/_stream_passthrough.js     |    37 [32m+[m
+ .../readable-stream/lib/_stream_readable.js        |  1027 [32m+[m
+ .../readable-stream/lib/_stream_transform.js       |   190 [32m+[m
+ .../readable-stream/lib/_stream_writable.js        |   641 [32m+[m
+ .../lib/internal/streams/async_iterator.js         |   180 [32m+[m
+ .../lib/internal/streams/buffer_list.js            |   183 [32m+[m
+ .../lib/internal/streams/destroy.js                |    96 [32m+[m
+ .../lib/internal/streams/end-of-stream.js          |    86 [32m+[m
+ .../lib/internal/streams/from-browser.js           |     3 [32m+[m
+ .../readable-stream/lib/internal/streams/from.js   |    52 [32m+[m
+ .../lib/internal/streams/pipeline.js               |    86 [32m+[m
+ .../readable-stream/lib/internal/streams/state.js  |    22 [32m+[m
+ .../lib/internal/streams/stream-browser.js         |     1 [32m+[m
+ .../readable-stream/lib/internal/streams/stream.js |     1 [32m+[m
+ node_modules/readable-stream/package.json          |    68 [32m+[m
+ node_modules/readable-stream/readable-browser.js   |     9 [32m+[m
+ node_modules/readable-stream/readable.js           |    16 [32m+[m
+ node_modules/rimraf/LICENSE.md                     |    55 [32m+[m
+ node_modules/rimraf/README.md                      |   255 [32m+[m
+ node_modules/rimraf/dist/commonjs/default-tmp.d.ts |     3 [32m+[m
+ .../rimraf/dist/commonjs/default-tmp.d.ts.map      |     1 [32m+[m
+ node_modules/rimraf/dist/commonjs/default-tmp.js   |    58 [32m+[m
+ .../rimraf/dist/commonjs/default-tmp.js.map        |     1 [32m+[m
+ node_modules/rimraf/dist/commonjs/error.d.ts       |     6 [32m+[m
+ node_modules/rimraf/dist/commonjs/error.d.ts.map   |     1 [32m+[m
+ node_modules/rimraf/dist/commonjs/error.js         |    10 [32m+[m
+ node_modules/rimraf/dist/commonjs/error.js.map     |     1 [32m+[m
+ node_modules/rimraf/dist/commonjs/fix-eperm.d.ts   |     3 [32m+[m
+ .../rimraf/dist/commonjs/fix-eperm.d.ts.map        |     1 [32m+[m
+ node_modules/rimraf/dist/commonjs/fix-eperm.js     |    38 [32m+[m
+ node_modules/rimraf/dist/commonjs/fix-eperm.js.map |     1 [32m+[m
+ node_modules/rimraf/dist/commonjs/fs.d.ts          |    16 [32m+[m
+ node_modules/rimraf/dist/commonjs/fs.d.ts.map      |     1 [32m+[m
+ node_modules/rimraf/dist/commonjs/fs.js            |    33 [32m+[m
+ node_modules/rimraf/dist/commonjs/fs.js.map        |     1 [32m+[m
+ .../rimraf/dist/commonjs/ignore-enoent.d.ts        |     3 [32m+[m
+ .../rimraf/dist/commonjs/ignore-enoent.d.ts.map    |     1 [32m+[m
+ node_modules/rimraf/dist/commonjs/ignore-enoent.js |    24 [32m+[m
+ .../rimraf/dist/commonjs/ignore-enoent.js.map      |     1 [32m+[m
+ node_modules/rimraf/dist/commonjs/index.d.ts       |    50 [32m+[m
+ node_modules/rimraf/dist/commonjs/index.d.ts.map   |     1 [32m+[m
+ node_modules/rimraf/dist/commonjs/index.js         |    84 [32m+[m
+ node_modules/rimraf/dist/commonjs/index.js.map     |     1 [32m+[m
+ node_modules/rimraf/dist/commonjs/opt-arg.d.ts     |    34 [32m+[m
+ node_modules/rimraf/dist/commonjs/opt-arg.d.ts.map |     1 [32m+[m
+ node_modules/rimraf/dist/commonjs/opt-arg.js       |    54 [32m+[m
+ node_modules/rimraf/dist/commonjs/opt-arg.js.map   |     1 [32m+[m
+ node_modules/rimraf/dist/commonjs/package.json     |     3 [32m+[m
+ node_modules/rimraf/dist/commonjs/path-arg.d.ts    |     4 [32m+[m
+ .../rimraf/dist/commonjs/path-arg.d.ts.map         |     1 [32m+[m
+ node_modules/rimraf/dist/commonjs/path-arg.js      |    49 [32m+[m
+ node_modules/rimraf/dist/commonjs/path-arg.js.map  |     1 [32m+[m
+ .../rimraf/dist/commonjs/readdir-or-error.d.ts     |     3 [32m+[m
+ .../rimraf/dist/commonjs/readdir-or-error.d.ts.map |     1 [32m+[m
+ .../rimraf/dist/commonjs/readdir-or-error.js       |    19 [32m+[m
+ .../rimraf/dist/commonjs/readdir-or-error.js.map   |     1 [32m+[m
+ node_modules/rimraf/dist/commonjs/retry-busy.d.ts  |     8 [32m+[m
+ .../rimraf/dist/commonjs/retry-busy.d.ts.map       |     1 [32m+[m
+ node_modules/rimraf/dist/commonjs/retry-busy.js    |    65 [32m+[m
+ .../rimraf/dist/commonjs/retry-busy.js.map         |     1 [32m+[m
+ .../rimraf/dist/commonjs/rimraf-manual.d.ts        |     3 [32m+[m
+ .../rimraf/dist/commonjs/rimraf-manual.d.ts.map    |     1 [32m+[m
+ node_modules/rimraf/dist/commonjs/rimraf-manual.js |     8 [32m+[m
+ .../rimraf/dist/commonjs/rimraf-manual.js.map      |     1 [32m+[m
+ .../rimraf/dist/commonjs/rimraf-move-remove.d.ts   |     4 [32m+[m
+ .../dist/commonjs/rimraf-move-remove.d.ts.map      |     1 [32m+[m
+ .../rimraf/dist/commonjs/rimraf-move-remove.js     |   138 [32m+[m
+ .../rimraf/dist/commonjs/rimraf-move-remove.js.map |     1 [32m+[m
+ .../rimraf/dist/commonjs/rimraf-native.d.ts        |     4 [32m+[m
+ .../rimraf/dist/commonjs/rimraf-native.d.ts.map    |     1 [32m+[m
+ node_modules/rimraf/dist/commonjs/rimraf-native.js |    24 [32m+[m
+ .../rimraf/dist/commonjs/rimraf-native.js.map      |     1 [32m+[m
+ .../rimraf/dist/commonjs/rimraf-posix.d.ts         |     4 [32m+[m
+ .../rimraf/dist/commonjs/rimraf-posix.d.ts.map     |     1 [32m+[m
+ node_modules/rimraf/dist/commonjs/rimraf-posix.js  |   102 [32m+[m
+ .../rimraf/dist/commonjs/rimraf-posix.js.map       |     1 [32m+[m
+ .../rimraf/dist/commonjs/rimraf-windows.d.ts       |     4 [32m+[m
+ .../rimraf/dist/commonjs/rimraf-windows.d.ts.map   |     1 [32m+[m
+ .../rimraf/dist/commonjs/rimraf-windows.js         |   159 [32m+[m
+ .../rimraf/dist/commonjs/rimraf-windows.js.map     |     1 [32m+[m
+ node_modules/rimraf/dist/commonjs/use-native.d.ts  |     4 [32m+[m
+ .../rimraf/dist/commonjs/use-native.d.ts.map       |     1 [32m+[m
+ node_modules/rimraf/dist/commonjs/use-native.js    |    18 [32m+[m
+ .../rimraf/dist/commonjs/use-native.js.map         |     1 [32m+[m
+ node_modules/rimraf/dist/esm/bin.d.mts             |     3 [32m+[m
+ node_modules/rimraf/dist/esm/bin.d.mts.map         |     1 [32m+[m
+ node_modules/rimraf/dist/esm/bin.mjs               |   250 [32m+[m
+ node_modules/rimraf/dist/esm/bin.mjs.map           |     1 [32m+[m
+ node_modules/rimraf/dist/esm/default-tmp.d.ts      |     3 [32m+[m
+ node_modules/rimraf/dist/esm/default-tmp.d.ts.map  |     1 [32m+[m
+ node_modules/rimraf/dist/esm/default-tmp.js        |    55 [32m+[m
+ node_modules/rimraf/dist/esm/default-tmp.js.map    |     1 [32m+[m
+ node_modules/rimraf/dist/esm/error.d.ts            |     6 [32m+[m
+ node_modules/rimraf/dist/esm/error.d.ts.map        |     1 [32m+[m
+ node_modules/rimraf/dist/esm/error.js              |     5 [32m+[m
+ node_modules/rimraf/dist/esm/error.js.map          |     1 [32m+[m
+ node_modules/rimraf/dist/esm/fix-eperm.d.ts        |     3 [32m+[m
+ node_modules/rimraf/dist/esm/fix-eperm.d.ts.map    |     1 [32m+[m
+ node_modules/rimraf/dist/esm/fix-eperm.js          |    33 [32m+[m
+ node_modules/rimraf/dist/esm/fix-eperm.js.map      |     1 [32m+[m
+ node_modules/rimraf/dist/esm/fs.d.ts               |    16 [32m+[m
+ node_modules/rimraf/dist/esm/fs.d.ts.map           |     1 [32m+[m
+ node_modules/rimraf/dist/esm/fs.js                 |    18 [32m+[m
+ node_modules/rimraf/dist/esm/fs.js.map             |     1 [32m+[m
+ node_modules/rimraf/dist/esm/ignore-enoent.d.ts    |     3 [32m+[m
+ .../rimraf/dist/esm/ignore-enoent.d.ts.map         |     1 [32m+[m
+ node_modules/rimraf/dist/esm/ignore-enoent.js      |    19 [32m+[m
+ node_modules/rimraf/dist/esm/ignore-enoent.js.map  |     1 [32m+[m
+ node_modules/rimraf/dist/esm/index.d.ts            |    50 [32m+[m
+ node_modules/rimraf/dist/esm/index.d.ts.map        |     1 [32m+[m
+ node_modules/rimraf/dist/esm/index.js              |    76 [32m+[m
+ node_modules/rimraf/dist/esm/index.js.map          |     1 [32m+[m
+ node_modules/rimraf/dist/esm/opt-arg.d.ts          |    34 [32m+[m
+ node_modules/rimraf/dist/esm/opt-arg.d.ts.map      |     1 [32m+[m
+ node_modules/rimraf/dist/esm/opt-arg.js            |    47 [32m+[m
+ node_modules/rimraf/dist/esm/opt-arg.js.map        |     1 [32m+[m
+ node_modules/rimraf/dist/esm/package.json          |     3 [32m+[m
+ node_modules/rimraf/dist/esm/path-arg.d.ts         |     4 [32m+[m
+ node_modules/rimraf/dist/esm/path-arg.d.ts.map     |     1 [32m+[m
+ node_modules/rimraf/dist/esm/path-arg.js           |    47 [32m+[m
+ node_modules/rimraf/dist/esm/path-arg.js.map       |     1 [32m+[m
+ node_modules/rimraf/dist/esm/readdir-or-error.d.ts |     3 [32m+[m
+ .../rimraf/dist/esm/readdir-or-error.d.ts.map      |     1 [32m+[m
+ node_modules/rimraf/dist/esm/readdir-or-error.js   |    14 [32m+[m
+ .../rimraf/dist/esm/readdir-or-error.js.map        |     1 [32m+[m
+ node_modules/rimraf/dist/esm/retry-busy.d.ts       |     8 [32m+[m
+ node_modules/rimraf/dist/esm/retry-busy.d.ts.map   |     1 [32m+[m
+ node_modules/rimraf/dist/esm/retry-busy.js         |    60 [32m+[m
+ node_modules/rimraf/dist/esm/retry-busy.js.map     |     1 [32m+[m
+ node_modules/rimraf/dist/esm/rimraf-manual.d.ts    |     3 [32m+[m
+ .../rimraf/dist/esm/rimraf-manual.d.ts.map         |     1 [32m+[m
+ node_modules/rimraf/dist/esm/rimraf-manual.js      |     5 [32m+[m
+ node_modules/rimraf/dist/esm/rimraf-manual.js.map  |     1 [32m+[m
+ .../rimraf/dist/esm/rimraf-move-remove.d.ts        |     4 [32m+[m
+ .../rimraf/dist/esm/rimraf-move-remove.d.ts.map    |     1 [32m+[m
+ node_modules/rimraf/dist/esm/rimraf-move-remove.js |   133 [32m+[m
+ .../rimraf/dist/esm/rimraf-move-remove.js.map      |     1 [32m+[m
+ node_modules/rimraf/dist/esm/rimraf-native.d.ts    |     4 [32m+[m
+ .../rimraf/dist/esm/rimraf-native.d.ts.map         |     1 [32m+[m
+ node_modules/rimraf/dist/esm/rimraf-native.js      |    19 [32m+[m
+ node_modules/rimraf/dist/esm/rimraf-native.js.map  |     1 [32m+[m
+ node_modules/rimraf/dist/esm/rimraf-posix.d.ts     |     4 [32m+[m
+ node_modules/rimraf/dist/esm/rimraf-posix.d.ts.map |     1 [32m+[m
+ node_modules/rimraf/dist/esm/rimraf-posix.js       |    97 [32m+[m
+ node_modules/rimraf/dist/esm/rimraf-posix.js.map   |     1 [32m+[m
+ node_modules/rimraf/dist/esm/rimraf-windows.d.ts   |     4 [32m+[m
+ .../rimraf/dist/esm/rimraf-windows.d.ts.map        |     1 [32m+[m
+ node_modules/rimraf/dist/esm/rimraf-windows.js     |   154 [32m+[m
+ node_modules/rimraf/dist/esm/rimraf-windows.js.map |     1 [32m+[m
+ node_modules/rimraf/dist/esm/use-native.d.ts       |     4 [32m+[m
+ node_modules/rimraf/dist/esm/use-native.d.ts.map   |     1 [32m+[m
+ node_modules/rimraf/dist/esm/use-native.js         |    15 [32m+[m
+ node_modules/rimraf/dist/esm/use-native.js.map     |     1 [32m+[m
+ node_modules/rimraf/package.json                   |    77 [32m+[m
+ node_modules/safe-buffer/LICENSE                   |    21 [32m+[m
+ node_modules/safe-buffer/README.md                 |   584 [32m+[m
+ node_modules/safe-buffer/index.d.ts                |   187 [32m+[m
+ node_modules/safe-buffer/index.js                  |    65 [32m+[m
+ node_modules/safe-buffer/package.json              |    51 [32m+[m
+ node_modules/sax/LICENSE                           |    41 [32m+[m
+ node_modules/sax/LICENSE-W3C.html                  |   188 [32m+[m
+ node_modules/sax/README.md                         |   220 [32m+[m
+ node_modules/sax/lib/sax.js                        |  1563 [32m+[m
+ node_modules/sax/package.json                      |    24 [32m+[m
+ node_modules/semver/LICENSE                        |    15 [32m+[m
+ node_modules/semver/README.md                      |   680 [32m+[m
+ node_modules/semver/bin/semver.js                  |   195 [32m+[m
+ node_modules/semver/classes/comparator.js          |   143 [32m+[m
+ node_modules/semver/classes/index.js               |     7 [32m+[m
+ node_modules/semver/classes/range.js               |   577 [32m+[m
+ node_modules/semver/classes/semver.js              |   350 [32m+[m
+ node_modules/semver/functions/clean.js             |     8 [32m+[m
+ node_modules/semver/functions/cmp.js               |    54 [32m+[m
+ node_modules/semver/functions/coerce.js            |    62 [32m+[m
+ node_modules/semver/functions/compare-build.js     |     9 [32m+[m
+ node_modules/semver/functions/compare-loose.js     |     5 [32m+[m
+ node_modules/semver/functions/compare.js           |     7 [32m+[m
+ node_modules/semver/functions/diff.js              |    60 [32m+[m
+ node_modules/semver/functions/eq.js                |     5 [32m+[m
+ node_modules/semver/functions/gt.js                |     5 [32m+[m
+ node_modules/semver/functions/gte.js               |     5 [32m+[m
+ node_modules/semver/functions/inc.js               |    21 [32m+[m
+ node_modules/semver/functions/lt.js                |     5 [32m+[m
+ node_modules/semver/functions/lte.js               |     5 [32m+[m
+ node_modules/semver/functions/major.js             |     5 [32m+[m
+ node_modules/semver/functions/minor.js             |     5 [32m+[m
+ node_modules/semver/functions/neq.js               |     5 [32m+[m
+ node_modules/semver/functions/parse.js             |    18 [32m+[m
+ node_modules/semver/functions/patch.js             |     5 [32m+[m
+ node_modules/semver/functions/prerelease.js        |     8 [32m+[m
+ node_modules/semver/functions/rcompare.js          |     5 [32m+[m
+ node_modules/semver/functions/rsort.js             |     5 [32m+[m
+ node_modules/semver/functions/satisfies.js         |    12 [32m+[m
+ node_modules/semver/functions/sort.js              |     5 [32m+[m
+ node_modules/semver/functions/truncate.js          |    48 [32m+[m
+ node_modules/semver/functions/valid.js             |     8 [32m+[m
+ node_modules/semver/index.js                       |    93 [32m+[m
+ node_modules/semver/internal/constants.js          |    37 [32m+[m
+ node_modules/semver/internal/debug.js              |    11 [32m+[m
+ node_modules/semver/internal/identifiers.js        |    29 [32m+[m
+ node_modules/semver/internal/lrucache.js           |    42 [32m+[m
+ node_modules/semver/internal/parse-options.js      |    17 [32m+[m
+ node_modules/semver/internal/re.js                 |   223 [32m+[m
+ node_modules/semver/package.json                   |    78 [32m+[m
+ node_modules/semver/preload.js                     |     4 [32m+[m
+ node_modules/semver/range.bnf                      |    17 [32m+[m
+ node_modules/semver/ranges/gtr.js                  |     6 [32m+[m
+ node_modules/semver/ranges/intersects.js           |     9 [32m+[m
+ node_modules/semver/ranges/ltr.js                  |     6 [32m+[m
+ node_modules/semver/ranges/max-satisfying.js       |    27 [32m+[m
+ node_modules/semver/ranges/min-satisfying.js       |    26 [32m+[m
+ node_modules/semver/ranges/min-version.js          |    63 [32m+[m
+ node_modules/semver/ranges/outside.js              |    82 [32m+[m
+ node_modules/semver/ranges/simplify.js             |    49 [32m+[m
+ node_modules/semver/ranges/subset.js               |   249 [32m+[m
+ node_modules/semver/ranges/to-comparators.js       |    10 [32m+[m
+ node_modules/semver/ranges/valid.js                |    13 [32m+[m
+ node_modules/shebang-command/index.js              |    19 [32m+[m
+ node_modules/shebang-command/license               |     9 [32m+[m
+ node_modules/shebang-command/package.json          |    34 [32m+[m
+ node_modules/shebang-command/readme.md             |    34 [32m+[m
+ node_modules/shebang-regex/index.d.ts              |    22 [32m+[m
+ node_modules/shebang-regex/index.js                |     2 [32m+[m
+ node_modules/shebang-regex/license                 |     9 [32m+[m
+ node_modules/shebang-regex/package.json            |    35 [32m+[m
+ node_modules/shebang-regex/readme.md               |    33 [32m+[m
+ node_modules/signal-exit/LICENSE.txt               |    16 [32m+[m
+ node_modules/signal-exit/README.md                 |    39 [32m+[m
+ node_modules/signal-exit/index.js                  |   202 [32m+[m
+ node_modules/signal-exit/package.json              |    38 [32m+[m
+ node_modules/signal-exit/signals.js                |    53 [32m+[m
+ node_modules/sisteransi/license                    |    21 [32m+[m
+ node_modules/sisteransi/package.json               |    34 [32m+[m
+ node_modules/sisteransi/readme.md                  |   113 [32m+[m
+ node_modules/sisteransi/src/index.js               |    58 [32m+[m
+ node_modules/sisteransi/src/sisteransi.d.ts        |    35 [32m+[m
+ node_modules/slice-ansi/index.js                   |   103 [32m+[m
+ node_modules/slice-ansi/license                    |    10 [32m+[m
+ node_modules/slice-ansi/package.json               |    52 [32m+[m
+ node_modules/slice-ansi/readme.md                  |    66 [32m+[m
+ node_modules/split2/LICENSE                        |    13 [32m+[m
+ node_modules/split2/README.md                      |    85 [32m+[m
+ node_modules/split2/bench.js                       |    27 [32m+[m
+ node_modules/split2/index.js                       |   141 [32m+[m
+ node_modules/split2/package.json                   |    39 [32m+[m
+ node_modules/split2/test.js                        |   409 [32m+[m
+ node_modules/string-width/index.d.ts               |    29 [32m+[m
+ node_modules/string-width/index.js                 |    47 [32m+[m
+ node_modules/string-width/license                  |     9 [32m+[m
+ node_modules/string-width/package.json             |    56 [32m+[m
+ node_modules/string-width/readme.md                |    50 [32m+[m
+ node_modules/string_decoder/LICENSE                |    48 [32m+[m
+ node_modules/string_decoder/README.md              |    47 [32m+[m
+ node_modules/string_decoder/lib/string_decoder.js  |   296 [32m+[m
+ node_modules/string_decoder/package.json           |    34 [32m+[m
+ node_modules/strip-ansi/index.d.ts                 |    17 [32m+[m
+ node_modules/strip-ansi/index.js                   |     4 [32m+[m
+ node_modules/strip-ansi/license                    |     9 [32m+[m
+ node_modules/strip-ansi/package.json               |    54 [32m+[m
+ node_modules/strip-ansi/readme.md                  |    46 [32m+[m
+ node_modules/tar/LICENSE.md                        |    55 [32m+[m
+ node_modules/tar/README.md                         |  1233 [32m+[m
+ node_modules/tar/dist/commonjs/create.d.ts         |     3 [32m+[m
+ node_modules/tar/dist/commonjs/create.d.ts.map     |     1 [32m+[m
+ node_modules/tar/dist/commonjs/create.js           |    82 [32m+[m
+ node_modules/tar/dist/commonjs/create.js.map       |     1 [32m+[m
+ node_modules/tar/dist/commonjs/cwd-error.d.ts      |     8 [32m+[m
+ node_modules/tar/dist/commonjs/cwd-error.d.ts.map  |     1 [32m+[m
+ node_modules/tar/dist/commonjs/cwd-error.js        |    18 [32m+[m
+ node_modules/tar/dist/commonjs/cwd-error.js.map    |     1 [32m+[m
+ node_modules/tar/dist/commonjs/extract.d.ts        |     3 [32m+[m
+ node_modules/tar/dist/commonjs/extract.d.ts.map    |     1 [32m+[m
+ node_modules/tar/dist/commonjs/extract.js          |    88 [32m+[m
+ node_modules/tar/dist/commonjs/extract.js.map      |     1 [32m+[m
+ node_modules/tar/dist/commonjs/get-write-flag.d.ts |     2 [32m+[m
+ .../tar/dist/commonjs/get-write-flag.d.ts.map      |     1 [32m+[m
+ node_modules/tar/dist/commonjs/get-write-flag.js   |    32 [32m+[m
+ .../tar/dist/commonjs/get-write-flag.js.map        |     1 [32m+[m
+ node_modules/tar/dist/commonjs/header.d.ts         |    53 [32m+[m
+ node_modules/tar/dist/commonjs/header.d.ts.map     |     1 [32m+[m
+ node_modules/tar/dist/commonjs/header.js           |   348 [32m+[m
+ node_modules/tar/dist/commonjs/header.js.map       |     1 [32m+[m
+ node_modules/tar/dist/commonjs/index.d.ts          |    20 [32m+[m
+ node_modules/tar/dist/commonjs/index.d.ts.map      |     1 [32m+[m
+ node_modules/tar/dist/commonjs/index.js            |    64 [32m+[m
+ node_modules/tar/dist/commonjs/index.js.map        |     1 [32m+[m
+ node_modules/tar/dist/commonjs/index.min.js        |     4 [32m+[m
+ node_modules/tar/dist/commonjs/index.min.js.map    |     7 [32m+[m
+ node_modules/tar/dist/commonjs/large-numbers.d.ts  |     3 [32m+[m
+ .../tar/dist/commonjs/large-numbers.d.ts.map       |     1 [32m+[m
+ node_modules/tar/dist/commonjs/large-numbers.js    |    99 [32m+[m
+ .../tar/dist/commonjs/large-numbers.js.map         |     1 [32m+[m
+ node_modules/tar/dist/commonjs/list.d.ts           |     7 [32m+[m
+ node_modules/tar/dist/commonjs/list.d.ts.map       |     1 [32m+[m
+ node_modules/tar/dist/commonjs/list.js             |   153 [32m+[m
+ node_modules/tar/dist/commonjs/list.js.map         |     1 [32m+[m
+ node_modules/tar/dist/commonjs/make-command.d.ts   |    49 [32m+[m
+ .../tar/dist/commonjs/make-command.d.ts.map        |     1 [32m+[m
+ node_modules/tar/dist/commonjs/make-command.js     |    52 [32m+[m
+ node_modules/tar/dist/commonjs/make-command.js.map |     1 [32m+[m
+ node_modules/tar/dist/commonjs/mkdir.d.ts          |    25 [32m+[m
+ node_modules/tar/dist/commonjs/mkdir.d.ts.map      |     1 [32m+[m
+ node_modules/tar/dist/commonjs/mkdir.js            |   187 [32m+[m
+ node_modules/tar/dist/commonjs/mkdir.js.map        |     1 [32m+[m
+ node_modules/tar/dist/commonjs/mode-fix.d.ts       |     2 [32m+[m
+ node_modules/tar/dist/commonjs/mode-fix.d.ts.map   |     1 [32m+[m
+ node_modules/tar/dist/commonjs/mode-fix.js         |    29 [32m+[m
+ node_modules/tar/dist/commonjs/mode-fix.js.map     |     1 [32m+[m
+ .../tar/dist/commonjs/normalize-unicode.d.ts       |     2 [32m+[m
+ .../tar/dist/commonjs/normalize-unicode.d.ts.map   |     1 [32m+[m
+ .../tar/dist/commonjs/normalize-unicode.js         |    38 [32m+[m
+ .../tar/dist/commonjs/normalize-unicode.js.map     |     1 [32m+[m
+ .../tar/dist/commonjs/normalize-windows-path.d.ts  |     2 [32m+[m
+ .../dist/commonjs/normalize-windows-path.d.ts.map  |     1 [32m+[m
+ .../tar/dist/commonjs/normalize-windows-path.js    |    12 [32m+[m
+ .../dist/commonjs/normalize-windows-path.js.map    |     1 [32m+[m
+ node_modules/tar/dist/commonjs/options.d.ts        |   604 [32m+[m
+ node_modules/tar/dist/commonjs/options.d.ts.map    |     1 [32m+[m
+ node_modules/tar/dist/commonjs/options.js          |    66 [32m+[m
+ node_modules/tar/dist/commonjs/options.js.map      |     1 [32m+[m
+ node_modules/tar/dist/commonjs/pack.d.ts           |   105 [32m+[m
+ node_modules/tar/dist/commonjs/pack.d.ts.map       |     1 [32m+[m
+ node_modules/tar/dist/commonjs/pack.js             |   544 [32m+[m
+ node_modules/tar/dist/commonjs/pack.js.map         |     1 [32m+[m
+ node_modules/tar/dist/commonjs/package.json        |     3 [32m+[m
+ node_modules/tar/dist/commonjs/parse.d.ts          |    92 [32m+[m
+ node_modules/tar/dist/commonjs/parse.d.ts.map      |     1 [32m+[m
+ node_modules/tar/dist/commonjs/parse.js            |   655 [32m+[m
+ node_modules/tar/dist/commonjs/parse.js.map        |     1 [32m+[m
+ .../tar/dist/commonjs/path-reservations.d.ts       |    11 [32m+[m
+ .../tar/dist/commonjs/path-reservations.d.ts.map   |     1 [32m+[m
+ .../tar/dist/commonjs/path-reservations.js         |   170 [32m+[m
+ .../tar/dist/commonjs/path-reservations.js.map     |     1 [32m+[m
+ node_modules/tar/dist/commonjs/pax.d.ts            |    26 [32m+[m
+ node_modules/tar/dist/commonjs/pax.d.ts.map        |     1 [32m+[m
+ node_modules/tar/dist/commonjs/pax.js              |   182 [32m+[m
+ node_modules/tar/dist/commonjs/pax.js.map          |     1 [32m+[m
+ node_modules/tar/dist/commonjs/process-umask.d.ts  |     2 [32m+[m
+ .../tar/dist/commonjs/process-umask.d.ts.map       |     1 [32m+[m
+ node_modules/tar/dist/commonjs/process-umask.js    |     7 [32m+[m
+ .../tar/dist/commonjs/process-umask.js.map         |     1 [32m+[m
+ node_modules/tar/dist/commonjs/read-entry.d.ts     |    36 [32m+[m
+ node_modules/tar/dist/commonjs/read-entry.d.ts.map |     1 [32m+[m
+ node_modules/tar/dist/commonjs/read-entry.js       |   136 [32m+[m
+ node_modules/tar/dist/commonjs/read-entry.js.map   |     1 [32m+[m
+ node_modules/tar/dist/commonjs/replace.d.ts        |     2 [32m+[m
+ node_modules/tar/dist/commonjs/replace.d.ts.map    |     1 [32m+[m
+ node_modules/tar/dist/commonjs/replace.js          |   227 [32m+[m
+ node_modules/tar/dist/commonjs/replace.js.map      |     1 [32m+[m
+ .../tar/dist/commonjs/strip-absolute-path.d.ts     |     2 [32m+[m
+ .../tar/dist/commonjs/strip-absolute-path.d.ts.map |     1 [32m+[m
+ .../tar/dist/commonjs/strip-absolute-path.js       |    29 [32m+[m
+ .../tar/dist/commonjs/strip-absolute-path.js.map   |     1 [32m+[m
+ .../tar/dist/commonjs/strip-trailing-slashes.d.ts  |     2 [32m+[m
+ .../dist/commonjs/strip-trailing-slashes.d.ts.map  |     1 [32m+[m
+ .../tar/dist/commonjs/strip-trailing-slashes.js    |    18 [32m+[m
+ .../dist/commonjs/strip-trailing-slashes.js.map    |     1 [32m+[m
+ node_modules/tar/dist/commonjs/symlink-error.d.ts  |     9 [32m+[m
+ .../tar/dist/commonjs/symlink-error.d.ts.map       |     1 [32m+[m
+ node_modules/tar/dist/commonjs/symlink-error.js    |    19 [32m+[m
+ .../tar/dist/commonjs/symlink-error.js.map         |     1 [32m+[m
+ node_modules/tar/dist/commonjs/types.d.ts          |    16 [32m+[m
+ node_modules/tar/dist/commonjs/types.d.ts.map      |     1 [32m+[m
+ node_modules/tar/dist/commonjs/types.js            |    70 [32m+[m
+ node_modules/tar/dist/commonjs/types.js.map        |     1 [32m+[m
+ node_modules/tar/dist/commonjs/unpack.d.ts         |   101 [32m+[m
+ node_modules/tar/dist/commonjs/unpack.d.ts.map     |     1 [32m+[m
+ node_modules/tar/dist/commonjs/unpack.js           |   932 [32m+[m
+ node_modules/tar/dist/commonjs/unpack.js.map       |     1 [32m+[m
+ node_modules/tar/dist/commonjs/update.d.ts         |     2 [32m+[m
+ node_modules/tar/dist/commonjs/update.d.ts.map     |     1 [32m+[m
+ node_modules/tar/dist/commonjs/update.js           |    33 [32m+[m
+ node_modules/tar/dist/commonjs/update.js.map       |     1 [32m+[m
+ node_modules/tar/dist/commonjs/warn-method.d.ts    |    24 [32m+[m
+ .../tar/dist/commonjs/warn-method.d.ts.map         |     1 [32m+[m
+ node_modules/tar/dist/commonjs/warn-method.js      |    31 [32m+[m
+ node_modules/tar/dist/commonjs/warn-method.js.map  |     1 [32m+[m
+ node_modules/tar/dist/commonjs/winchars.d.ts       |     3 [32m+[m
+ node_modules/tar/dist/commonjs/winchars.d.ts.map   |     1 [32m+[m
+ node_modules/tar/dist/commonjs/winchars.js         |    14 [32m+[m
+ node_modules/tar/dist/commonjs/winchars.js.map     |     1 [32m+[m
+ node_modules/tar/dist/commonjs/write-entry.d.ts    |   129 [32m+[m
+ .../tar/dist/commonjs/write-entry.d.ts.map         |     1 [32m+[m
+ node_modules/tar/dist/commonjs/write-entry.js      |   698 [32m+[m
+ node_modules/tar/dist/commonjs/write-entry.js.map  |     1 [32m+[m
+ node_modules/tar/dist/esm/create.d.ts              |     3 [32m+[m
+ node_modules/tar/dist/esm/create.d.ts.map          |     1 [32m+[m
+ node_modules/tar/dist/esm/create.js                |    76 [32m+[m
+ node_modules/tar/dist/esm/create.js.map            |     1 [32m+[m
+ node_modules/tar/dist/esm/cwd-error.d.ts           |     8 [32m+[m
+ node_modules/tar/dist/esm/cwd-error.d.ts.map       |     1 [32m+[m
+ node_modules/tar/dist/esm/cwd-error.js             |    14 [32m+[m
+ node_modules/tar/dist/esm/cwd-error.js.map         |     1 [32m+[m
+ node_modules/tar/dist/esm/extract.d.ts             |     3 [32m+[m
+ node_modules/tar/dist/esm/extract.d.ts.map         |     1 [32m+[m
+ node_modules/tar/dist/esm/extract.js               |    49 [32m+[m
+ node_modules/tar/dist/esm/extract.js.map           |     1 [32m+[m
+ node_modules/tar/dist/esm/get-write-flag.d.ts      |     2 [32m+[m
+ node_modules/tar/dist/esm/get-write-flag.d.ts.map  |     1 [32m+[m
+ node_modules/tar/dist/esm/get-write-flag.js        |    26 [32m+[m
+ node_modules/tar/dist/esm/get-write-flag.js.map    |     1 [32m+[m
+ node_modules/tar/dist/esm/header.d.ts              |    53 [32m+[m
+ node_modules/tar/dist/esm/header.d.ts.map          |     1 [32m+[m
+ node_modules/tar/dist/esm/header.js                |   311 [32m+[m
+ node_modules/tar/dist/esm/header.js.map            |     1 [32m+[m
+ node_modules/tar/dist/esm/index.d.ts               |    20 [32m+[m
+ node_modules/tar/dist/esm/index.d.ts.map           |     1 [32m+[m
+ node_modules/tar/dist/esm/index.js                 |    20 [32m+[m
+ node_modules/tar/dist/esm/index.js.map             |     1 [32m+[m
+ node_modules/tar/dist/esm/index.min.js             |     4 [32m+[m
+ node_modules/tar/dist/esm/index.min.js.map         |     7 [32m+[m
+ node_modules/tar/dist/esm/large-numbers.d.ts       |     3 [32m+[m
+ node_modules/tar/dist/esm/large-numbers.d.ts.map   |     1 [32m+[m
+ node_modules/tar/dist/esm/large-numbers.js         |    94 [32m+[m
+ node_modules/tar/dist/esm/large-numbers.js.map     |     1 [32m+[m
+ node_modules/tar/dist/esm/list.d.ts                |     7 [32m+[m
+ node_modules/tar/dist/esm/list.d.ts.map            |     1 [32m+[m
+ node_modules/tar/dist/esm/list.js                  |   113 [32m+[m
+ node_modules/tar/dist/esm/list.js.map              |     1 [32m+[m
+ node_modules/tar/dist/esm/make-command.d.ts        |    49 [32m+[m
+ node_modules/tar/dist/esm/make-command.d.ts.map    |     1 [32m+[m
+ node_modules/tar/dist/esm/make-command.js          |    48 [32m+[m
+ node_modules/tar/dist/esm/make-command.js.map      |     1 [32m+[m
+ node_modules/tar/dist/esm/mkdir.d.ts               |    25 [32m+[m
+ node_modules/tar/dist/esm/mkdir.d.ts.map           |     1 [32m+[m
+ node_modules/tar/dist/esm/mkdir.js                 |   179 [32m+[m
+ node_modules/tar/dist/esm/mkdir.js.map             |     1 [32m+[m
+ node_modules/tar/dist/esm/mode-fix.d.ts            |     2 [32m+[m
+ node_modules/tar/dist/esm/mode-fix.d.ts.map        |     1 [32m+[m
+ node_modules/tar/dist/esm/mode-fix.js              |    25 [32m+[m
+ node_modules/tar/dist/esm/mode-fix.js.map          |     1 [32m+[m
+ node_modules/tar/dist/esm/normalize-unicode.d.ts   |     2 [32m+[m
+ .../tar/dist/esm/normalize-unicode.d.ts.map        |     1 [32m+[m
+ node_modules/tar/dist/esm/normalize-unicode.js     |    34 [32m+[m
+ node_modules/tar/dist/esm/normalize-unicode.js.map |     1 [32m+[m
+ .../tar/dist/esm/normalize-windows-path.d.ts       |     2 [32m+[m
+ .../tar/dist/esm/normalize-windows-path.d.ts.map   |     1 [32m+[m
+ .../tar/dist/esm/normalize-windows-path.js         |     9 [32m+[m
+ .../tar/dist/esm/normalize-windows-path.js.map     |     1 [32m+[m
+ node_modules/tar/dist/esm/options.d.ts             |   604 [32m+[m
+ node_modules/tar/dist/esm/options.d.ts.map         |     1 [32m+[m
+ node_modules/tar/dist/esm/options.js               |    54 [32m+[m
+ node_modules/tar/dist/esm/options.js.map           |     1 [32m+[m
+ node_modules/tar/dist/esm/pack.d.ts                |   105 [32m+[m
+ node_modules/tar/dist/esm/pack.d.ts.map            |     1 [32m+[m
+ node_modules/tar/dist/esm/pack.js                  |   502 [32m+[m
+ node_modules/tar/dist/esm/pack.js.map              |     1 [32m+[m
+ node_modules/tar/dist/esm/package.json             |     3 [32m+[m
+ node_modules/tar/dist/esm/parse.d.ts               |    92 [32m+[m
+ node_modules/tar/dist/esm/parse.d.ts.map           |     1 [32m+[m
+ node_modules/tar/dist/esm/parse.js                 |   651 [32m+[m
+ node_modules/tar/dist/esm/parse.js.map             |     1 [32m+[m
+ node_modules/tar/dist/esm/path-reservations.d.ts   |    11 [32m+[m
+ .../tar/dist/esm/path-reservations.d.ts.map        |     1 [32m+[m
+ node_modules/tar/dist/esm/path-reservations.js     |   166 [32m+[m
+ node_modules/tar/dist/esm/path-reservations.js.map |     1 [32m+[m
+ node_modules/tar/dist/esm/pax.d.ts                 |    26 [32m+[m
+ node_modules/tar/dist/esm/pax.d.ts.map             |     1 [32m+[m
+ node_modules/tar/dist/esm/pax.js                   |   178 [32m+[m
+ node_modules/tar/dist/esm/pax.js.map               |     1 [32m+[m
+ node_modules/tar/dist/esm/process-umask.d.ts       |     2 [32m+[m
+ node_modules/tar/dist/esm/process-umask.d.ts.map   |     1 [32m+[m
+ node_modules/tar/dist/esm/process-umask.js         |     3 [32m+[m
+ node_modules/tar/dist/esm/process-umask.js.map     |     1 [32m+[m
+ node_modules/tar/dist/esm/read-entry.d.ts          |    36 [32m+[m
+ node_modules/tar/dist/esm/read-entry.d.ts.map      |     1 [32m+[m
+ node_modules/tar/dist/esm/read-entry.js            |   132 [32m+[m
+ node_modules/tar/dist/esm/read-entry.js.map        |     1 [32m+[m
+ node_modules/tar/dist/esm/replace.d.ts             |     2 [32m+[m
+ node_modules/tar/dist/esm/replace.d.ts.map         |     1 [32m+[m
+ node_modules/tar/dist/esm/replace.js               |   221 [32m+[m
+ node_modules/tar/dist/esm/replace.js.map           |     1 [32m+[m
+ node_modules/tar/dist/esm/strip-absolute-path.d.ts |     2 [32m+[m
+ .../tar/dist/esm/strip-absolute-path.d.ts.map      |     1 [32m+[m
+ node_modules/tar/dist/esm/strip-absolute-path.js   |    25 [32m+[m
+ .../tar/dist/esm/strip-absolute-path.js.map        |     1 [32m+[m
+ .../tar/dist/esm/strip-trailing-slashes.d.ts       |     2 [32m+[m
+ .../tar/dist/esm/strip-trailing-slashes.d.ts.map   |     1 [32m+[m
+ .../tar/dist/esm/strip-trailing-slashes.js         |    14 [32m+[m
+ .../tar/dist/esm/strip-trailing-slashes.js.map     |     1 [32m+[m
+ node_modules/tar/dist/esm/symlink-error.d.ts       |     9 [32m+[m
+ node_modules/tar/dist/esm/symlink-error.d.ts.map   |     1 [32m+[m
+ node_modules/tar/dist/esm/symlink-error.js         |    15 [32m+[m
+ node_modules/tar/dist/esm/symlink-error.js.map     |     1 [32m+[m
+ node_modules/tar/dist/esm/types.d.ts               |    16 [32m+[m
+ node_modules/tar/dist/esm/types.d.ts.map           |     1 [32m+[m
+ node_modules/tar/dist/esm/types.js                 |    65 [32m+[m
+ node_modules/tar/dist/esm/types.js.map             |     1 [32m+[m
+ node_modules/tar/dist/esm/unpack.d.ts              |   101 [32m+[m
+ node_modules/tar/dist/esm/unpack.d.ts.map          |     1 [32m+[m
+ node_modules/tar/dist/esm/unpack.js                |   891 [32m+[m
+ node_modules/tar/dist/esm/unpack.js.map            |     1 [32m+[m
+ node_modules/tar/dist/esm/update.d.ts              |     2 [32m+[m
+ node_modules/tar/dist/esm/update.d.ts.map          |     1 [32m+[m
+ node_modules/tar/dist/esm/update.js                |    30 [32m+[m
+ node_modules/tar/dist/esm/update.js.map            |     1 [32m+[m
+ node_modules/tar/dist/esm/warn-method.d.ts         |    24 [32m+[m
+ node_modules/tar/dist/esm/warn-method.d.ts.map     |     1 [32m+[m
+ node_modules/tar/dist/esm/warn-method.js           |    27 [32m+[m
+ node_modules/tar/dist/esm/warn-method.js.map       |     1 [32m+[m
+ node_modules/tar/dist/esm/winchars.d.ts            |     3 [32m+[m
+ node_modules/tar/dist/esm/winchars.d.ts.map        |     1 [32m+[m
+ node_modules/tar/dist/esm/winchars.js              |     9 [32m+[m
+ node_modules/tar/dist/esm/winchars.js.map          |     1 [32m+[m
+ node_modules/tar/dist/esm/write-entry.d.ts         |   129 [32m+[m
+ node_modules/tar/dist/esm/write-entry.d.ts.map     |     1 [32m+[m
+ node_modules/tar/dist/esm/write-entry.js           |   656 [32m+[m
+ node_modules/tar/dist/esm/write-entry.js.map       |     1 [32m+[m
+ node_modules/tar/package.json                      |   298 [32m+[m
+ node_modules/through2/LICENSE.md                   |     9 [32m+[m
+ node_modules/through2/README.md                    |   140 [32m+[m
+ node_modules/through2/package.json                 |    38 [32m+[m
+ node_modules/through2/through2.js                  |    83 [32m+[m
+ node_modules/tree-kill/LICENSE                     |    21 [32m+[m
+ node_modules/tree-kill/README.md                   |    89 [32m+[m
+ node_modules/tree-kill/cli.js                      |    14 [32m+[m
+ node_modules/tree-kill/index.d.ts                  |    13 [32m+[m
+ node_modules/tree-kill/index.js                    |   118 [32m+[m
+ node_modules/tree-kill/package.json                |    51 [32m+[m
+ node_modules/tslib/CopyrightNotice.txt             |    15 [32m+[m
+ node_modules/tslib/LICENSE.txt                     |    12 [32m+[m
+ node_modules/tslib/README.md                       |   164 [32m+[m
+ node_modules/tslib/SECURITY.md                     |    41 [32m+[m
+ node_modules/tslib/modules/index.d.ts              |    38 [32m+[m
+ node_modules/tslib/modules/index.js                |    70 [32m+[m
+ node_modules/tslib/modules/package.json            |     3 [32m+[m
+ node_modules/tslib/package.json                    |    47 [32m+[m
+ node_modules/tslib/tslib.d.ts                      |   460 [32m+[m
+ node_modules/tslib/tslib.es6.html                  |     1 [32m+[m
+ node_modules/tslib/tslib.es6.js                    |   402 [32m+[m
+ node_modules/tslib/tslib.es6.mjs                   |   401 [32m+[m
+ node_modules/tslib/tslib.html                      |     1 [32m+[m
+ node_modules/tslib/tslib.js                        |   484 [32m+[m
+ node_modules/undici-types/LICENSE                  |    21 [32m+[m
+ node_modules/undici-types/README.md                |     6 [32m+[m
+ node_modules/undici-types/agent.d.ts               |    30 [32m+[m
+ node_modules/undici-types/api.d.ts                 |    43 [32m+[m
+ node_modules/undici-types/balanced-pool.d.ts       |    30 [32m+[m
+ node_modules/undici-types/cache-interceptor.d.ts   |   179 [32m+[m
+ node_modules/undici-types/cache.d.ts               |    36 [32m+[m
+ node_modules/undici-types/client-stats.d.ts        |    15 [32m+[m
+ node_modules/undici-types/client.d.ts              |   129 [32m+[m
+ node_modules/undici-types/connector.d.ts           |    36 [32m+[m
+ node_modules/undici-types/content-type.d.ts        |    21 [32m+[m
+ node_modules/undici-types/cookies.d.ts             |    30 [32m+[m
+ node_modules/undici-types/diagnostics-channel.d.ts |    74 [32m+[m
+ node_modules/undici-types/dispatcher.d.ts          |   253 [32m+[m
+ node_modules/undici-types/dispatcher1-wrapper.d.ts |     7 [32m+[m
+ .../undici-types/env-http-proxy-agent.d.ts         |    22 [32m+[m
+ node_modules/undici-types/errors.d.ts              |   177 [32m+[m
+ node_modules/undici-types/eventsource.d.ts         |    66 [32m+[m
+ node_modules/undici-types/fetch.d.ts               |   231 [32m+[m
+ node_modules/undici-types/formdata.d.ts            |   108 [32m+[m
+ node_modules/undici-types/global-dispatcher.d.ts   |     9 [32m+[m
+ node_modules/undici-types/global-origin.d.ts       |     7 [32m+[m
+ node_modules/undici-types/h2c-client.d.ts          |    73 [32m+[m
+ node_modules/undici-types/handlers.d.ts            |    14 [32m+[m
+ node_modules/undici-types/header.d.ts              |   165 [32m+[m
+ node_modules/undici-types/index.d.ts               |    93 [32m+[m
+ node_modules/undici-types/interceptors.d.ts        |    80 [32m+[m
+ node_modules/undici-types/mock-agent.d.ts          |    68 [32m+[m
+ node_modules/undici-types/mock-call-history.d.ts   |   111 [32m+[m
+ node_modules/undici-types/mock-client.d.ts         |    27 [32m+[m
+ node_modules/undici-types/mock-errors.d.ts         |    12 [32m+[m
+ node_modules/undici-types/mock-interceptor.d.ts    |    94 [32m+[m
+ node_modules/undici-types/mock-pool.d.ts           |    27 [32m+[m
+ node_modules/undici-types/package.json             |    55 [32m+[m
+ node_modules/undici-types/patch.d.ts               |    29 [32m+[m
+ node_modules/undici-types/pool-stats.d.ts          |    19 [32m+[m
+ node_modules/undici-types/pool.d.ts                |    39 [32m+[m
+ node_modules/undici-types/proxy-agent.d.ts         |    29 [32m+[m
+ node_modules/undici-types/readable.d.ts            |    68 [32m+[m
+ node_modules/undici-types/retry-agent.d.ts         |     8 [32m+[m
+ node_modules/undici-types/retry-handler.d.ts       |   125 [32m+[m
+ node_modules/undici-types/round-robin-pool.d.ts    |    39 [32m+[m
+ node_modules/undici-types/snapshot-agent.d.ts      |   113 [32m+[m
+ node_modules/undici-types/socks5-proxy-agent.d.ts  |    25 [32m+[m
+ node_modules/undici-types/util.d.ts                |    18 [32m+[m
+ node_modules/undici-types/utility.d.ts             |     7 [32m+[m
+ node_modules/undici-types/webidl.d.ts              |   346 [32m+[m
+ node_modules/undici-types/websocket.d.ts           |   188 [32m+[m
+ node_modules/universalify/LICENSE                  |    20 [32m+[m
+ node_modules/universalify/README.md                |    76 [32m+[m
+ node_modules/universalify/index.js                 |    24 [32m+[m
+ node_modules/universalify/package.json             |    34 [32m+[m
+ node_modules/untildify/index.d.ts                  |    14 [32m+[m
+ node_modules/untildify/index.js                    |    12 [32m+[m
+ node_modules/untildify/license                     |     9 [32m+[m
+ node_modules/untildify/package.json                |    43 [32m+[m
+ node_modules/untildify/readme.md                   |    30 [32m+[m
+ node_modules/util-deprecate/History.md             |    16 [32m+[m
+ node_modules/util-deprecate/LICENSE                |    24 [32m+[m
+ node_modules/util-deprecate/README.md              |    53 [32m+[m
+ node_modules/util-deprecate/browser.js             |    67 [32m+[m
+ node_modules/util-deprecate/node.js                |     6 [32m+[m
+ node_modules/util-deprecate/package.json           |    27 [32m+[m
+ node_modules/which/CHANGELOG.md                    |   166 [32m+[m
+ node_modules/which/LICENSE                         |    15 [32m+[m
+ node_modules/which/README.md                       |    54 [32m+[m
+ node_modules/which/bin/node-which                  |    52 [32m+[m
+ node_modules/which/package.json                    |    43 [32m+[m
+ node_modules/which/which.js                        |   125 [32m+[m
+ node_modules/wrap-ansi/index.js                    |   216 [32m+[m
+ node_modules/wrap-ansi/license                     |     9 [32m+[m
+ node_modules/wrap-ansi/package.json                |    62 [32m+[m
+ node_modules/wrap-ansi/readme.md                   |    91 [32m+[m
+ node_modules/xml2js/LICENSE                        |    19 [32m+[m
+ node_modules/xml2js/README.md                      |   507 [32m+[m
+ node_modules/xml2js/lib/bom.js                     |    12 [32m+[m
+ node_modules/xml2js/lib/builder.js                 |   127 [32m+[m
+ node_modules/xml2js/lib/defaults.js                |    72 [32m+[m
+ node_modules/xml2js/lib/parser.js                  |   395 [32m+[m
+ node_modules/xml2js/lib/processors.js              |    34 [32m+[m
+ node_modules/xml2js/lib/xml2js.bc.js               | 28337 [32m+++++++++++++++++++[m
+ node_modules/xml2js/lib/xml2js.js                  |    39 [32m+[m
+ .../xml2js/node_modules/xmlbuilder/CHANGELOG.md    |   470 [32m+[m
+ .../xml2js/node_modules/xmlbuilder/LICENSE         |    21 [32m+[m
+ .../xml2js/node_modules/xmlbuilder/README.md       |    86 [32m+[m
+ .../xml2js/node_modules/xmlbuilder/appveyor.yml    |    20 [32m+[m
+ .../node_modules/xmlbuilder/lib/Derivation.js      |    10 [32m+[m
+ .../xmlbuilder/lib/DocumentPosition.js             |    12 [32m+[m
+ .../xml2js/node_modules/xmlbuilder/lib/NodeType.js |    23 [32m+[m
+ .../node_modules/xmlbuilder/lib/OperationType.js   |    11 [32m+[m
+ .../xml2js/node_modules/xmlbuilder/lib/Utility.js  |    83 [32m+[m
+ .../node_modules/xmlbuilder/lib/WriterState.js     |    10 [32m+[m
+ .../node_modules/xmlbuilder/lib/XMLAttribute.js    |   108 [32m+[m
+ .../xml2js/node_modules/xmlbuilder/lib/XMLCData.js |    36 [32m+[m
+ .../xmlbuilder/lib/XMLCharacterData.js             |    79 [32m+[m
+ .../node_modules/xmlbuilder/lib/XMLComment.js      |    36 [32m+[m
+ .../xmlbuilder/lib/XMLDOMConfiguration.js          |    64 [32m+[m
+ .../xmlbuilder/lib/XMLDOMErrorHandler.js           |    16 [32m+[m
+ .../xmlbuilder/lib/XMLDOMImplementation.js         |    32 [32m+[m
+ .../xmlbuilder/lib/XMLDOMStringList.js             |    28 [32m+[m
+ .../node_modules/xmlbuilder/lib/XMLDTDAttList.js   |    55 [32m+[m
+ .../node_modules/xmlbuilder/lib/XMLDTDElement.js   |    38 [32m+[m
+ .../node_modules/xmlbuilder/lib/XMLDTDEntity.js    |    97 [32m+[m
+ .../node_modules/xmlbuilder/lib/XMLDTDNotation.js  |    52 [32m+[m
+ .../node_modules/xmlbuilder/lib/XMLDeclaration.js  |    43 [32m+[m
+ .../node_modules/xmlbuilder/lib/XMLDocType.js      |   186 [32m+[m
+ .../node_modules/xmlbuilder/lib/XMLDocument.js     |   242 [32m+[m
+ .../node_modules/xmlbuilder/lib/XMLDocumentCB.js   |   528 [32m+[m
+ .../xmlbuilder/lib/XMLDocumentFragment.js          |    24 [32m+[m
+ .../xml2js/node_modules/xmlbuilder/lib/XMLDummy.js |    31 [32m+[m
+ .../node_modules/xmlbuilder/lib/XMLElement.js      |   298 [32m+[m
+ .../node_modules/xmlbuilder/lib/XMLNamedNodeMap.js |    58 [32m+[m
+ .../xml2js/node_modules/xmlbuilder/lib/XMLNode.js  |   785 [32m+[m
+ .../node_modules/xmlbuilder/lib/XMLNodeFilter.js   |    48 [32m+[m
+ .../node_modules/xmlbuilder/lib/XMLNodeList.js     |    28 [32m+[m
+ .../xmlbuilder/lib/XMLProcessingInstruction.js     |    49 [32m+[m
+ .../xml2js/node_modules/xmlbuilder/lib/XMLRaw.js   |    35 [32m+[m
+ .../node_modules/xmlbuilder/lib/XMLStreamWriter.js |   176 [32m+[m
+ .../node_modules/xmlbuilder/lib/XMLStringWriter.js |    35 [32m+[m
+ .../node_modules/xmlbuilder/lib/XMLStringifier.js  |   240 [32m+[m
+ .../xml2js/node_modules/xmlbuilder/lib/XMLText.js  |    69 [32m+[m
+ .../node_modules/xmlbuilder/lib/XMLTypeInfo.js     |    21 [32m+[m
+ .../xmlbuilder/lib/XMLUserDataHandler.js           |    16 [32m+[m
+ .../node_modules/xmlbuilder/lib/XMLWriterBase.js   |   428 [32m+[m
+ .../xml2js/node_modules/xmlbuilder/lib/index.js    |    65 [32m+[m
+ .../xml2js/node_modules/xmlbuilder/package.json    |    39 [32m+[m
+ .../node_modules/xmlbuilder/typings/index.d.ts     |   153 [32m+[m
+ node_modules/xml2js/package.json                   |    93 [32m+[m
+ node_modules/xmlbuilder/.nycrc                     |     6 [32m+[m
+ node_modules/xmlbuilder/.vscode/launch.json        |    23 [32m+[m
+ node_modules/xmlbuilder/CHANGELOG.md               |   593 [32m+[m
+ node_modules/xmlbuilder/LICENSE                    |    21 [32m+[m
+ node_modules/xmlbuilder/README.md                  |   103 [32m+[m
+ node_modules/xmlbuilder/lib/Derivation.js          |    10 [32m+[m
+ node_modules/xmlbuilder/lib/DocumentPosition.js    |    12 [32m+[m
+ node_modules/xmlbuilder/lib/NodeType.js            |    25 [32m+[m
+ node_modules/xmlbuilder/lib/OperationType.js       |    11 [32m+[m
+ node_modules/xmlbuilder/lib/Utility.js             |    88 [32m+[m
+ node_modules/xmlbuilder/lib/WriterState.js         |    10 [32m+[m
+ node_modules/xmlbuilder/lib/XMLAttribute.js        |   130 [32m+[m
+ node_modules/xmlbuilder/lib/XMLCData.js            |    41 [32m+[m
+ node_modules/xmlbuilder/lib/XMLCharacterData.js    |    86 [32m+[m
+ node_modules/xmlbuilder/lib/XMLComment.js          |    41 [32m+[m
+ node_modules/xmlbuilder/lib/XMLDOMConfiguration.js |    80 [32m+[m
+ node_modules/xmlbuilder/lib/XMLDOMErrorHandler.js  |    20 [32m+[m
+ .../xmlbuilder/lib/XMLDOMImplementation.js         |    55 [32m+[m
+ node_modules/xmlbuilder/lib/XMLDOMStringList.js    |    44 [32m+[m
+ node_modules/xmlbuilder/lib/XMLDTDAttList.js       |    66 [32m+[m
+ node_modules/xmlbuilder/lib/XMLDTDElement.js       |    44 [32m+[m
+ node_modules/xmlbuilder/lib/XMLDTDEntity.js        |   115 [32m+[m
+ node_modules/xmlbuilder/lib/XMLDTDNotation.js      |    66 [32m+[m
+ node_modules/xmlbuilder/lib/XMLDeclaration.js      |    51 [32m+[m
+ node_modules/xmlbuilder/lib/XMLDocType.js          |   235 [32m+[m
+ node_modules/xmlbuilder/lib/XMLDocument.js         |   282 [32m+[m
+ node_modules/xmlbuilder/lib/XMLDocumentCB.js       |   650 [32m+[m
+ node_modules/xmlbuilder/lib/XMLDocumentFragment.js |    21 [32m+[m
+ node_modules/xmlbuilder/lib/XMLDummy.js            |    39 [32m+[m
+ node_modules/xmlbuilder/lib/XMLElement.js          |   334 [32m+[m
+ node_modules/xmlbuilder/lib/XMLNamedNodeMap.js     |    77 [32m+[m
+ node_modules/xmlbuilder/lib/XMLNode.js             |   999 [32m+[m
+ node_modules/xmlbuilder/lib/XMLNodeFilter.js       |    51 [32m+[m
+ node_modules/xmlbuilder/lib/XMLNodeList.js         |    45 [32m+[m
+ .../xmlbuilder/lib/XMLProcessingInstruction.js     |    56 [32m+[m
+ node_modules/xmlbuilder/lib/XMLRaw.js              |    40 [32m+[m
+ node_modules/xmlbuilder/lib/XMLStreamWriter.js     |   209 [32m+[m
+ node_modules/xmlbuilder/lib/XMLStringWriter.js     |    40 [32m+[m
+ node_modules/xmlbuilder/lib/XMLStringifier.js      |   291 [32m+[m
+ node_modules/xmlbuilder/lib/XMLText.js             |    82 [32m+[m
+ node_modules/xmlbuilder/lib/XMLTypeInfo.js         |    23 [32m+[m
+ node_modules/xmlbuilder/lib/XMLUserDataHandler.js  |    27 [32m+[m
+ node_modules/xmlbuilder/lib/XMLWriterBase.js       |   485 [32m+[m
+ node_modules/xmlbuilder/lib/index.js               |   120 [32m+[m
+ node_modules/xmlbuilder/package.json               |    51 [32m+[m
+ node_modules/xmlbuilder/perf/basic/escaping.coffee |   244 [32m+[m
+ node_modules/xmlbuilder/perf/basic/object.coffee   |    21 [32m+[m
+ node_modules/xmlbuilder/perf/index.coffee          |   161 [32m+[m
+ node_modules/xmlbuilder/perf/perf.list             |    11 [32m+[m
+ node_modules/xmlbuilder/typings/index.d.ts         |  1771 [32m++[m
+ node_modules/yallist/LICENSE.md                    |    63 [32m+[m
+ node_modules/yallist/README.md                     |   205 [32m+[m
+ node_modules/yallist/dist/commonjs/index.d.ts      |    39 [32m+[m
+ node_modules/yallist/dist/commonjs/index.d.ts.map  |     1 [32m+[m
+ node_modules/yallist/dist/commonjs/index.js        |   384 [32m+[m
+ node_modules/yallist/dist/commonjs/index.js.map    |     1 [32m+[m
+ node_modules/yallist/dist/commonjs/package.json    |     3 [32m+[m
+ node_modules/yallist/dist/esm/index.d.ts           |    39 [32m+[m
+ node_modules/yallist/dist/esm/index.d.ts.map       |     1 [32m+[m
+ node_modules/yallist/dist/esm/index.js             |   379 [32m+[m
+ node_modules/yallist/dist/esm/index.js.map         |     1 [32m+[m
+ node_modules/yallist/dist/esm/package.json         |     3 [32m+[m
+ node_modules/yallist/package.json                  |    68 [32m+[m
+ node_modules/yauzl/LICENSE                         |    21 [32m+[m
+ node_modules/yauzl/README.md                       |   658 [32m+[m
+ node_modules/yauzl/index.js                        |   796 [32m+[m
+ node_modules/yauzl/package.json                    |    40 [32m+[m
+ package-lock.json                                  |  1075 [32m+[m
+ package.json                                       |    10 [32m+[m
+ www/dang-nhap/index.html                           |    50 [32m+[m
+ www/dang-nhap/script.js                            |    51 [32m+[m
+ www/dang-nhap/style.css                            |    69 [32m+[m
+ www/index.html                                     |    46 [32m+[m
+ www/script.js                                      |    81 [32m+[m
+ www/style.css                                      |   141 [32m+[m
+ www/wms-project/ai-nhap-lieu/index.html            |    86 [32m+[m
+ www/wms-project/ai-nhap-lieu/script.js             |   185 [32m+[m
+ www/wms-project/ai-nhap-lieu/style.css             |    39 [32m+[m
+ www/wms-project/cai-dat/index.html                 |     0
+ www/wms-project/cai-dat/script.js                  |     0
+ www/wms-project/cai-dat/style.css                  |     0
+ www/wms-project/chung/drive-api.js                 |    15 [32m+[m
+ www/wms-project/chung/menu.css                     |   154 [32m+[m
+ www/wms-project/chung/menu.html                    |    37 [32m+[m
+ www/wms-project/chung/menu.js                      |   118 [32m+[m
+ www/wms-project/chung/supabase-config.js           |    10 [32m+[m
+ www/wms-project/ghi-chu/index.html                 |    59 [32m+[m
+ www/wms-project/ghi-chu/script.js                  |   123 [32m+[m
+ www/wms-project/ghi-chu/style.css                  |   162 [32m+[m
+ www/wms-project/home/index.html                    |   118 [32m+[m
+ www/wms-project/home/script.js                     |   171 [32m+[m
+ www/wms-project/home/style.css                     |    64 [32m+[m
+ www/wms-project/manifest.json                      |    21 [32m+[m
+ www/wms-project/nhiem-vu/index.html                |   110 [32m+[m
+ www/wms-project/nhiem-vu/script.js                 |   218 [32m+[m
+ www/wms-project/nhiem-vu/style.css                 |   116 [32m+[m
+ www/wms-project/quan-ly-kho/kiem-kho/index.html    |    59 [32m+[m
+ www/wms-project/quan-ly-kho/kiem-kho/script.js     |   179 [32m+[m
+ www/wms-project/quan-ly-kho/kiem-kho/style.css     |    36 [32m+[m
+ www/wms-project/quan-ly-kho/nhap-kho/index.html    |    87 [32m+[m
+ www/wms-project/quan-ly-kho/nhap-kho/script.js     |   135 [32m+[m
+ www/wms-project/quan-ly-kho/nhap-kho/style.css     |    26 [32m+[m
+ www/wms-project/quan-ly-kho/xuat-kho/index.html    |    91 [32m+[m
+ www/wms-project/quan-ly-kho/xuat-kho/script.js     |   161 [32m+[m
+ www/wms-project/quan-ly-kho/xuat-kho/style.css     |    26 [32m+[m
+ www/wms-project/quan-ly-nhan-su/index.html         |    97 [32m+[m
+ www/wms-project/quan-ly-nhan-su/script.js          |   128 [32m+[m
+ www/wms-project/quan-ly-nhan-su/style.css          |    53 [32m+[m
+ www/wms-project/san-pham/index.html                |    68 [32m+[m
+ www/wms-project/san-pham/script.js                 |   234 [32m+[m
+ www/wms-project/san-pham/style.css                 |    45 [32m+[m
+ www/wms-project/sw.js                              |    10 [32m+[m
+ www/wms-project/tra-oem/index.html                 |    88 [32m+[m
+ www/wms-project/tra-oem/script.js                  |   105 [32m+[m
+ www/wms-project/tra-oem/style.css                  |    42 [32m+[m
+ 2618 files changed, 334487 insertions(+)

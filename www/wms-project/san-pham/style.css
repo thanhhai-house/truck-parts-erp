@@ -1,0 +1,45 @@
+/* Giao diện chung */
+.main-content { background-color: #f7f9fc; padding: 20px 30px; font-family: -apple-system, sans-serif; height: 100vh; overflow-y: auto;}
+.top-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px;}
+.page-title { margin: 0; font-size: 24px; color: #111827; }
+.card { background: #fff; border: 1px solid #e5e7eb; border-radius: 12px; padding: 20px; box-shadow: 0 1px 3px rgba(0,0,0,0.02); }
+
+/* Buttons & Toolbar */
+.btn-primary { background: #3b82f6; color: white; border: none; padding: 10px 20px; border-radius: 8px; font-weight: 600; cursor: pointer; transition: 0.2s;}
+.btn-primary:hover { opacity: 0.9; }
+.btn-primary:disabled { background: #9ca3af; cursor: not-allowed; }
+.btn-secondary { background: #f3f4f6; color: #374151; border: none; padding: 10px 20px; border-radius: 8px; font-weight: 600; cursor: pointer;}
+.toolbar { display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 2px solid #e5e7eb; margin-bottom: 20px; padding-bottom: 10px; }
+.tabs-container { display: flex; gap: 10px; }
+.tab-btn { background: none; border: none; font-size: 15px; font-weight: 600; color: #6b7280; padding: 8px 16px; cursor: pointer; border-radius: 8px; transition: 0.2s; }
+.tab-btn.active { background: #eff6ff; color: #3b82f6; }
+.search-box input { padding: 10px 15px; width: 250px; border: 1px solid #d1d5db; border-radius: 20px; outline: none; font-size: 14px; }
+
+/* Grid Sản Phẩm Dạng Thẻ Oval */
+.product-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 20px; padding: 10px 5px; }
+.product-card { background: #ffffff; border: 1px solid #e5e7eb; border-radius: 30px; padding: 20px 15px; text-align: center; cursor: pointer; transition: all 0.3s ease; box-shadow: 0 4px 6px rgba(0,0,0,0.02); position: relative; display: flex; flex-direction: column; align-items: center; }
+.product-card:hover { transform: translateY(-8px); box-shadow: 0 12px 20px rgba(59, 130, 246, 0.15); border-color: #3b82f6; }
+.card-img { width: 90px; height: 90px; object-fit: cover; border-radius: 50%; margin-bottom: 15px; border: 3px solid #f3f4f6; box-shadow: 0 2px 4px rgba(0,0,0,0.05); }
+.no-img-card { width: 90px; height: 90px; border-radius: 50%; background-color: #f9fafb; display: flex; justify-content: center; align-items: center; font-size: 11px; color: #9ca3af; border: 1px dashed #d1d5db; margin-bottom: 15px; }
+.card-title { margin: 0 0 5px 0; font-size: 15px; font-weight: 600; color: #111827; }
+.card-code { font-size: 12px; color: #6b7280; background: #f3f4f6; padding: 3px 8px; border-radius: 12px; margin-bottom: 10px; display: inline-block;}
+.card-price { font-size: 14px; font-weight: bold; color: #3b82f6; margin-bottom: 5px; }
+.card-stock { font-size: 13px; font-weight: 500; }
+.stock-safe { color: #166534; } .stock-danger { color: #dc2626; }
+
+/* Modal & Form */
+.modal-overlay { position: fixed; top: 0; left: 0; width: 100vw; height: 100vh; background: rgba(0,0,0,0.5); display: flex; justify-content: center; align-items: center; z-index: 1000; opacity: 1; transition: 0.2s; }
+.modal-overlay.hidden { opacity: 0; pointer-events: none; }
+.modal-content { background: white; border-radius: 16px; padding: 25px; width: 500px; max-height: 90vh; overflow-y: auto; transform: translateY(0); transition: 0.3s; }
+.modal-content.modal-lg { width: 650px; max-width: 95vw; }
+.modal-overlay.hidden .modal-content { transform: translateY(-20px); }
+.modal-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; border-bottom: 1px solid #eee; padding-bottom: 10px;}
+.close-btn { background: none; border: none; font-size: 24px; cursor: pointer; color: #6b7280; }
+
+.detail-body p { margin: 8px 0; font-size: 14px; border-bottom: 1px dashed #f3f4f6; padding-bottom: 6px;}
+.detail-body strong { display: inline-block; width: 150px; color: #4b5563; }
+.form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; }
+.form-group { display: flex; flex-direction: column; gap: 5px; }
+.form-group.full-width { grid-column: 1 / -1; }
+.form-group label { font-size: 13px; font-weight: 500; color: #374151; }
+.form-group input, .form-group textarea { padding: 10px; border: 1px solid #d1d5db; border-radius: 8px; font-size: 14px; outline: none; font-family: inherit;}

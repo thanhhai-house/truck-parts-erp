@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tra Cứu OEM Quốc Tế - WMS</title>
+    <link rel="stylesheet" href="../chung/menu.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="sidebar-container"></div>
+    <main class="main-content">
+        <header class="top-header">
+            <div>
+                <h1 class="page-title">🌐 Tra Cứu Mã Lọc Quốc Tế</h1>
+                <p class="page-subtitle">Hỗ trợ 24 thương hiệu. Nhập mã cách nhau bằng dấu phẩy nếu 1 hãng có nhiều mã.</p>
+            </div>
+            <button id="btn-open-modal" class="btn-primary">➕ Thêm Dữ Liệu Cross</button>
+        </header>
+
+        <div class="card">
+            <div class="search-hero">
+                <input type="text" id="search-oem" placeholder="Gõ bất kỳ mã nào (Fleetguard, Sakura, OEM...) để tra chéo toàn cầu..." autocomplete="off">
+            </div>
+
+            <!-- Nơi hiển thị kết quả dạng Thẻ (Cards) -->
+            <div id="oem-results-container" class="results-grid">
+                <div style="grid-column: 1/-1; text-align: center; padding: 40px; color: #6b7280;">
+                    Gõ mã bất kỳ vào ô tìm kiếm trên để tra cứu...
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- MODAL THÊM MÃ MỚI -->
+    <div id="add-modal" class="modal-overlay hidden">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Thêm mã tương đương (24 Thương hiệu)</h2>
+                <button id="btn-close-modal" class="close-btn">&times;</button>
+            </div>
+            <form id="form-add-oem">
+                <div class="form-grid top-grid">
+                    <div class="form-group"><label>Mã gốc / OEM (*)</label><input type="text" id="add_ma_goc" required></div>
+                    <div class="form-group"><label>Tên hãng máy</label><input type="text" id="add_thuong_hieu" placeholder="VD: Komatsu, Cummins..."></div>
+                    <div class="form-group"><label>Phân loại</label><input type="text" id="add_loai" placeholder="VD: Lọc nhớt, Lọc gió..."></div>
+                </div>
+                
+                <p style="font-size: 13px; color: #f59e0b; font-weight: bold; margin: 15px 0 5px 0;">
+                    * Mẹo: Nếu 1 hãng có 2 mã, nhập cách nhau bằng dấu phẩy (VD: LF3349, LF3350)
+                </p>
+                
+                <div class="form-grid brand-grid">
+                    <!-- Khu vực nhập 24 Hãng -->
+                    <div class="form-group"><label>Donaldson</label><input type="text" id="add_donaldson"></div>
+                    <div class="form-group"><label>Wixfilter</label><input type="text" id="add_wixfilter"></div>
+                    <div class="form-group"><label>Misinbo</label><input type="text" id="add_misinbo"></div>
+                    <div class="form-group"><label>Sakura</label><input type="text" id="add_sakura"></div>
+                    <div class="form-group"><label>Baldwin</label><input type="text" id="add_baldwin"></div>
+                    <div class="form-group"><label>Man-Filter</label><input type="text" id="add_mann_filter"></div>
+                    <div class="form-group"><label>Sunfil</label><input type="text" id="add_sunfil"></div>
+                    <div class="form-group"><label>Toyota</label><input type="text" id="add_toyota"></div>
+                    <div class="form-group"><label>Mitsubishi</label><input type="text" id="add_mitsubishi"></div>
+                    <div class="form-group"><label>Fleetguard</label><input type="text" id="add_fleetguard"></div>
+                    <div class="form-group"><label>Volvo Gen.</label><input type="text" id="add_volvo"></div>
+                    <div class="form-group"><label>Hyundai Mobis</label><input type="text" id="add_hyundai"></div>
+                    <div class="form-group"><label>Kia Gen.</label><input type="text" id="add_kia"></div>
+                    <div class="form-group"><label>Yuchai</label><input type="text" id="add_yuchai"></div>
+                    <div class="form-group"><label>Weichai</label><input type="text" id="add_weichai"></div>
+                    <div class="form-group"><label>Sinotruk</label><input type="text" id="add_sinotruk"></div>
+                    <div class="form-group"><label>FAW</label><input type="text" id="add_faw"></div>
+                    <div class="form-group"><label>Dongfeng</label><input type="text" id="add_dongfeng"></div>
+                    <div class="form-group"><label>Foton</label><input type="text" id="add_foton"></div>
+                    <div class="form-group"><label>Cummins</label><input type="text" id="add_cummins"></div>
+                    <div class="form-group"><label>Caterpillar</label><input type="text" id="add_caterpillar"></div>
+                    <div class="form-group"><label>Komatsu</label><input type="text" id="add_komatsu"></div>
+                    <div class="form-group"><label>Hino Gen.</label><input type="text" id="add_hino"></div>
+                    <div class="form-group"><label>Isuzu Gen.</label><input type="text" id="add_isuzu"></div>
+                </div>
+                <button type="submit" class="btn-primary w-100" style="margin-top: 20px; padding: 15px; font-size: 16px;">💾 Lưu Dữ Liệu Lọc</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="../chung/menu.js"></script>
+    <script type="module" src="script.js"></script>
+</body>
+</html>

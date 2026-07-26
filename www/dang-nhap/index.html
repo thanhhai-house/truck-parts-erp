@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đăng Nhập - WMS Phụ Tùng</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="bg-animation">
+        <div class="animated-truck">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="currentColor">
+                <path d="M48 24h-6v-6c0-2.2-1.8-4-4-4H10c-2.2 0-4 1.8-4 4v20H4c-1.1 0-2 .9-2 2v6c0 1.1.9 2 2 2h2.2c.5 3.4 3.4 6 6.8 6s6.3-2.6 6.8-6h16.4c.5 3.4 3.4 6 6.8 6s6.3-2.6 6.8-6H58c1.1 0 2-.9 2-2v-12l-8-10zm-38 8H10v-8h10v8zm23 20c-2.2 0-4-1.8-4-4s1.8-4 4-4 4 1.8 4 4-1.8 4-4 4zm-20 0c-2.2 0-4-1.8-4-4s1.8-4 4-4 4 1.8 4 4-1.8 4-4 4zm27-10H38V20h8c1.1 0 2 .9 2 2v2l6 7.5V42h-4v-1.8c-.5-3.4-3.4-6-6.8-6z"/>
+            </svg>
+            <div class="headlight"></div>
+        </div>
+    </div>
+
+    <div class="login-wrapper">
+        <div class="glass-panel">
+            <div class="login-header">
+                <div class="logo-icon">⚙️</div>
+                <h2>WMS PHỤ TÙNG</h2>
+                <p>HỆ THỐNG QUẢN TRỊ KHO</p>
+            </div>
+            
+            <form id="login-form">
+                <div class="error-msg hidden" id="error-msg">Tài khoản hoặc mật khẩu không chính xác!</div>
+                
+                <div class="form-group">
+                    <input type="text" id="username" placeholder=" " required autofocus autocomplete="off">
+                    <label>Tên đăng nhập</label>
+                </div>
+                
+                <div class="form-group">
+                    <input type="password" id="password" placeholder=" " required>
+                    <label>Mật khẩu</label>
+                </div>
+                
+                <button type="submit" id="btn-login" class="btn-login">
+                    <span>ĐĂNG NHẬP</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <script type="module" src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kiểm Kho - WMS</title>
+    <link rel="stylesheet" href="../../chung/menu.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="sidebar-container"></div>
+    
+    <main class="main-content">
+        <header class="top-header">
+            <div>
+                <h1 class="page-title">📦 Kiểm Đếm & Đối Chiếu Kho</h1>
+                <p class="page-subtitle">Nhập số lượng thực tế để đối chiếu và cân bằng kho</p>
+            </div>
+            <div class="search-box">
+                <input type="text" id="search-inventory" placeholder="🔍 Tìm mã SP, tên SP trong kho...">
+            </div>
+        </header>
+
+        <div class="card">
+            <div class="summary-cards">
+                <div class="summary-box">
+                    <h4>Tổng Mã Sản Phẩm</h4>
+                    <h2 id="total-items">0</h2>
+                </div>
+                <div class="summary-box warning-box">
+                    <h4>Sản Phẩm Cảnh Báo (Sắp Hết)</h4>
+                    <h2 id="low-stock-items" class="text-red">0</h2>
+                </div>
+            </div>
+
+            <div class="table-container">
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>Mã SP / Ngành hàng</th>
+                            <th>Tên sản phẩm</th>
+                            <th style="text-align: center;">Hệ thống tính</th>
+                            <th style="text-align: center; color: #2563eb;">Kiểm đếm Thực tế</th>
+                            <th style="text-align: center;">Chênh lệch</th>
+                            <th style="text-align: center;">Hành động</th>
+                        </tr>
+                    </thead>
+                    <tbody id="inventory-table-body">
+                        <tr><td colspan="6" style="text-align: center; padding: 30px;">Đang tải dữ liệu từ các kho...</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </main>
+
+    <script src="../../chung/menu.js"></script>
+    <script type="module" src="script.js"></script>
+</body>
+</html>

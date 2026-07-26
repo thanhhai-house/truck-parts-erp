@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ghi chú & Bảng tin - WMS AUTO</title>
+    <!-- Nhúng CSS dùng chung (Layout & Menu) -->
+    <link rel="stylesheet" href="../chung/menu.css">
+    <!-- Nhúng CSS riêng của trang Ghi chú -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- KHUNG CHỨA MENU BÊN TRÁI (JS TỰ ĐỘNG ĐIỀN) -->
+    <div id="sidebar-container"></div>
+
+    <!-- KHUNG CHỨA NỘI DUNG CHÍNH BÊN PHẢI -->
+    <main class="main-content">
+        <div class="board-container">
+            <div class="board-header">
+                <h2>📝 Ghi Chú Ca Trực & Thông Báo</h2>
+            </div>
+
+            <!-- Khu vực tạo mới -->
+            <div class="create-section">
+                <input type="text" id="titleInput" placeholder="Tiêu đề..." autofocus>
+                <textarea id="contentInput" rows="3" placeholder="Nhập nội dung ghi chú hoặc thông báo..."></textarea>
+                
+                <div class="action-row">
+                    <select id="typeSelect">
+                        <option value="note">Ghi chú công việc (Nội bộ)</option>
+                        <option value="announcement">Thông báo (Toàn hệ thống)</option>
+                    </select>
+                    <button id="saveBtn" class="btn-save">Đăng & Lưu</button>
+                </div>
+            </div>
+
+            <!-- Bộ lọc Tab -->
+            <div class="tabs">
+                <button class="tab-btn active" data-filter="all">Tất cả</button>
+                <button class="tab-btn" data-filter="announcement">📣 Thông báo</button>
+                <button class="tab-btn" data-filter="note">📝 Ghi chú</button>
+            </div>
+
+            <!-- Khu vực hiển thị danh sách -->
+            <div id="loading" class="hidden">Đang tải dữ liệu từ kho...</div>
+            <div id="boardList" class="board-list">
+                <!-- Javascript (Supabase) sẽ đổ dữ liệu vào đây -->
+            </div>
+        </div>
+    </main>
+
+    <!-- Nhúng JS dùng chung (Menu Sidebar) -->
+    <script src="../chung/menu.js"></script>
+    
+    <!-- Nhúng JS xử lý logic lưu/tải dữ liệu -->
+    <script type="module" src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+{
+  "appId": "com.mwg.store",
+  "appName": "WMS Phụ Tùng",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
